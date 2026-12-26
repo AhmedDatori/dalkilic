@@ -1,0 +1,9 @@
+{
+ "gpu": "NVIDIA L4",
+ "note": "batch 64, bfloat16, idle GPU, preprocessing from the 384 px cache",
+ "clean_cv_v1_dinov3_vits_distilled_final": {
+  "photos_per_s": 1275.3,
+  "peak_gb": 0.33,
+  "params": 21589639
+ }
+}

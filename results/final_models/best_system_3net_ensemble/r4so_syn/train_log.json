@@ -1,0 +1,111 @@
+{
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 1.82,
+   "rv_element_f1": 0.7245,
+   "rv_damage_f1": 0.5901,
+   "rv_score": 0.6573056500528233,
+   "tta_rv_element_f1": 0.7267,
+   "tta_rv_damage_f1": 0.6038,
+   "tta_rv_score": 0.665268926696876
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.3184,
+   "rv_element_f1": 0.8143,
+   "rv_damage_f1": 0.6825,
+   "rv_score": 0.7484421614174124,
+   "tta_rv_element_f1": 0.8143,
+   "tta_rv_damage_f1": 0.7111,
+   "tta_rv_score": 0.7627240001847762
+  },
+  {
+   "epoch": 3,
+   "train_loss": 1.1927,
+   "rv_element_f1": 0.7976,
+   "rv_damage_f1": 0.6838,
+   "rv_score": 0.7406920167836148,
+   "tta_rv_element_f1": 0.8173,
+   "tta_rv_damage_f1": 0.7229,
+   "tta_rv_score": 0.7700695577418981
+  },
+  {
+   "epoch": 4,
+   "train_loss": 1.1363,
+   "rv_element_f1": 0.8523,
+   "rv_damage_f1": 0.784,
+   "rv_score": 0.8181397381647695,
+   "tta_rv_element_f1": 0.8523,
+   "tta_rv_damage_f1": 0.7583,
+   "tta_rv_score": 0.8053104575163399
+  },
+  {
+   "epoch": 5,
+   "train_loss": 1.0769,
+   "rv_element_f1": 0.8923,
+   "rv_damage_f1": 0.808,
+   "rv_score": 0.8501496429896873,
+   "tta_rv_element_f1": 0.8923,
+   "tta_rv_damage_f1": 0.784,
+   "tta_rv_score": 0.8381491036996013
+  },
+  {
+   "epoch": 6,
+   "train_loss": 1.0436,
+   "rv_element_f1": 0.8927,
+   "rv_damage_f1": 0.7989,
+   "rv_score": 0.8457985478973311,
+   "tta_rv_element_f1": 0.8927,
+   "tta_rv_damage_f1": 0.7989,
+   "tta_rv_score": 0.8457985478973311
+  },
+  {
+   "epoch": 7,
+   "train_loss": 1.0032,
+   "rv_element_f1": 0.903,
+   "rv_damage_f1": 0.9337,
+   "rv_score": 0.9183831161385341,
+   "tta_rv_element_f1": 0.903,
+   "tta_rv_damage_f1": 0.9337,
+   "tta_rv_score": 0.9183831161385341
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.9861,
+   "rv_element_f1": 0.903,
+   "rv_damage_f1": 0.946,
+   "rv_score": 0.9245373907138612,
+   "tta_rv_element_f1": 0.903,
+   "tta_rv_damage_f1": 0.9598,
+   "tta_rv_score": 0.9314190344500577
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.9665,
+   "rv_element_f1": 0.903,
+   "rv_damage_f1": 0.9598,
+   "rv_score": 0.9314190344500577,
+   "tta_rv_element_f1": 0.903,
+   "tta_rv_damage_f1": 0.9598,
+   "tta_rv_score": 0.9314190344500577
+  }
+ ],
+ "train_seconds": 1364.9,
+ "total_seconds": 1441.0,
+ "train_per_class": [
+  309,
+  309,
+  309,
+  309,
+  309,
+  309,
+  309,
+  309,
+  309,
+  309,
+  309,
+  309
+ ],
+ "gpu": "NVIDIA L4"
+}

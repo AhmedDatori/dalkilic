@@ -1,0 +1,25 @@
+start 13:30:49
+logs that could not be read: 0 [] | image lines that did not parse (cut by the restart): 0
+session logs read: 427, completed image calls: 4745, distinct images: 4745, 241 s
+accepted images: 4008
+per class: Beam/High=334 Beam/Low=334 Beam/Medium=334 Column/High=334 Column/Low=334 Column/Medium=334 Slab/High=334 Slab/Low=334 Slab/Medium=334 Wall/High=334 Wall/Low=334 Wall/Medium=334 | classes: 12 | all 334: True
+all task states: {'done': 4008, 'failed': 16}
+accepted files by day written: {'19 Dec': 3222, '20 Dec': 786}
+   4008  found in a log
+   4008  own 4 references, same order
+   4006  prompt names own element and level
+   4006  VERIFIED (own references + own class in the prompt)
+   3814  framing reference number matches
+   3702  prompt equals the task prompt word for word
+    306  prompt differs from the task prompt
+    194  framing reference number differs
+     57  re-filed by the team
+      2  prompt names ANOTHER class
+      2  NOT VERIFIED
+same file filed under two tasks: 0 []
+problems: 2
+   ('syn_WL_f0_0002', 'p0015', 'refs ok', 'class wall/None', 'task class Wall/Low', 'PROMPT: Create ONE new realistic photograph for a building-inspection dataset. Subject: a wall, a vertical surface with low damage consisting of plainly visible thin hairline shrinkage cracks under 1 mm and no concrete loss. Use references only for visual family. Match reference photo 3 framing as a wide exterior building wall view, but create a completely new scene, viewpoint, lighting, surface and crack path. Natural phone inspection photograph, realistic lens and texture. No people, text, labels, arrows, borders, collage, watermark or other artifacts.')
+   ('syn_WM_f2_0002', 'p0015', 'refs ok', 'class None/None', 'task class Wall/Medium', 'PROMPT: Realistic new phone photograph for inspection dataset. Wall, vertical exterior surface, medium damage: open 1-5 mm cracks with a small area of local spalling and faint rust staining, no severe collapse. Match reference 3 room/street framing. New surface, viewpoint, lighting and crack path. Natural photography. No people, text, labels, borders, collage, watermark.')
+288 s
+exit 0
+end 13:35:37

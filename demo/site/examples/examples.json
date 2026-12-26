@@ -1,0 +1,103 @@
+{
+ "note": "Reserve photos from CC BY 4.0 research datasets: never used to train the model, and no photo of the same scene in its training set. One per element x damage cell, drawn with seed 0, not by the model's answers (rule: tools/make_examples.py). Labels are the project's, not the dataset authors'.",
+ "sources": {
+  "mdmcs": {
+   "short": "Guo & Bao, 2025",
+   "title": "MDMCS: A Benchmark Dataset for Multi-Damage Monitoring of Concrete Structures",
+   "authors": "Pengwei Guo, Yi Bao",
+   "year": 2025,
+   "publisher": "Mendeley Data",
+   "doi": "10.17632/6x4dzzrs2h.2",
+   "url": "https://doi.org/10.17632/6x4dzzrs2h.2",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "changes": "resized and converted to WebP"
+  },
+  "rc1841": {
+   "short": "Wang, 2026",
+   "title": "Reinforced concrete structure segmentation dataset 1841",
+   "authors": "Jiehui Wang",
+   "year": 2026,
+   "publisher": "Mendeley Data",
+   "doi": "10.17632/yfhwfcrfmk.1",
+   "url": "https://doi.org/10.17632/yfhwfcrfmk.1",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "changes": "resized and converted to WebP"
+  }
+ },
+ "items": [
+  {
+   "id": "da_9545bac0f815",
+   "file": "examples/da_9545bac0f815.webp",
+   "element": "Wall",
+   "damage": "Low",
+   "width": 1080,
+   "height": 720,
+   "bytes": 184100,
+   "pool": 11,
+   "source": "mdmcs",
+   "alt": "A grey wall with a large patch where the plaster has come off, just above the ground."
+  },
+  {
+   "id": "da_8249c04d3e1c",
+   "file": "examples/da_8249c04d3e1c.webp",
+   "element": "Wall",
+   "damage": "Medium",
+   "width": 1080,
+   "height": 720,
+   "bytes": 55632,
+   "pool": 11,
+   "source": "mdmcs",
+   "alt": "A concrete surface with a shallow broken patch that shows the stones in the concrete, crossed by a dark crack."
+  },
+  {
+   "id": "da_37e7956f0511",
+   "file": "examples/da_37e7956f0511.webp",
+   "element": "Beam",
+   "damage": "High",
+   "width": 1080,
+   "height": 720,
+   "bytes": 134118,
+   "pool": 1,
+   "source": "mdmcs",
+   "alt": "A weathered concrete beam resting on a post, with a rusty bar showing where the concrete has broken off."
+  },
+  {
+   "id": "da_22d05cacc089",
+   "file": "examples/da_22d05cacc089.webp",
+   "element": "Slab",
+   "damage": "Low",
+   "width": 1080,
+   "height": 720,
+   "bytes": 59822,
+   "pool": 1,
+   "source": "mdmcs",
+   "alt": "A pale concrete surface with a small broken patch and one rusty bar showing."
+  },
+  {
+   "id": "da_e2b484e33a6a",
+   "file": "examples/da_e2b484e33a6a.webp",
+   "element": "Slab",
+   "damage": "Medium",
+   "width": 1080,
+   "height": 720,
+   "bytes": 92312,
+   "pool": 5,
+   "source": "mdmcs",
+   "alt": "A rough concrete surface seen at a low angle, with several places where the top layer has flaked off."
+  },
+  {
+   "id": "da_94e0c5452b77",
+   "file": "examples/da_94e0c5452b77.webp",
+   "element": "Column",
+   "damage": "High",
+   "width": 768,
+   "height": 768,
+   "bytes": 51966,
+   "pool": 5,
+   "source": "rc1841",
+   "alt": "The edge of a concrete member that has lost its cover, with rows of rusty bars showing."
+  }
+ ]
+}

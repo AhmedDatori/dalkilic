@@ -1,0 +1,805 @@
+{
+ "all_pass": true,
+ "tests": {
+  "refs_are_study_photos_same_class_fold": {
+   "pass": true,
+   "detail": "0 bad refs"
+  },
+  "ids_unique": {
+   "pass": true,
+   "detail": ""
+  },
+  "framing_ref_1_to_4": {
+   "pass": true,
+   "detail": {
+    "3": 993,
+    "4": 991,
+    "1": 994,
+    "2": 1030
+   }
+  },
+  "334_per_class": {
+   "pass": true,
+   "detail": {
+    "Wall/Low": 334,
+    "Wall/Medium": 334,
+    "Wall/High": 334,
+    "Beam/Low": 334,
+    "Beam/Medium": 334,
+    "Beam/High": 334,
+    "Slab/Low": 334,
+    "Slab/Medium": 334,
+    "Slab/High": 334,
+    "Column/Low": 334,
+    "Column/Medium": 334,
+    "Column/High": 334
+   }
+  },
+  "fold_shares_proportional_largest_remainder": {
+   "pass": true,
+   "detail": {
+    "Wall/Low": {
+     "real": [
+      31,
+      28,
+      22,
+      31,
+      30
+     ],
+     "synthetic": [
+      73,
+      66,
+      52,
+      73,
+      70
+     ]
+    },
+    "Wall/Medium": {
+     "real": [
+      29,
+      23,
+      33,
+      29,
+      28
+     ],
+     "synthetic": [
+      68,
+      54,
+      78,
+      68,
+      66
+     ]
+    },
+    "Wall/High": {
+     "real": [
+      22,
+      31,
+      36,
+      28,
+      25
+     ],
+     "synthetic": [
+      52,
+      73,
+      84,
+      66,
+      59
+     ]
+    },
+    "Beam/Low": {
+     "real": [
+      28,
+      29,
+      28,
+      32,
+      25
+     ],
+     "synthetic": [
+      66,
+      68,
+      66,
+      75,
+      59
+     ]
+    },
+    "Beam/Medium": {
+     "real": [
+      24,
+      27,
+      33,
+      25,
+      33
+     ],
+     "synthetic": [
+      56,
+      63,
+      78,
+      59,
+      78
+     ]
+    },
+    "Beam/High": {
+     "real": [
+      29,
+      21,
+      33,
+      26,
+      33
+     ],
+     "synthetic": [
+      68,
+      49,
+      78,
+      61,
+      78
+     ]
+    },
+    "Slab/Low": {
+     "real": [
+      27,
+      21,
+      38,
+      21,
+      35
+     ],
+     "synthetic": [
+      64,
+      50,
+      89,
+      49,
+      82
+     ]
+    },
+    "Slab/Medium": {
+     "real": [
+      30,
+      27,
+      32,
+      26,
+      27
+     ],
+     "synthetic": [
+      71,
+      64,
+      75,
+      61,
+      63
+     ]
+    },
+    "Slab/High": {
+     "real": [
+      25,
+      28,
+      35,
+      27,
+      27
+     ],
+     "synthetic": [
+      59,
+      66,
+      82,
+      64,
+      63
+     ]
+    },
+    "Column/Low": {
+     "real": [
+      25,
+      23,
+      38,
+      34,
+      22
+     ],
+     "synthetic": [
+      59,
+      54,
+      89,
+      80,
+      52
+     ]
+    },
+    "Column/Medium": {
+     "real": [
+      29,
+      32,
+      28,
+      26,
+      27
+     ],
+     "synthetic": [
+      68,
+      75,
+      66,
+      61,
+      64
+     ]
+    },
+    "Column/High": {
+     "real": [
+      23,
+      32,
+      28,
+      28,
+      31
+     ],
+     "synthetic": [
+      54,
+      75,
+      66,
+      66,
+      73
+     ]
+    }
+   }
+  },
+  "no_repeated_set": {
+   "pass": true,
+   "detail": ""
+  },
+  "distinct_groups_where_cell_has_4plus_groups": {
+   "pass": true,
+   "detail": "0 tasks break it"
+  },
+  "use_counts_within_1_where_group_rule_allows": {
+   "pass": true,
+   "detail": {
+    "Wall/High/f4": {
+     "photos": 25,
+     "groups": 21,
+     "tasks": 59,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/Medium/f1": {
+     "photos": 23,
+     "groups": 23,
+     "tasks": 54,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/Low/f3": {
+     "photos": 34,
+     "groups": 31,
+     "tasks": 80,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/High/f1": {
+     "photos": 31,
+     "groups": 28,
+     "tasks": 73,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/Medium/f0": {
+     "photos": 29,
+     "groups": 29,
+     "tasks": 68,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/High/f1": {
+     "photos": 32,
+     "groups": 27,
+     "tasks": 75,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/Low/f3": {
+     "photos": 31,
+     "groups": 30,
+     "tasks": 73,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/Low/f4": {
+     "photos": 22,
+     "groups": 21,
+     "tasks": 52,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/High/f3": {
+     "photos": 27,
+     "groups": 25,
+     "tasks": 64,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/High/f3": {
+     "photos": 28,
+     "groups": 27,
+     "tasks": 66,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/Low/f1": {
+     "photos": 28,
+     "groups": 28,
+     "tasks": 66,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/Medium/f3": {
+     "photos": 29,
+     "groups": 28,
+     "tasks": 68,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/High/f1": {
+     "photos": 28,
+     "groups": 26,
+     "tasks": 66,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/Medium/f2": {
+     "photos": 32,
+     "groups": 28,
+     "tasks": 75,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/Medium/f2": {
+     "photos": 33,
+     "groups": 26,
+     "tasks": 78,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Beam/Low/f0": {
+     "photos": 28,
+     "groups": 23,
+     "tasks": 66,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/Medium/f4": {
+     "photos": 28,
+     "groups": 27,
+     "tasks": 66,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/Low/f4": {
+     "photos": 30,
+     "groups": 29,
+     "tasks": 70,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Beam/Medium/f3": {
+     "photos": 25,
+     "groups": 23,
+     "tasks": 59,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/High/f2": {
+     "photos": 35,
+     "groups": 28,
+     "tasks": 82,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/High/f2": {
+     "photos": 36,
+     "groups": 29,
+     "tasks": 84,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/High/f0": {
+     "photos": 25,
+     "groups": 25,
+     "tasks": 59,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/High/f4": {
+     "photos": 27,
+     "groups": 24,
+     "tasks": 63,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Beam/High/f4": {
+     "photos": 33,
+     "groups": 30,
+     "tasks": 78,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Beam/High/f2": {
+     "photos": 33,
+     "groups": 29,
+     "tasks": 78,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/Low/f2": {
+     "photos": 38,
+     "groups": 30,
+     "tasks": 89,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/High/f0": {
+     "photos": 23,
+     "groups": 21,
+     "tasks": 54,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/Medium/f4": {
+     "photos": 27,
+     "groups": 26,
+     "tasks": 64,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/Medium/f3": {
+     "photos": 26,
+     "groups": 26,
+     "tasks": 61,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/High/f0": {
+     "photos": 22,
+     "groups": 22,
+     "tasks": 52,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Beam/Low/f4": {
+     "photos": 25,
+     "groups": 24,
+     "tasks": 59,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/Low/f2": {
+     "photos": 22,
+     "groups": 20,
+     "tasks": 52,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Beam/High/f3": {
+     "photos": 26,
+     "groups": 22,
+     "tasks": 61,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Beam/Low/f3": {
+     "photos": 32,
+     "groups": 30,
+     "tasks": 75,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/Medium/f1": {
+     "photos": 27,
+     "groups": 27,
+     "tasks": 64,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/Medium/f0": {
+     "photos": 30,
+     "groups": 24,
+     "tasks": 71,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/Medium/f4": {
+     "photos": 27,
+     "groups": 27,
+     "tasks": 63,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/High/f3": {
+     "photos": 28,
+     "groups": 26,
+     "tasks": 66,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Beam/Low/f1": {
+     "photos": 29,
+     "groups": 29,
+     "tasks": 68,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/Low/f4": {
+     "photos": 35,
+     "groups": 33,
+     "tasks": 82,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Wall/Low/f0": {
+     "photos": 31,
+     "groups": 30,
+     "tasks": 73,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/Low/f2": {
+     "photos": 38,
+     "groups": 21,
+     "tasks": 89,
+     "min_use": 5,
+     "max_use": 13,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {
+      "we_03274b11455d": 17
+     }
+    },
+    "Beam/Medium/f0": {
+     "photos": 24,
+     "groups": 24,
+     "tasks": 56,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/High/f4": {
+     "photos": 31,
+     "groups": 20,
+     "tasks": 73,
+     "min_use": 6,
+     "max_use": 12,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {
+      "da_012dbf6da266": 12
+     }
+    },
+    "Beam/Low/f2": {
+     "photos": 28,
+     "groups": 23,
+     "tasks": 66,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Beam/High/f1": {
+     "photos": 21,
+     "groups": 21,
+     "tasks": 49,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/Medium/f2": {
+     "photos": 28,
+     "groups": 16,
+     "tasks": 66,
+     "min_use": 6,
+     "max_use": 12,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {
+      "re_07a4c4e7477e": 11
+     }
+    },
+    "Beam/Medium/f2": {
+     "photos": 33,
+     "groups": 27,
+     "tasks": 78,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Beam/Medium/f1": {
+     "photos": 27,
+     "groups": 23,
+     "tasks": 63,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Beam/Medium/f4": {
+     "photos": 33,
+     "groups": 30,
+     "tasks": 78,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/Low/f3": {
+     "photos": 21,
+     "groups": 21,
+     "tasks": 49,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/Low/f0": {
+     "photos": 27,
+     "groups": 26,
+     "tasks": 64,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Slab/Low/f1": {
+     "photos": 21,
+     "groups": 21,
+     "tasks": 50,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Beam/High/f0": {
+     "photos": 29,
+     "groups": 25,
+     "tasks": 68,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/Low/f1": {
+     "photos": 23,
+     "groups": 23,
+     "tasks": 54,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/Medium/f0": {
+     "photos": 29,
+     "groups": 23,
+     "tasks": 68,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/Low/f0": {
+     "photos": 25,
+     "groups": 22,
+     "tasks": 59,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/Medium/f1": {
+     "photos": 32,
+     "groups": 31,
+     "tasks": 75,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    },
+    "Column/High/f2": {
+     "photos": 28,
+     "groups": 21,
+     "tasks": 66,
+     "min_use": 8,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {
+      "re_07a4c4e7477e": 7
+     }
+    },
+    "Column/Medium/f3": {
+     "photos": 26,
+     "groups": 25,
+     "tasks": 61,
+     "min_use": 9,
+     "max_use": 10,
+     "spread_outside_capped_groups": 1,
+     "capped_groups": {}
+    }
+   }
+  },
+  "batches_class_balanced": {
+   "pass": true,
+   "detail": "167 batches"
+  },
+  "every_prefix_balanced_within_1": {
+   "pass": true,
+   "detail": "worst gap 1"
+  }
+ }
+}

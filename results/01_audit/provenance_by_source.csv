@@ -1,0 +1,27 @@
+source,photos,verdict,licence,licence_url,reshare
+dch_aci133_turkey2023,496,"real by origin: post-earthquake reconnaissance survey (DataCenterHub, ACI 133, Feb 2023 event)",not stated,https://datacenterhub.org/post-nees.html,not stated
+dacl10k v2 via Hugging Face Voxel51/dacl10k,268,real by origin: bridge inspection photo dataset,CC BY-NC 4.0 (from the authors; the Hugging Face copy used here says CC BY 4.0),https://github.com/phiyodr/dacl10k-toolkit,"non-commercial only, with credit"
+IDEA (Eucentre) via Zenodo,207,real by origin: post-earthquake damage survey archive (Eucentre),CC BY-NC-ND 4.0,https://zenodo.org/records/15120522,"only unaltered, non-commercial, with credit"
+team dataset,183,cannot vouch by source (open web / team collection): needs date or camera data,not stated,,not stated
+"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",159,real by origin: research dataset of concrete damage photos,CC BY 4.0,https://data.mendeley.com/datasets/6x4dzzrs2h/2,"yes, with credit"
+dch_ecuador2016,141,"real by origin: post-earthquake survey (DataCenterHub, 2016 event)",CC BY-SA 3.0,https://datacenterhub.org/deedsdv/publications/view/535,"yes, with credit and the same licence"
+dch_lowrise454,135,real by origin: post-earthquake survey database (DataCenterHub),CC BY-SA 3.0,https://datacenterhub.org/deedsdv/publications/view/454,"yes, with credit and the same licence"
+wikimedia_commons,128,cannot vouch by source (open web / team collection): needs date or camera data,varies per photo (not checked),,varies per photo
+dch_nepal2015,121,"real by origin: post-earthquake survey (DataCenterHub, 2015 event)",CC BY-SA 3.0,https://datacenterhub.org/deedsdv/publications/view/537,"yes, with credit and the same licence"
+dch_haiti2010,113,"real by origin: post-earthquake survey (DataCenterHub, 2010 event)",not stated,https://datacenterhub.org/resources/263,not stated
+Mendeley Data yfhwfcrfmk,102,real by origin: research dataset of concrete damage photos,CC BY 4.0,https://data.mendeley.com/datasets/yfhwfcrfmk/1,"yes, with credit"
+openverse/flickr,68,cannot vouch by source (open web / team collection): needs date or camera data,varies per photo (not checked),,varies per photo
+EPFL EESD lap-splice tests via Zenodo,42,real by origin: laboratory test photos (EPFL),CC BY 4.0,https://zenodo.org/records/1205887,"yes, with credit (the authors ask users to cite their paper)"
+condition_reports,42,real by origin: published inspection/condition reports,varies per photo (not checked),,varies per photo
+Pexels,33,cannot vouch by source (open web / team collection): needs date or camera data,varies per photo (not checked),,varies per photo
+noaa_ncei_hazard_images,28,real by origin: NOAA hazard photo archive (historical events),varies per photo (not checked),,varies per photo
+bridge_reports,26,real by origin: published bridge inspection reports,varies per photo (not checked),,varies per photo
+paper_figures,21,real by origin: photos in published papers,varies per photo (not checked),,varies per photo
+inspectapedia,16,cannot vouch by source (open web / team collection): needs date or camera data,site policy: electronic copies prohibited,https://inspectapedia.com/Admin/Content_Use_Policy.php,no
+usgs_media,11,real by origin: USGS photo archive,varies per photo (not checked),,varies per photo
+rdl_malatya2023,10,real by origin: post-earthquake field survey (2023 event),Proprietary (label read on the dataset's corroded-bars part; the damaged-members part used here was not checked),,no
+repair_case_studies,7,real by origin: published repair case studies,varies per photo (not checked),,varies per photo
+Unsplash,7,cannot vouch by source (open web / team collection): needs date or camera data,varies per photo (not checked),,varies per photo
+Internet Archive,5,real by origin: archived documents,varies per photo (not checked),,varies per photo
+Flickr,3,cannot vouch by source (open web / team collection): needs date or camera data,varies per photo (not checked),,varies per photo
+eng_blogs,1,cannot vouch by source (open web / team collection): needs date or camera data,varies per photo (not checked),,varies per photo

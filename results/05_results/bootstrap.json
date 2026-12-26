@@ -1,0 +1,70 @@
+{
+ "B": 2000,
+ "resample": "fold groups (photos of one building/specimen/scene move together)",
+ "results": {
+  "element": [
+   {
+    "leader": "dinov3_splus | C fine-tune, both heads",
+    "other": "dinov3_s | C fine-tune, element head",
+    "diff_pooled": 0.0015,
+    "ci95": [
+     -0.0172,
+     0.0205
+    ],
+    "share_leader_better": 0.575
+   },
+   {
+    "leader": "dinov3_splus | C fine-tune, both heads",
+    "other": "dinov3_s | C fine-tune, both heads",
+    "diff_pooled": 0.006,
+    "ci95": [
+     -0.012,
+     0.025
+    ],
+    "share_leader_better": 0.75
+   },
+   {
+    "leader": "dinov3_splus | C fine-tune, both heads",
+    "other": "eupe_s | C fine-tune, element head",
+    "diff_pooled": 0.0126,
+    "ci95": [
+     -0.0073,
+     0.033
+    ],
+    "share_leader_better": 0.889
+   }
+  ],
+  "damage": [
+   {
+    "leader": "siglino_30m | C fine-tune, both heads",
+    "other": "dinov3_s | C fine-tune, both heads",
+    "diff_pooled": 0.0044,
+    "ci95": [
+     -0.0208,
+     0.0294
+    ],
+    "share_leader_better": 0.618
+   },
+   {
+    "leader": "siglino_30m | C fine-tune, both heads",
+    "other": "eupe_cnxt_t | B logistic",
+    "diff_pooled": 0.0107,
+    "ci95": [
+     -0.0141,
+     0.0365
+    ],
+    "share_leader_better": 0.79
+   },
+   {
+    "leader": "siglino_30m | C fine-tune, both heads",
+    "other": "eupe_s | C fine-tune, both heads",
+    "diff_pooled": 0.0128,
+    "ci95": [
+     -0.0102,
+     0.0358
+    ],
+    "share_leader_better": 0.851
+   }
+  ]
+ }
+}

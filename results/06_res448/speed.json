@@ -1,0 +1,16 @@
+{
+ "224": {
+  "input": 224,
+  "cache_side": 384,
+  "images_per_s_bs64_bf16": 1471.9,
+  "train_step_peak_gb_bs32": 1.66
+ },
+ "448": {
+  "input": 448,
+  "cache_side": 768,
+  "images_per_s_bs64_bf16": 270.9,
+  "train_step_peak_gb_bs32": 6.1
+ },
+ "gpu": "NVIDIA L4",
+ "note": "random pixels (speed does not depend on content); GPU otherwise idle"
+}

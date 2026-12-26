@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+notebooks/_tmp_*
+
+# scratch output of the notebooks (plain copies of gzipped results, re-run outputs)
+work/
+
+# secrets and local data: never committed
+.env
+.env.*
+/data/
+
+# model weights and checkpoints live on Google Drive, not here
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# dashboard build products
+node_modules/
+dist/
+
+# test output of the base station (written when its tests run)
+system/runtime/
+
+# the demo's two big files are on Google Drive (08_Demo) and in the release
+demo/site/model/*.onnx
+demo/site/ort/*.wasm

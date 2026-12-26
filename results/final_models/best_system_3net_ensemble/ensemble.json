@@ -1,0 +1,14 @@
+{
+ "name": "clean_cv_v1_ensemble3_final",
+ "members": [
+  "r4so_res",
+  "r4so_syn",
+  "pecl"
+ ],
+ "combine": "equal-weight mean of softmax probabilities, plain view, argmax per head",
+ "params_per_member": [
+  412597879,
+  412597879,
+  315782151
+ ]
+}

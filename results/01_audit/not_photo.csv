@@ -1,0 +1,21 @@
+image_id,reason
+team_029,report figure: photo with printed caption text below (Photo E4-7)
+team_106,report figure: test beam with drawn arrows and printed labels
+team_125,report figure: photo with printed caption text below (Photo E4-5)
+team_165,report figure: photo with printed caption text below (Photo E4-8)
+team_175,report figure: photo with printed caption text below (Photo E4-3)
+team_003,not a plain photo: DIC strain map in false colour over the beam
+team_037,not a plain photo: DIC strain map in false colour over the beam
+team_094,not a plain photo: DIC strain map in false colour over the beam
+team_174,not a plain photo: DIC strain map in false colour over the beam
+team_013,"collage: photo with a zoomed inset box,  red arrows and labels (Dp3)"
+team_020,"collage: photo with a zoomed inset box,  red arrows and labels (Dp5)"
+team_123,"collage: photo with a zoomed inset box,  red arrows and labels (Dp4)"
+team_048,collage: photo next to a line drawing with printed labels (Diagonal Crack)
+team_085,collage: photo next to a line drawing with printed labels (Horizontal Crack)
+team_038,collage: photos next to a line drawing with printed labels (R.C.C. Column)
+team_110,collage: photo next to a line drawing with printed labels (Splitting Cracks)
+we_186d708d0db1,collage: two photos side by side
+we_5ad3a299cdae,collage: two photos side by side with drawn yellow ellipses (paper figure)
+re_dcba24ff530d,phone screenshot (black bars and system bar) rather than the photo itself
+co_19cb41d89bd3,photo with red text labels and arrows drawn on it

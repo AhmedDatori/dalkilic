@@ -1,0 +1,29 @@
+{
+ "loss": {
+  "finite": true,
+  "first": 2.4204,
+  "last": 1.5655,
+  "falls": true
+ },
+ "round_trip": {
+  "agreement_saved_fp32_vs_inmemory_bf16_tta_element": 0.9865023474178404
+ },
+ "training_fit": {
+  "note": "training photos: says nothing about new photos",
+  "element_acc": 0.8509389671361502,
+  "damage_acc": 0.7312206572769953
+ },
+ "predict_py_files": {
+  "n_files": 24,
+  "agree_with_cache_path": 24,
+  "seconds": 3.5
+ },
+ "photos_per_s_l4_bs64_bf16": 58.6,
+ "params": 315782151,
+ "reserve": {
+  "n": 604,
+  "element_acc": 0.7052980132450332,
+  "damage_acc": 0.6374172185430463,
+  "both_right": 0.4503311258278146
+ }
+}

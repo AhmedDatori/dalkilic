@@ -1,0 +1,188 @@
+{
+ "negative_sources": [
+  "EPFL EESD lap-splice tests via Zenodo",
+  "IDEA (Eucentre) via Zenodo",
+  "dch_aci133_turkey2023",
+  "dch_ecuador2016",
+  "dch_haiti2010",
+  "dch_lowrise454",
+  "dch_nepal2015",
+  "rdl_malatya2023"
+ ],
+ "detectors": {
+  "OwensLab/commfor-model-384": {
+   "n_neg": 1265,
+   "n_pos": 372,
+   "auc": 0.7385,
+   "at": {
+    "0.005": {
+     "cutoff": 0.9661183953285217,
+     "false_alarm_real": 0.0055,
+     "caught_generated": 0.0027,
+     "flagged_all_real": 9
+    },
+    "0.010": {
+     "cutoff": 0.888859212398529,
+     "false_alarm_real": 0.0103,
+     "caught_generated": 0.0188,
+     "flagged_all_real": 19
+    },
+    "0.020": {
+     "cutoff": 0.7834720611572266,
+     "false_alarm_real": 0.0206,
+     "caught_generated": 0.0349,
+     "flagged_all_real": 36
+    }
+   },
+   "at_0.5": {
+    "false_alarm_real": 0.0435,
+    "caught_generated": 0.0968
+   }
+  },
+  "Organika/sdxl-detector": {
+   "n_neg": 1265,
+   "n_pos": 372,
+   "auc": 0.4961,
+   "at": {
+    "0.005": {
+     "cutoff": 1.0,
+     "false_alarm_real": 0.019,
+     "caught_generated": 0.0,
+     "flagged_all_real": 26
+    },
+    "0.010": {
+     "cutoff": 1.0,
+     "false_alarm_real": 0.019,
+     "caught_generated": 0.0,
+     "flagged_all_real": 26
+    },
+    "0.020": {
+     "cutoff": 0.99999,
+     "false_alarm_real": 0.0617,
+     "caught_generated": 0.0,
+     "flagged_all_real": 89
+    }
+   },
+   "at_0.5": {
+    "false_alarm_real": 0.6071,
+    "caught_generated": 0.6909
+   }
+  },
+  "umm-maybe/AI-image-detector": {
+   "n_neg": 1265,
+   "n_pos": 372,
+   "auc": 0.6276,
+   "at": {
+    "0.005": {
+     "cutoff": 0.63235,
+     "false_alarm_real": 0.0055,
+     "caught_generated": 0.0,
+     "flagged_all_real": 11
+    },
+    "0.010": {
+     "cutoff": 0.2773,
+     "false_alarm_real": 0.0103,
+     "caught_generated": 0.0,
+     "flagged_all_real": 51
+    },
+    "0.020": {
+     "cutoff": 0.15533,
+     "false_alarm_real": 0.0206,
+     "caught_generated": 0.0,
+     "flagged_all_real": 113
+    }
+   },
+   "at_0.5": {
+    "false_alarm_real": 0.0055,
+    "caught_generated": 0.0
+   }
+  },
+  "Ateeqq/ai-vs-human-image-detector": {
+   "n_neg": 1265,
+   "n_pos": 372,
+   "auc": 0.4178,
+   "at": {
+    "0.005": {
+     "cutoff": 0.99974,
+     "false_alarm_real": 0.0055,
+     "caught_generated": 0.0,
+     "flagged_all_real": 24
+    },
+    "0.010": {
+     "cutoff": 0.99957,
+     "false_alarm_real": 0.0103,
+     "caught_generated": 0.0,
+     "flagged_all_real": 40
+    },
+    "0.020": {
+     "cutoff": 0.99891,
+     "false_alarm_real": 0.0206,
+     "caught_generated": 0.0,
+     "flagged_all_real": 75
+    }
+   },
+   "at_0.5": {
+    "false_alarm_real": 0.0632,
+    "caught_generated": 0.0081
+   }
+  },
+  "haywoodsloan/ai-image-detector-deploy": {
+   "n_neg": 1265,
+   "n_pos": 372,
+   "auc": 0.7712,
+   "at": {
+    "0.005": {
+     "cutoff": 0.79507,
+     "false_alarm_real": 0.0055,
+     "caught_generated": 0.0968,
+     "flagged_all_real": 18
+    },
+    "0.010": {
+     "cutoff": 0.18609,
+     "false_alarm_real": 0.0103,
+     "caught_generated": 0.1102,
+     "flagged_all_real": 25
+    },
+    "0.020": {
+     "cutoff": 0.09856,
+     "false_alarm_real": 0.0206,
+     "caught_generated": 0.1398,
+     "flagged_all_real": 43
+    }
+   },
+   "at_0.5": {
+    "false_alarm_real": 0.0063,
+    "caught_generated": 0.1022
+   }
+  },
+  "dima806/ai_vs_real_image_detection": {
+   "n_neg": 1265,
+   "n_pos": 372,
+   "auc": 0.454,
+   "at": {
+    "0.005": {
+     "cutoff": 0.99534,
+     "false_alarm_real": 0.0055,
+     "caught_generated": 0.0,
+     "flagged_all_real": 25
+    },
+    "0.010": {
+     "cutoff": 0.99399,
+     "false_alarm_real": 0.0103,
+     "caught_generated": 0.0,
+     "flagged_all_real": 37
+    },
+    "0.020": {
+     "cutoff": 0.99089,
+     "false_alarm_real": 0.0206,
+     "caught_generated": 0.0,
+     "flagged_all_real": 65
+    }
+   },
+   "at_0.5": {
+    "false_alarm_real": 0.6893,
+    "caught_generated": 0.7124
+   }
+  }
+ }
+}

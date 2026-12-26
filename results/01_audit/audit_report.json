@@ -1,0 +1,169 @@
+{
+ "dataset": "clean_real_dataset_20261218_v1",
+ "rows": 2373,
+ "checks": {
+  "unique_image_ids": true,
+  "label_id_consistent": true,
+  "folder_matches_label": true,
+  "class_counts_match_manifest": true,
+  "sha256_matches_table": true,
+  "bytes_match_table": true,
+  "checksum_file_matches": true
+ },
+ "class_counts": {
+  "Wall__Low": 221,
+  "Wall__Medium": 256,
+  "Wall__High": 292,
+  "Beam__Low": 150,
+  "Beam__Medium": 171,
+  "Beam__High": 163,
+  "Slab__Low": 150,
+  "Slab__Medium": 150,
+  "Slab__High": 151,
+  "Column__Low": 169,
+  "Column__Medium": 223,
+  "Column__High": 277
+ },
+ "smallest_class": 150,
+ "by_source": {
+  "dch_aci133_turkey2023": 496,
+  "dacl10k v2 via Hugging Face Voxel51/dacl10k": 268,
+  "IDEA (Eucentre) via Zenodo": 207,
+  "team dataset": 183,
+  "Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)": 159,
+  "dch_ecuador2016": 141,
+  "dch_lowrise454": 135,
+  "wikimedia_commons": 128,
+  "dch_nepal2015": 121,
+  "dch_haiti2010": 113,
+  "Mendeley Data yfhwfcrfmk": 102,
+  "openverse/flickr": 68,
+  "EPFL EESD lap-splice tests via Zenodo": 42,
+  "condition_reports": 42,
+  "Pexels": 33,
+  "noaa_ncei_hazard_images": 28,
+  "bridge_reports": 26,
+  "paper_figures": 21,
+  "inspectapedia": 16,
+  "usgs_media": 11,
+  "rdl_malatya2023": 10,
+  "repair_case_studies": 7,
+  "Unsplash": 7,
+  "Internet Archive": 5,
+  "Flickr": 3,
+  "eng_blogs": 1
+ },
+ "files_on_disk": 2373,
+ "missing_files": [],
+ "files_not_in_table": [],
+ "unreadable_or_missing": [],
+ "formats": {
+  "WEBP": 2373
+ },
+ "modes": {
+  "RGB": 2373
+ },
+ "animated": [],
+ "identical_files": [],
+ "identical_pixels": [],
+ "near_copy_pairs": {
+  "<= 4 bits": 0,
+  "<= 10 bits": 0,
+  "<= 20 bits": 8,
+  "<= 30 bits": 36,
+  "<= 40 bits": 165
+ },
+ "percentiles": {
+  "width": {
+   "0": 194.0,
+   "1": 301.44,
+   "5": 448.0,
+   "25": 854.0,
+   "50": 1024.0,
+   "75": 1280.0,
+   "95": 1280.0,
+   "99": 1280.0,
+   "100": 1280.0
+  },
+  "height": {
+   "0": 97.0,
+   "1": 300.0,
+   "5": 448.0,
+   "25": 768.0,
+   "50": 960.0,
+   "75": 1280.0,
+   "95": 1280.0,
+   "99": 1280.0,
+   "100": 1280.0
+  },
+  "min_side": {
+   "0": 97.0,
+   "1": 300.0,
+   "5": 448.0,
+   "25": 720.0,
+   "50": 854.0,
+   "75": 960.0,
+   "95": 960.0,
+   "99": 960.28,
+   "100": 1280.0
+  },
+  "megapixels": {
+   "0": 0.03,
+   "1": 0.09,
+   "5": 0.2,
+   "25": 0.78,
+   "50": 1.09,
+   "75": 1.23,
+   "95": 1.23,
+   "99": 1.23,
+   "100": 1.64
+  },
+  "aspect": {
+   "0": 1.0,
+   "1": 1.0,
+   "5": 1.01,
+   "25": 1.33,
+   "50": 1.33,
+   "75": 1.5,
+   "95": 1.65,
+   "99": 1.99,
+   "100": 6.08
+  },
+  "sharpness": {
+   "0": 6.5,
+   "1": 45.64,
+   "5": 150.12,
+   "25": 548.8,
+   "50": 1151.6,
+   "75": 2098.5,
+   "95": 4152.32,
+   "99": 6021.08,
+   "100": 9376.5
+  },
+  "brightness": {
+   "0": 28.6,
+   "1": 69.67,
+   "5": 87.8,
+   "25": 112.9,
+   "50": 127.6,
+   "75": 142.9,
+   "95": 169.44,
+   "99": 192.34,
+   "100": 240.9
+  }
+ },
+ "flags": {
+  "grey_scale": 55,
+  "flat_border": 23,
+  "least_sharp_2pct": 48,
+  "very_dark_or_bright": 4,
+  "small_under_224px": 17,
+  "very_long_shape": 9
+ },
+ "review_sheets": {
+  "team": 10,
+  "web": 21,
+  "data": 18
+ },
+ "passed": true
+}

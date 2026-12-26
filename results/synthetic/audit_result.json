@@ -1,0 +1,35 @@
+{
+ "n": 4008,
+ "res": {
+  "found in a log": 4008,
+  "own 4 references, same order": 4008,
+  "prompt names own element and level": 4006,
+  "prompt equals the task prompt word for word": 3702,
+  "framing reference number differs": 194,
+  "VERIFIED (own references + own class in the prompt)": 4006,
+  "framing reference number matches": 3814,
+  "prompt differs from the task prompt": 306,
+  "prompt names ANOTHER class": 2,
+  "NOT VERIFIED": 2,
+  "re-filed by the team": 57
+ },
+ "bad": [
+  [
+   "syn_WL_f0_0002",
+   "p0015",
+   "refs ok",
+   "class wall/None",
+   "task class Wall/Low",
+   "PROMPT: Create ONE new realistic photograph for a building-inspection dataset. Subject: a wall, a vertical surface with low damage consisting of plainly visible thin hairline shrinkage cracks under 1 mm and no concrete loss. Use references only for visual family. Match reference photo 3 framing as a wide exterior building wall view, but create a completely new scene, viewpoint, lighting, surface and crack path. Natural phone inspection photograph, realistic lens and texture. No people, text, labels, arrows, borders, collage, watermark or other artifacts."
+  ],
+  [
+   "syn_WM_f2_0002",
+   "p0015",
+   "refs ok",
+   "class None/None",
+   "task class Wall/Medium",
+   "PROMPT: Realistic new phone photograph for inspection dataset. Wall, vertical exterior surface, medium damage: open 1-5 mm cracks with a small area of local spalling and faint rust staining, no severe collapse. Match reference 3 room/street framing. New surface, viewpoint, lighting and crack path. Natural photography. No people, text, labels, borders, collage, watermark."
+  ]
+ ],
+ "dups": []
+}

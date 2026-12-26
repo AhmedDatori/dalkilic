@@ -1,0 +1,7 @@
+{
+ "n_files": 24,
+ "max_prob_diff": 7.947285973752827e-08,
+ "same_answers": 24,
+ "photos_per_s_l4_bs64_bf16": 28.8,
+ "params_total": 1140977909
+}

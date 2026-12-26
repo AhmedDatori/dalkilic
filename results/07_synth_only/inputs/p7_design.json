@@ -1,0 +1,125 @@
+{
+ "n_synth": 4008,
+ "n_real": 1704,
+ "real_photos_used_as_reference": 1704,
+ "times_a_real_photo_is_used": {
+  "min": 4,
+  "max": 13
+ },
+ "synth_per_fold": {
+  "0": 758,
+  "1": 757,
+  "2": 903,
+  "3": 783,
+  "4": 807
+ },
+ "real_per_fold": {
+  "0": 322,
+  "1": 322,
+  "2": 384,
+  "3": 333,
+  "4": 343
+ },
+ "rotations": [
+  {
+   "rotation": 0,
+   "test_fold": 0,
+   "val_fold": 1,
+   "train_synth": 2493,
+   "train_real": 1060,
+   "train_synthm": 1060,
+   "real_train_per_class": [
+    81,
+    94
+   ],
+   "synth_train_per_class": [
+    191,
+    221
+   ],
+   "val_real": 322,
+   "val_synth": 757,
+   "test_real": 322,
+   "test_synth": 758
+  },
+  {
+   "rotation": 1,
+   "test_fold": 1,
+   "val_fold": 2,
+   "train_synth": 2348,
+   "train_real": 998,
+   "train_synthm": 998,
+   "real_train_per_class": [
+    75,
+    92
+   ],
+   "synth_train_per_class": [
+    177,
+    216
+   ],
+   "val_real": 384,
+   "val_synth": 903,
+   "test_real": 322,
+   "test_synth": 757
+  },
+  {
+   "rotation": 2,
+   "test_fold": 2,
+   "val_fold": 3,
+   "train_synth": 2322,
+   "train_real": 987,
+   "train_synthm": 987,
+   "real_train_per_class": [
+    70,
+    89
+   ],
+   "synth_train_per_class": [
+    165,
+    209
+   ],
+   "val_real": 333,
+   "val_synth": 783,
+   "test_real": 384,
+   "test_synth": 903
+  },
+  {
+   "rotation": 3,
+   "test_fold": 3,
+   "val_fold": 4,
+   "train_synth": 2418,
+   "train_real": 1028,
+   "train_synthm": 1028,
+   "real_train_per_class": [
+    81,
+    89
+   ],
+   "synth_train_per_class": [
+    191,
+    210
+   ],
+   "val_real": 343,
+   "val_synth": 807,
+   "test_real": 333,
+   "test_synth": 783
+  },
+  {
+   "rotation": 4,
+   "test_fold": 4,
+   "val_fold": 0,
+   "train_synth": 2443,
+   "train_real": 1039,
+   "train_synthm": 1039,
+   "real_train_per_class": [
+    80,
+    95
+   ],
+   "synth_train_per_class": [
+    188,
+    223
+   ],
+   "val_real": 322,
+   "val_synth": 758,
+   "test_real": 343,
+   "test_synth": 807
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "system": "r4so_res + r4so_syn + pecl_ft, out-of-fold (test-fold) probabilities",
+ "B_confident_learning": {
+  "element": {
+   "thresholds": [
+    0.6072,
+    0.6296,
+    0.6111,
+    0.72
+   ],
+   "confident_joint": [
+    [
+     241,
+     9,
+     20,
+     11
+    ],
+    [
+     18,
+     251,
+     15,
+     11
+    ],
+    [
+     18,
+     25,
+     248,
+     2
+    ],
+    [
+     9,
+     7,
+     1,
+     257
+    ]
+   ],
+   "calibrated_joint": [
+    [
+     365.4,
+     13.6,
+     30.3,
+     16.7
+    ],
+    [
+     26.0,
+     362.5,
+     21.7,
+     15.9
+    ],
+    [
+     26.2,
+     36.3,
+     360.6,
+     2.9
+    ],
+    [
+     14.0,
+     10.9,
+     1.6,
+     399.6
+    ]
+   ],
+   "est_label_error_share": 0.1268,
+   "ceiling_accuracy": 0.8732,
+   "ceiling_macro_f1": 0.873,
+   "ceiling_f1_per_class": [
+    0.8521,
+    0.8535,
+    0.8584,
+    0.9281
+   ],
+   "oof_model_macro_f1": 0.7716,
+   "oof_model_acc": 0.7723
+  },
+  "damage": {
+   "thresholds": [
+    0.5558,
+    0.4276,
+    0.5763
+   ],
+   "confident_joint": [
+    [
+     290,
+     172,
+     9
+    ],
+    [
+     97,
+     291,
+     54
+    ],
+    [
+     16,
+     148,
+     306
+    ]
+   ],
+   "calibrated_joint": [
+    [
+     349.7,
+     207.4,
+     10.9
+    ],
+    [
+     124.7,
+     374.0,
+     69.4
+    ],
+    [
+     19.3,
+     178.9,
+     369.8
+    ]
+   ],
+   "est_label_error_share": 0.3583,
+   "ceiling_accuracy": 0.6417,
+   "ceiling_macro_f1": 0.6495,
+   "ceiling_f1_per_class": [
+    0.6588,
+    0.5631,
+    0.7265
+   ],
+   "oof_model_macro_f1": 0.6329,
+   "oof_model_acc": 0.6303
+  }
+ }
+}

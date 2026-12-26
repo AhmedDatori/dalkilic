@@ -1,0 +1,503 @@
+image_a,image_b,sscd,dinov2,dhash_bits,label_a,label_b,source_a,source_b,px_a,px_b
+da_03daede4116d,da_17ed9e6f5442,0.975,0.9733,19,5,5,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,589824,150528
+da_112d36c5fdf1,da_2b363e6c67dd,0.9614,0.9641,11,11,10,Mendeley Data yfhwfcrfmk,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",589824,777600
+team_003,team_174,0.9216,0.956,15,4,4,team dataset,team dataset,50718,50876
+co_d57fa29c20db,co_f1d05e1f74c0,0.919,0.9302,,8,2,wikimedia_commons,wikimedia_commons,1090560,1090560
+re_e3df73aff186,re_f2df48324ab0,0.913,0.9124,,11,11,dch_ecuador2016,dch_ecuador2016,1089280,1089280
+team_037,team_094,0.8935,0.9297,,4,4,team dataset,team dataset,52972,53130
+da_358e4a4e8439,da_b1d34426307e,0.8852,0.8212,,5,5,Mendeley Data yfhwfcrfmk,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",90000,777600
+team_094,team_174,0.8716,0.912,,4,4,team dataset,team dataset,53130,50876
+da_6b3e3686a4c8,da_fa70484e557e,0.869,0.9372,,5,5,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,666000,230400
+da_115daed9f6e3,da_8cf8f313da59,0.8688,0.9353,,5,8,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1091840,1091840
+da_12aafdea00d0,da_c9f391437efc,0.8682,0.9623,,6,3,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,1228800
+da_00b05ff80121,da_7a2fadbff78a,0.8636,0.6843,,1,7,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,589824,589824
+da_6b3e3686a4c8,da_8d098da3e8e5,0.8623,0.9334,,5,5,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,666000,1000000
+da_13c23537c087,da_63f55a46ee2d,0.8619,0.6957,,8,8,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,589824,589824
+da_643a088655be,da_7b10eb381dbc,0.8504,0.8237,,4,4,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,90000,90000
+da_8d098da3e8e5,da_fa70484e557e,0.8492,0.937,,5,5,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,1000000,230400
+da_4adddef1d645,da_fa70484e557e,0.8471,0.9298,22,8,5,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Mendeley Data yfhwfcrfmk,777600,230400
+da_0df0818a18e7,team_132,0.8414,0.903,,7,9,Mendeley Data yfhwfcrfmk,team dataset,666000,301504
+team_003,team_094,0.833,0.8708,36,4,4,team dataset,team dataset,50718,53130
+team_037,team_174,0.8257,0.9241,23,4,4,team dataset,team dataset,52972,50876
+da_25ca8c196315,da_6cdfdf25ce7c,0.8237,0.7545,,5,4,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,1228800
+da_9d0ccb427db5,da_c634ac6699de,0.8215,0.6228,,8,7,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,589824,589824
+da_d00cca8a62d0,da_e6461f89a3e5,0.8206,0.5561,,8,8,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,589824,589824
+da_bb3508f44796,da_f9284b6187de,0.8102,0.6338,,5,5,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,589824,589824
+da_03ded33d91d5,da_8d9c4982062b,0.8066,0.5798,,5,5,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,90000,90000
+da_0ab175553826,da_4cfa8af3d5e1,0.806,0.9276,,4,4,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,960000
+da_8c2328ec278e,da_8dd30bfeda29,0.8007,0.9215,,6,6,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,1228800,1228800
+team_067,team_149,0.7968,0.8506,,4,4,team dataset,team dataset,55076,55076
+da_7a2fadbff78a,team_169,0.7967,0.8424,,7,5,Mendeley Data yfhwfcrfmk,team dataset,589824,42036
+da_4315641b8937,da_f6f0d521b75c,0.796,0.6132,,8,7,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,589824,589824
+team_003,team_037,0.7956,0.8865,34,4,4,team dataset,team dataset,50718,52972
+da_112d36c5fdf1,da_13fdba44c5a9,0.7921,0.6993,,11,10,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,589824,589824
+da_4adddef1d645,da_8d098da3e8e5,0.7882,0.8954,,8,5,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Mendeley Data yfhwfcrfmk,777600,1000000
+da_1398705c7ac3,da_491c1f5dbbfc,0.786,0.9411,,6,7,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,750000
+da_13fdba44c5a9,da_2b363e6c67dd,0.7835,0.6955,,10,10,Mendeley Data yfhwfcrfmk,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",589824,777600
+da_08c106db6261,da_49dc5dd030dd,0.7723,0.9179,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1093120
+da_4719d0a873b4,da_6b3e3686a4c8,0.7709,0.9149,,5,5,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,666000,666000
+da_02903fab36f4,team_051,0.7705,0.7261,,2,10,Mendeley Data yfhwfcrfmk,team dataset,589824,200704
+da_4adddef1d645,da_6b3e3686a4c8,0.7679,0.9043,,8,5,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Mendeley Data yfhwfcrfmk,777600,666000
+da_898a11d8e4b2,team_073,0.7663,0.7912,,9,1,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_46eae86dcd51,da_d0bdc10c4971,0.761,0.9284,,6,7,dacl10k v2 via Hugging Face Voxel51/dacl10k,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",1228800,777600
+da_4719d0a873b4,da_fa70484e557e,0.7531,0.8828,,5,5,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,666000,230400
+da_82f385bba65a,team_132,0.7477,0.9145,,10,9,Mendeley Data yfhwfcrfmk,team dataset,666000,301504
+da_93c07a5b6084,team_163,0.7469,0.9233,,11,2,Mendeley Data yfhwfcrfmk,team dataset,666000,301504
+da_4108cc2587c9,da_6122ba4da861,0.7412,0.9044,,9,10,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,307200
+da_761368f5891b,team_062,0.7338,0.8871,,1,1,Mendeley Data yfhwfcrfmk,team dataset,750000,200704
+da_4719d0a873b4,da_4adddef1d645,0.7332,0.8892,,5,8,Mendeley Data yfhwfcrfmk,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",666000,777600
+da_058a94daf324,da_fb531ceb1bb0,0.7223,0.7943,,7,7,dacl10k v2 via Hugging Face Voxel51/dacl10k,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",1228800,777600
+da_4719d0a873b4,da_8d098da3e8e5,0.7131,0.865,,5,5,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,666000,1000000
+da_a3211e657be4,da_b10953ebb15f,0.7045,0.8165,,0,7,dacl10k v2 via Hugging Face Voxel51/dacl10k,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",995328,777600
+re_c24ef6f16d8c,re_fa05e4c048b8,0.7016,0.8604,,10,3,dch_haiti2010,dch_haiti2010,1228800,1228800
+da_e61729265792,team_120,0.7005,0.7654,,9,9,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_00b05ff80121,team_169,0.6986,0.6425,,1,5,Mendeley Data yfhwfcrfmk,team dataset,589824,42036
+team_079,team_180,0.6943,0.9056,,9,9,team dataset,team dataset,267456,267456
+da_275fb5254a65,da_87659cbe5535,0.6929,0.9186,,8,8,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,666000,1228800
+da_03daede4116d,da_2d852d932499,0.6904,0.8632,,5,8,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,589824,666000
+da_4328e100d8f4,da_f8ab2add3665,0.6903,0.5435,,1,7,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,786432
+team_067,team_082,0.6893,0.896,,4,4,team dataset,team dataset,55076,57065
+da_4f2f7860aa85,da_daba20cf993e,0.6887,0.8543,,4,3,dacl10k v2 via Hugging Face Voxel51/dacl10k,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",1228800,777600
+re_0a0724bb9d84,re_f5fdbe73f177,0.6838,0.9089,,5,8,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_17ed9e6f5442,da_2d852d932499,0.6786,0.8592,,5,8,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,150528,666000
+da_c612d8631ceb,team_024,0.6701,0.903,,10,11,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_73bd3ed3ca8f,da_d85a49783d91,0.6699,0.9083,,8,7,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,1228800
+team_082,team_149,0.6697,0.7709,,4,4,team dataset,team dataset,57065,55076
+team_020,team_123,0.6634,0.8955,,4,4,team dataset,team dataset,133042,133644
+re_8818910591a3,re_c85bbd86f9ff,0.6607,0.8551,,10,3,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_e9af645d52df,team_127,0.6591,0.7507,,1,1,IDEA (Eucentre) via Zenodo,team dataset,921600,267456
+team_019,team_151,0.6589,0.8701,,4,4,team dataset,team dataset,54514,55737
+da_02f0d4c02816,team_128,0.6565,0.7874,,9,0,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_0df0818a18e7,da_82f385bba65a,0.6552,0.8098,,7,10,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,666000,666000
+da_0c3497a564fc,da_a3bf195f2b58,0.6523,0.8642,,8,4,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,480000
+da_3908b2882c23,da_d85a49783d91,0.6509,0.8859,,6,7,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,1228800
+re_397ba448507f,re_90d536bfead3,0.6506,0.6587,,1,9,dch_ecuador2016,dch_ecuador2016,1088000,1088000
+team_013,team_020,0.6464,0.9097,,4,4,team dataset,team dataset,133042,133042
+da_4e49c638b044,da_bfaec01987f0,0.6463,0.8959,,2,5,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+da_bda44f1baa33,team_014,0.6452,0.8995,36,9,9,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_dd0c91ea85bf,team_005,0.6387,0.8342,,10,10,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+re_72257b35bc10,re_7a815d11d14b,0.6386,0.8433,,11,11,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_4e49c638b044,team_071,0.6355,0.9001,,2,11,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+re_48fc68154007,re_fa5833bbf396,0.6347,0.8517,,2,2,dch_nepal2015,dch_nepal2015,1228800,1228800
+op_343224cf8290,op_81ea4731f898,0.3674,0.9345,,1,1,openverse/flickr,openverse/flickr,786432,786432
+re_2ecf1f329426,re_3ed236dc941c,0.5323,0.9276,,10,10,dch_nepal2015,dch_nepal2015,1228800,1228800
+re_6a8730ff7884,re_c0e2bea3b080,0.626,0.6314,,9,9,dch_nepal2015,dch_nepal2015,1228800,1228800
+da_7da41a30babe,we_286e314c385c,0.127,0.9251,,1,7,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Pexels,777600,1093120
+da_1c984ee0e148,da_87659cbe5535,0.6214,0.8321,,2,8,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,666000,1228800
+team_019,team_149,0.6209,0.7551,,4,4,team dataset,team dataset,54514,55076
+da_bfaec01987f0,team_071,0.6208,0.8675,,5,11,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_0cbbd20b9ab9,da_fa0a28c1dce3,0.6193,0.8989,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1091840
+team_019,team_082,0.6169,0.8454,,4,4,team dataset,team dataset,54514,57065
+team_019,team_067,0.6108,0.8562,,4,4,team dataset,team dataset,54514,55076
+re_a3d06f2740ed,re_ab379f8cdd9d,0.6104,0.7909,,10,11,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_d7866185cdb6,team_090,0.2807,0.9096,,1,3,Mendeley Data yfhwfcrfmk,team dataset,1228800,157040
+da_150fec49c501,da_c2106665fa3d,0.6093,0.8105,,7,6,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,1228800,1228800
+re_05cb8e2913d5,re_cddc3810d680,0.6084,0.7109,,11,11,dch_ecuador2016,dch_ecuador2016,1089280,1089280
+re_1e4a1330f9a2,re_8b177660d30c,0.608,0.775,,11,10,dch_ecuador2016,dch_ecuador2016,1089280,1089280
+da_01fdffd7adba,da_269b7079f7ac,0.3849,0.9073,,8,8,Mendeley Data yfhwfcrfmk,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",589824,777600
+da_7da41a30babe,da_d040ef5b14e2,0.4861,0.9072,,1,8,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)","Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",777600,777600
+team_122,team_138,0.6036,0.8778,,0,10,team dataset,team dataset,267456,267456
+we_0cabafbf87b3,we_f4c3cde7e4b1,0.3178,0.9026,,7,6,bridge_reports,bridge_reports,1114772,1032240
+da_115daed9f6e3,da_1b266b83f429,0.6025,0.7723,,5,5,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1091840,1091840
+da_6d2cf43cd5fc,da_d3a0972084dc,0.6018,0.8697,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,920320,1093120
+op_130442cb7623,team_161,0.601,0.8702,,2,1,openverse/flickr,team dataset,699392,200704
+da_28e3cc4b8c8c,da_d27a26751914,0.3778,0.9004,,9,10,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+team_013,team_123,0.6003,0.8955,,4,4,team dataset,team dataset,133042,133644
+da_d7866185cdb6,we_286e314c385c,0.327,0.8997,,1,7,Mendeley Data yfhwfcrfmk,Pexels,1228800,1093120
+da_7da41a30babe,team_023,0.3366,0.8986,,1,6,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,308224
+re_ad003672b8a2,re_ce5d14cb177a,0.4643,0.8968,,5,11,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_9efb64083050,re_a867e62a0098,0.2411,0.8967,,9,7,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_a800de16e2ec,da_b80367b14c06,0.5967,0.6438,,3,9,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+da_93783b5f0bd5,team_026,0.2707,0.8958,,1,1,IDEA (Eucentre) via Zenodo,team dataset,1228800,200704
+da_8a847983c0a3,team_023,0.3963,0.8957,,0,6,Mendeley Data yfhwfcrfmk,team dataset,90000,308224
+we_47fbfaccd242,we_67b9e1fe26f8,0.4174,0.895,,6,6,condition_reports,condition_reports,171124,171124
+da_96c127d5ebcb,da_ac048af3e27a,0.4507,0.8926,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1091840
+re_2a90fe3669d8,re_d16bc5d4cea8,0.3639,0.8925,,10,10,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1088000
+da_b2706290d05a,team_080,0.4113,0.8924,,9,10,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+re_01eff178506c,re_c45557fbc7bd,0.2483,0.8913,,9,10,dch_ecuador2016,dch_ecuador2016,1091840,1088000
+re_1760697454f3,re_bb25ae1cdb3f,0.5906,0.8774,,8,4,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_d3a0972084dc,da_fa0a28c1dce3,0.4856,0.8903,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1091840
+team_023,team_090,0.2038,0.8899,,6,3,team dataset,team dataset,308224,157040
+da_7da41a30babe,da_8a847983c0a3,0.4555,0.8894,,1,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Mendeley Data yfhwfcrfmk,777600,90000
+da_8a847983c0a3,da_d7866185cdb6,0.3534,0.8893,,0,1,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,90000,1228800
+da_bda44f1baa33,team_138,0.3319,0.8893,,9,10,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_ee65b35e1708,we_286e314c385c,0.3287,0.889,,7,7,IDEA (Eucentre) via Zenodo,Pexels,1228800,1093120
+re_4d13b703a5f6,team_026,0.3721,0.889,,2,1,dch_ecuador2016,team dataset,1089280,200704
+da_3908b2882c23,da_73bd3ed3ca8f,0.5153,0.8885,,6,8,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)","Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",777600,777600
+re_89c71910131c,re_d13ef52d0aea,0.2139,0.8884,,4,10,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_c612d8631ceb,da_c86c54146b3d,0.5875,0.709,,10,5,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+da_04a2cd56914b,da_8c18754a7a3b,0.5866,0.7438,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1093120
+da_897d5e679fb4,da_ee00040edfb4,0.5851,0.7041,,0,0,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+da_569589a9adc4,we_31bd655bebf7,0.4817,0.8851,,1,2,Mendeley Data yfhwfcrfmk,Pexels,200704,1091840
+team_089,team_168,0.4611,0.8848,,11,11,team dataset,team dataset,267456,267456
+da_53d298b4b24f,team_084,0.2733,0.8847,,1,6,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,237440
+da_21ca6890910a,da_5561a50226e9,0.3454,0.8845,,6,1,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)","Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",777600,777600
+we_67b9e1fe26f8,we_b95174eed9b4,0.227,0.8842,,6,6,condition_reports,condition_reports,171124,171124
+team_066,team_158,0.4776,0.884,,9,9,team dataset,team dataset,267456,267456
+re_016db4beccb2,re_a6cc304b4725,0.1829,0.8833,,4,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1088000
+da_d7866185cdb6,da_ee65b35e1708,0.2382,0.883,,1,7,Mendeley Data yfhwfcrfmk,IDEA (Eucentre) via Zenodo,1228800,1228800
+da_73599f81b05e,da_a36962e7e3c2,0.5816,0.832,,11,8,Mendeley Data yfhwfcrfmk,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",666000,777600
+team_066,team_074,0.5816,0.8584,,9,9,team dataset,team dataset,267456,267456
+team_049,team_122,0.5077,0.8813,,0,0,team dataset,team dataset,267456,267456
+da_8a847983c0a3,we_286e314c385c,0.3545,0.8811,,0,7,Mendeley Data yfhwfcrfmk,Pexels,90000,1093120
+re_013e6d60afac,re_d13ef52d0aea,0.239,0.881,,9,10,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_c7971c3bb54e,da_da5f2da8f4bd,0.5008,0.8804,,0,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)","Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",777600,777600
+da_93783b5f0bd5,team_083,0.2295,0.8801,,1,3,IDEA (Eucentre) via Zenodo,team dataset,1228800,231672
+we_47fbfaccd242,we_b95174eed9b4,0.2874,0.8791,,6,6,condition_reports,condition_reports,171124,171124
+da_49dc5dd030dd,da_59855cee8431,0.4528,0.8789,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1091840
+da_d7866185cdb6,team_023,0.1724,0.8787,,1,6,Mendeley Data yfhwfcrfmk,team dataset,1228800,308224
+da_a5d4939070ec,team_124,0.4291,0.8776,,10,9,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+team_098,team_182,0.4849,0.8776,,1,0,team dataset,team dataset,200704,200704
+da_ee65b35e1708,team_002,0.2778,0.8775,,7,7,IDEA (Eucentre) via Zenodo,team dataset,1228800,277312
+re_583d9c45c7b8,re_6ec3be0b1ac7,0.4238,0.8775,,2,2,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_38b6d16ecaea,da_d040ef5b14e2,0.2687,0.8772,,7,8,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)","Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",777600,777600
+re_79adf5bb8c60,re_d67171239dfa,0.5769,0.8571,,8,8,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_53d298b4b24f,we_31bd655bebf7,0.4702,0.8768,,1,2,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Pexels,777600,1091840
+da_b2706290d05a,team_135,0.4232,0.8767,,9,10,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_0cbbd20b9ab9,da_0ec9d00245fe,0.5619,0.8767,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1093120
+team_044,we_286e314c385c,0.2467,0.8764,,7,7,team dataset,Pexels,210560,1093120
+op_8ac5bf28d13a,op_ba3f082cd998,0.1907,0.8763,,0,2,openverse/flickr,openverse/flickr,786432,786432
+da_408669129e92,team_099,0.576,0.8303,,10,11,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_26d3179a4bcd,da_40324829f472,0.5757,0.8308,,10,11,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+re_7871a785cf65,re_ba7b9a2dde53,0.2204,0.8755,,4,10,dch_haiti2010,dch_aci133_turkey2023,1228800,1088000
+we_0cabafbf87b3,we_7303ba29aeb1,0.3665,0.8749,,7,7,bridge_reports,bridge_reports,1114772,1032240
+da_569589a9adc4,da_79d53913e620,0.4842,0.8749,,1,7,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,200704,960000
+da_904467e55781,da_fdf66d9fdf87,0.2951,0.8748,,6,7,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,1228800,1228800
+da_07e36cd88caf,da_cc36737f6db6,0.4038,0.8746,,4,4,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,786432,786432
+da_1a7d66665d97,da_45d13137a12d,0.246,0.8746,,6,6,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,1228800
+da_d7866185cdb6,team_012,0.3271,0.8742,,1,7,Mendeley Data yfhwfcrfmk,team dataset,1228800,232512
+re_648642ef1240,re_8348c713d9a3,0.5741,0.8363,,10,1,dch_haiti2010,dch_haiti2010,1228800,1228800
+we_0cabafbf87b3,we_2049c259317d,0.3175,0.874,,7,6,bridge_reports,bridge_reports,1114772,918810
+da_b2706290d05a,team_124,0.2738,0.8739,,9,9,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+re_ce0ff0ce444b,re_d13ef52d0aea,0.211,0.8737,,4,10,dch_lowrise454,dch_aci133_turkey2023,1228800,1228800
+da_ee65b35e1708,team_044,0.3763,0.8735,,7,7,IDEA (Eucentre) via Zenodo,team dataset,1228800,210560
+da_269b7079f7ac,team_084,0.2773,0.8734,,8,6,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,237440
+da_79d53913e620,we_31bd655bebf7,0.4386,0.8732,,7,2,Mendeley Data yfhwfcrfmk,Pexels,960000,1091840
+op_8ac5bf28d13a,op_aeecff03d561,0.2612,0.8731,,0,2,openverse/flickr,openverse/flickr,786432,698368
+team_078,team_143,0.5632,0.8731,,5,5,team dataset,team dataset,184387,184736
+da_8a847983c0a3,team_098,0.2188,0.8726,,0,1,Mendeley Data yfhwfcrfmk,team dataset,90000,200704
+da_0dfe60f1cc6f,da_f37b84010e74,0.1931,0.8726,,6,10,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,786432,1228800
+team_149,team_151,0.5725,0.7457,,4,4,team dataset,team dataset,55076,55737
+da_275fb5254a65,da_4811d0bf3e7d,0.1895,0.8725,,8,7,Mendeley Data yfhwfcrfmk,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",666000,777600
+team_098,team_161,0.3124,0.8724,,1,1,team dataset,team dataset,200704,200704
+da_49e42dad8950,da_b87ca6eb1fc6,0.285,0.8723,,6,7,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,1228800,786432
+da_0cbbd20b9ab9,da_ac048af3e27a,0.2729,0.8722,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1091840
+team_035,team_093,0.3089,0.8717,,10,1,team dataset,team dataset,267456,267456
+da_8c18754a7a3b,da_a49aa50fd033,0.4221,0.8717,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1093120
+da_12aafdea00d0,da_92deb6e47d50,0.2913,0.8716,,6,4,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,786432
+da_53d298b4b24f,team_083,0.3313,0.8716,,1,3,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,231672
+team_012,we_286e314c385c,0.2795,0.8715,,7,7,team dataset,Pexels,232512,1093120
+re_a6cc304b4725,re_d42e064d8706,0.1938,0.8714,,5,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1088000,1228800
+da_269b7079f7ac,da_d7866185cdb6,0.3246,0.8712,,8,1,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Mendeley Data yfhwfcrfmk,777600,1228800
+da_99e4a48bedde,da_f37b84010e74,0.2112,0.8712,,6,10,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,1228800
+re_6b8c93575cf4,re_fcae79233ce3,0.3092,0.871,,4,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_e27ac2482803,team_008,0.571,0.5763,,9,10,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_269b7079f7ac,we_31bd655bebf7,0.3034,0.8708,,8,2,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Pexels,777600,1091840
+da_e7d0c974f5c2,da_ee65b35e1708,0.2546,0.8707,,7,7,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+da_49e42dad8950,da_c00d6900c4ad,0.3394,0.8703,,6,8,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,1228800,150528
+team_161,team_182,0.4503,0.8701,,1,0,team dataset,team dataset,200704,200704
+re_4e9b2a9c2872,re_923fb2ceb246,0.227,0.8701,,2,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_5d4ec98a78f6,re_b4c2c1204191,0.5209,0.87,,1,1,dch_haiti2010,dch_haiti2010,1228800,1228800
+da_7da41a30babe,team_098,0.3683,0.8696,,1,1,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,200704
+team_041,team_073,0.3717,0.8695,,1,1,team dataset,team dataset,267456,267456
+da_40324829f472,team_071,0.5695,0.7925,,11,11,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_269b7079f7ac,we_add3fc982fa5,0.1669,0.8693,,8,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Unsplash,777600,1228800
+da_02f0d4c02816,da_4a69ad4256d1,0.4698,0.8692,,9,9,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+re_305ed8c6f8e3,re_e612ccb76a64,0.3575,0.8691,,10,11,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_269b7079f7ac,da_d040ef5b14e2,0.2991,0.8689,,8,8,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)","Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",777600,777600
+re_583d9c45c7b8,re_a19395a0b77f,0.4516,0.8688,,2,2,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+op_550221a0343a,team_026,0.3375,0.8687,,0,1,openverse/flickr,team dataset,786432,200704
+da_0dfe60f1cc6f,da_99e4a48bedde,0.2198,0.8687,,6,6,dacl10k v2 via Hugging Face Voxel51/dacl10k,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",786432,777600
+da_7da41a30babe,team_044,0.2964,0.8686,,1,7,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,210560
+da_93783b5f0bd5,we_31bd655bebf7,0.3241,0.8686,,1,2,IDEA (Eucentre) via Zenodo,Pexels,1228800,1091840
+da_d7866185cdb6,team_084,0.2495,0.8685,,1,6,Mendeley Data yfhwfcrfmk,team dataset,1228800,237440
+da_1c984ee0e148,da_275fb5254a65,0.5384,0.8683,,2,8,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,666000,666000
+da_269b7079f7ac,we_286e314c385c,0.3915,0.868,,8,7,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Pexels,777600,1093120
+team_080,team_124,0.2197,0.8679,,10,9,team dataset,team dataset,267456,267456
+re_444da9d922a2,re_b9cc425068f7,0.4111,0.8679,,2,0,dch_haiti2010,dch_haiti2010,1228800,1228800
+team_023,team_161,0.2859,0.8678,,6,1,team dataset,team dataset,308224,200704
+da_2dd3f2c76eba,da_af7adcc534c8,0.3807,0.8678,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1093120
+da_269b7079f7ac,team_023,0.423,0.8676,,8,6,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,308224
+team_083,we_31bd655bebf7,0.1696,0.8673,,3,2,team dataset,Pexels,231672,1091840
+re_013e6d60afac,re_1a721002e5e2,0.1105,0.867,,9,4,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_058a94daf324,re_472d11bf2101,0.2189,0.8669,,7,7,dacl10k v2 via Hugging Face Voxel51/dacl10k,dch_aci133_turkey2023,1228800,921600
+re_823e45424551,re_c45557fbc7bd,0.3739,0.8664,,9,10,dch_ecuador2016,dch_ecuador2016,1088000,1088000
+da_38b6d16ecaea,da_7da41a30babe,0.2855,0.8663,,7,1,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)","Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",777600,777600
+da_01fdffd7adba,da_d7866185cdb6,0.3413,0.8663,,8,1,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,589824,1228800
+team_029,team_165,0.5313,0.8663,,3,3,team dataset,team dataset,88548,129360
+team_023,team_098,0.1874,0.8658,,6,1,team dataset,team dataset,308224,200704
+da_99e4a48bedde,da_a4755d9825ab,0.1999,0.8655,,6,7,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,1080000
+da_77ff24e25991,da_a74908c7c41a,0.2161,0.8649,,6,6,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,1228800,1228800
+da_6417dcb7a1f7,da_8a4786773128,0.145,0.8648,,0,0,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,806786,1160652
+da_02f0d4c02816,da_bda44f1baa33,0.2129,0.8647,,9,9,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+team_023,we_286e314c385c,0.2799,0.8647,,6,7,team dataset,Pexels,308224,1093120
+da_058a94daf324,da_99e4a48bedde,0.2546,0.8646,,7,6,dacl10k v2 via Hugging Face Voxel51/dacl10k,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",1228800,777600
+team_084,we_add3fc982fa5,0.1714,0.8646,,6,0,team dataset,Unsplash,237440,1228800
+re_013e6d60afac,re_52c7bff44558,0.1159,0.8646,,9,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+team_084,we_286e314c385c,0.2543,0.8643,,6,7,team dataset,Pexels,237440,1093120
+re_4d25d3049dd1,re_9efb64083050,0.2547,0.8641,,9,9,dch_aci133_turkey2023,dch_aci133_turkey2023,1088000,1228800
+da_ac048af3e27a,da_fa0a28c1dce3,0.296,0.8637,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1091840,1091840
+re_508de0c6e69c,re_fcae79233ce3,0.1751,0.8635,,4,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_8ad4873cbb43,re_cb253b154db3,0.5634,0.8572,,5,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_11d90d218060,re_d13ef52d0aea,0.1547,0.8633,,10,10,dch_lowrise454,dch_aci133_turkey2023,1228800,1228800
+da_01fdffd7adba,we_286e314c385c,0.238,0.8632,,8,7,Mendeley Data yfhwfcrfmk,Pexels,589824,1093120
+team_001,team_161,0.4064,0.8631,,0,1,team dataset,team dataset,200704,200704
+team_002,team_145,0.3317,0.863,,7,8,team dataset,team dataset,277312,329280
+da_0ec9d00245fe,da_fa0a28c1dce3,0.5366,0.863,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1091840
+da_d7866185cdb6,we_31bd655bebf7,0.2959,0.8628,,1,2,Mendeley Data yfhwfcrfmk,Pexels,1228800,1091840
+da_269b7079f7ac,team_090,0.296,0.8627,,8,3,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,157040
+team_001,team_026,0.3921,0.8626,,0,1,team dataset,team dataset,200704,200704
+team_083,team_084,0.1996,0.8625,,3,6,team dataset,team dataset,231672,237440
+da_7da41a30babe,da_d7866185cdb6,0.178,0.8623,,1,1,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Mendeley Data yfhwfcrfmk,777600,1228800
+da_08c106db6261,da_59855cee8431,0.462,0.8623,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1091840
+da_d7866185cdb6,we_add3fc982fa5,0.1363,0.8623,,1,0,Mendeley Data yfhwfcrfmk,Unsplash,1228800,1228800
+re_67f7bcd19d6a,re_923fb2ceb246,0.2004,0.8619,,3,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_1a7d66665d97,team_124,0.1714,0.8616,,6,9,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,267456
+da_83d96d90badb,da_aaf040f7df17,0.2616,0.8615,,6,7,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,1228800,1228800
+da_0cbbd20b9ab9,da_d3a0972084dc,0.549,0.8614,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1093120
+re_013e6d60afac,re_923fb2ceb246,0.1863,0.8609,,9,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_1a721002e5e2,re_d13ef52d0aea,0.1701,0.8607,,4,10,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+co_2698a5cacd43,op_343224cf8290,0.3883,0.8606,,1,1,wikimedia_commons,openverse/flickr,1091840,786432
+da_f37b84010e74,team_124,0.1567,0.8604,,10,9,dacl10k v2 via Hugging Face Voxel51/dacl10k,team dataset,1228800,267456
+da_d7866185cdb6,team_161,0.4753,0.8595,,1,1,Mendeley Data yfhwfcrfmk,team dataset,1228800,200704
+da_1b5c628b3569,da_a394848bec27,0.5595,0.8252,,0,0,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1085440,1085440
+da_d040ef5b14e2,team_084,0.2233,0.8594,,8,6,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,237440
+da_2b79635e618a,team_115,0.2023,0.8589,,11,10,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+re_01eff178506c,re_823e45424551,0.3568,0.8588,,9,9,dch_ecuador2016,dch_ecuador2016,1091840,1088000
+da_7da41a30babe,team_084,0.2316,0.8586,,1,6,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,237440
+re_b76ca68f29a7,re_d2fe925de760,0.4908,0.858,,11,10,dch_nepal2015,dch_nepal2015,1228800,1228800
+co_69b903c6465f,team_145,0.1779,0.8579,,8,8,wikimedia_commons,team dataset,1228800,329280
+re_7f6c4d096931,re_e48372cf4593,0.3543,0.8578,,9,10,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,786432
+co_2b99b4d8cbf0,co_2caf36f5b8c5,0.5292,0.8577,,1,3,wikimedia_commons,wikimedia_commons,930240,928320
+re_016db4beccb2,re_0b5bc993bae2,0.1177,0.8576,,4,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_016db4beccb2,re_d42e064d8706,0.1632,0.8576,,4,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_058a94daf324,da_a4755d9825ab,0.1674,0.8576,,7,7,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,1228800,1080000
+team_034,team_061,0.3538,0.8576,,8,8,team dataset,team dataset,372736,207424
+re_1a721002e5e2,re_4e9b2a9c2872,0.1759,0.8575,,4,2,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_0f087b45e458,re_513c4138ea3e,0.5575,0.7926,,11,11,dch_haiti2010,dch_haiti2010,1228800,1228800
+re_d13ef52d0aea,re_d6b0dc11d71c,0.2979,0.8572,,10,4,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+team_049,team_138,0.4942,0.857,,0,10,team dataset,team dataset,267456,267456
+re_a867e62a0098,re_e1bd1c2bc0bc,0.2516,0.8568,,7,2,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_aa71b9172661,re_a6cc304b4725,0.1297,0.8565,,3,5,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dch_aci133_turkey2023,777600,1088000
+re_2ed17478d2ae,re_62515816d1cd,0.2454,0.8565,,10,9,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_0f0cc9a7d31e,re_a867e62a0098,0.2208,0.8562,,2,7,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_6ec3be0b1ac7,re_a19395a0b77f,0.3136,0.856,,2,2,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_1b5c628b3569,team_026,0.3113,0.8559,,0,1,IDEA (Eucentre) via Zenodo,team dataset,1085440,200704
+da_53d298b4b24f,team_001,0.4559,0.8557,,1,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,200704
+da_4568cadf2cd6,da_77ff24e25991,0.2434,0.8556,,6,6,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,1228800,1228800
+da_96c127d5ebcb,da_d3a0972084dc,0.3262,0.8556,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1093120
+team_002,team_044,0.2553,0.8555,,7,7,team dataset,team dataset,277312,210560
+re_016db4beccb2,re_c45557fbc7bd,0.166,0.8554,,4,10,dch_aci133_turkey2023,dch_ecuador2016,1228800,1088000
+re_69a1191b0045,re_d16bc5d4cea8,0.3106,0.8551,,10,10,dch_aci133_turkey2023,dch_aci133_turkey2023,786432,1088000
+team_090,we_286e314c385c,0.196,0.8548,,3,7,team dataset,Pexels,157040,1093120
+da_69dafa1d6b23,da_b87ca6eb1fc6,0.1917,0.8547,,7,7,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,786432
+da_8a847983c0a3,team_090,0.186,0.8546,,0,3,Mendeley Data yfhwfcrfmk,team dataset,90000,157040
+da_2dd3f2c76eba,da_59855cee8431,0.3831,0.8544,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1091840
+re_016db4beccb2,re_52c7bff44558,0.285,0.854,,4,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+co_bbc249f4e2f5,team_006,0.2566,0.854,,1,7,wikimedia_commons,team dataset,1638400,243712
+da_d040ef5b14e2,team_023,0.199,0.8539,,8,6,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,308224
+da_d7866185cdb6,team_146,0.2198,0.8537,,1,7,Mendeley Data yfhwfcrfmk,team dataset,1228800,245952
+re_1ac55b30c359,re_35abc162dbc5,0.3807,0.8535,,10,11,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_4a69ad4256d1,da_bda44f1baa33,0.2535,0.8531,,9,9,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+re_208d5d2f6c96,re_2dda25b4f003,0.3313,0.853,,3,5,dch_aci133_turkey2023,dch_lowrise454,1228800,1228800
+da_93783b5f0bd5,da_d7866185cdb6,0.2043,0.8528,,1,1,IDEA (Eucentre) via Zenodo,Mendeley Data yfhwfcrfmk,1228800,1228800
+co_2698a5cacd43,op_81ea4731f898,0.1097,0.8528,,1,1,wikimedia_commons,openverse/flickr,1091840,786432
+da_0ff5b8414175,team_095,0.5526,0.7306,,9,9,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+re_013e6d60afac,re_823e45424551,0.2305,0.8525,,9,9,dch_aci133_turkey2023,dch_ecuador2016,1228800,1088000
+da_69dafa1d6b23,da_a4755d9825ab,0.1771,0.8521,,7,7,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,1080000
+re_d13ef52d0aea,re_de41abd09cd1,0.2376,0.8519,,10,6,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_52c7bff44558,re_d13ef52d0aea,0.2432,0.8517,,5,10,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_10bebe9420c4,re_5a91a7b02956,0.2939,0.8515,,8,1,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_923fb2ceb246,re_d13ef52d0aea,0.3114,0.8514,,5,10,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_1a7d66665d97,da_e6c5fcff232b,0.0574,0.8513,,6,8,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,1228800
+da_53d298b4b24f,team_058,0.4312,0.8513,,1,3,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",team dataset,777600,184260
+op_e6305c9ecae7,team_090,0.1406,0.851,,6,3,openverse/flickr,team dataset,701440,157040
+da_0dfe60f1cc6f,da_69dafa1d6b23,0.2352,0.851,,6,7,dacl10k v2 via Hugging Face Voxel51/dacl10k,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",786432,777600
+team_080,team_138,0.3149,0.851,,10,10,team dataset,team dataset,267456,267456
+re_1a721002e5e2,re_a29162438026,0.2044,0.8509,,4,7,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+team_075,team_134,0.5508,0.814,,2,11,team dataset,team dataset,267456,267456
+re_923fb2ceb246,re_fcae79233ce3,0.1754,0.8507,,5,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+team_043,team_061,0.3956,0.8504,,8,8,team dataset,team dataset,205632,207424
+da_269b7079f7ac,da_7da41a30babe,0.2832,0.8504,,8,1,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)","Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",777600,777600
+re_013e6d60afac,re_cb253b154db3,0.2166,0.8504,,9,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_888c6286a0a2,re_de41abd09cd1,0.2557,0.8503,,6,6,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_6d2cf43cd5fc,da_fa0a28c1dce3,0.4983,0.8502,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,920320,1091840
+da_49e42dad8950,da_cb9265f4bfc9,0.4516,0.8502,,6,5,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,1228800,786432
+da_01fdffd7adba,da_7da41a30babe,0.2284,0.8502,,8,1,Mendeley Data yfhwfcrfmk,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",589824,777600
+re_013e6d60afac,re_89c71910131c,0.1286,0.8502,,9,4,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+re_11d90d218060,re_1a721002e5e2,0.2635,0.8501,,10,4,dch_lowrise454,dch_aci133_turkey2023,1228800,1228800
+re_52c7bff44558,re_a6cc304b4725,0.2482,0.85,,5,5,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1088000
+re_a867e62a0098,re_bae2d7105bf5,0.5497,0.8403,,7,8,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_f7545c106cf0,team_045,0.5483,0.6867,,5,11,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_59855cee8431,da_af7adcc534c8,0.5038,0.8476,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1091840,1093120
+da_c9dfeaec9fc5,team_159,0.5084,0.8469,,2,1,IDEA (Eucentre) via Zenodo,team dataset,1091840,301056
+da_8a847983c0a3,team_161,0.5463,0.8455,,0,1,Mendeley Data yfhwfcrfmk,team dataset,90000,200704
+re_12a18760950a,re_fc531f7af0c4,0.5362,0.8441,,10,10,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+team_029,team_125,0.5085,0.8436,,3,3,team dataset,team dataset,88548,32980
+re_8bb59c21b46b,re_c511275bff05,0.5404,0.7565,,9,9,dch_ecuador2016,dch_ecuador2016,1089280,1089280
+da_3d6db781f5fa,da_569589a9adc4,0.5386,0.7836,,2,1,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Mendeley Data yfhwfcrfmk,777600,200704
+team_067,team_151,0.5357,0.8226,,4,4,team dataset,team dataset,55076,55737
+op_27f70c9dab05,op_a7976522be9b,0.5348,0.83,,11,11,openverse/flickr,openverse/flickr,700755,700755
+da_87659cbe5535,da_93c07a5b6084,0.5336,0.8164,,8,11,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,1228800,666000
+team_082,team_151,0.5322,0.8311,,4,4,team dataset,team dataset,57065,55737
+da_3935c368f874,da_96c127d5ebcb,0.532,0.8261,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1093120
+team_073,team_093,0.5296,0.8227,,1,1,team dataset,team dataset,267456,267456
+da_14049bf69dd0,da_5970f8843601,0.5248,0.8276,,6,7,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)","Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",777600,777600
+team_182,we_31bd655bebf7,0.5257,0.8262,,0,2,team dataset,Pexels,200704,1091840
+da_7a2fadbff78a,da_dccf7683a83b,0.5257,0.7139,,7,8,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,589824,666000
+da_77ff24e25991,da_799183fd57c6,0.5236,0.8167,,6,6,dacl10k v2 via Hugging Face Voxel51/dacl10k,dacl10k v2 via Hugging Face Voxel51/dacl10k,1228800,1228800
+da_87659cbe5535,team_163,0.5181,0.8229,,8,2,Mendeley Data yfhwfcrfmk,team dataset,1228800,301504
+da_3d6db781f5fa,da_79d53913e620,0.5216,0.7679,,2,7,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",Mendeley Data yfhwfcrfmk,777600,960000
+re_894ab4b3b3c4,re_90d536bfead3,0.5198,0.8208,,10,9,dch_ecuador2016,dch_ecuador2016,1088000,1088000
+da_3935c368f874,da_ac048af3e27a,0.5205,0.7979,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1091840
+re_3bda1af6818f,re_ea149d6acf55,0.5198,0.7385,,10,11,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1228800
+da_61a64f26cc4d,team_030,0.5196,0.768,,9,9,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_179a8585f663,da_d5f74a35e0fe,0.5097,0.819,,5,7,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1091840,1091840
+re_397ba448507f,re_894ab4b3b3c4,0.5179,0.5854,,1,10,dch_ecuador2016,dch_ecuador2016,1088000,1088000
+team_079,team_120,0.5176,0.8107,,9,9,team dataset,team dataset,267456,267456
+da_c612d8631ceb,da_fceb14643298,0.5161,0.7934,,10,10,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+team_125,team_165,0.5105,0.8157,,3,3,team dataset,team dataset,32980,129360
+da_c86c54146b3d,team_024,0.5149,0.6929,,5,11,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_3935c368f874,da_f66ccc23ccfe,0.5109,0.7793,,11,11,EPFL EESD lap-splice tests via Zenodo,EPFL EESD lap-splice tests via Zenodo,1093120,1093120
+da_00b05ff80121,da_dccf7683a83b,0.5073,0.6004,,1,8,Mendeley Data yfhwfcrfmk,Mendeley Data yfhwfcrfmk,589824,666000
+da_6b4ad49c8152,da_927c85d24450,0.5046,0.7048,,4,3,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+re_1c767b518a90,re_f08e1773c223,0.5043,0.6572,,9,9,dch_haiti2010,dch_haiti2010,1228800,1228800
+da_94a3f399df2f,re_88cfbd69ef63,0.3849,0.788,31,0,0,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1085440,1230080
+da_d20307253b47,re_b4a34a3e5c7d,0.2237,0.7863,32,0,1,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+re_0b6e1b00b0ae,re_8f78917946df,0.4858,0.6436,25,0,0,dch_lowrise454,dch_lowrise454,1228800,1228800
+da_898a11d8e4b2,re_88cfbd69ef63,0.1909,0.774,40,9,0,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1228800,1230080
+re_8f78917946df,re_cd01c04d956c,0.4052,0.7739,29,0,0,dch_lowrise454,dch_lowrise454,1228800,1228800
+da_898a11d8e4b2,team_138,0.3211,0.7688,33,9,10,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_bbca0bc212ac,re_88cfbd69ef63,0.147,0.7578,24,1,0,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1228800,1230080
+re_11685fa5b3ac,re_88cfbd69ef63,0.3941,0.7551,40,0,0,dch_lowrise454,dch_aci133_turkey2023,1228800,1230080
+da_94a3f399df2f,op_550221a0343a,0.3344,0.7488,38,0,0,IDEA (Eucentre) via Zenodo,openverse/flickr,1085440,786432
+re_88cfbd69ef63,re_cd01c04d956c,0.1376,0.7466,18,0,0,dch_aci133_turkey2023,dch_lowrise454,1230080,1228800
+da_0c5a2db93451,da_898a11d8e4b2,0.2039,0.7311,29,6,9,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",IDEA (Eucentre) via Zenodo,777600,1228800
+re_2a20f4785126,re_8f78917946df,0.3297,0.7301,35,1,0,dch_aci133_turkey2023,dch_lowrise454,1088000,1228800
+op_b1f786c11e46,we_7cc2d7ba59de,0.2674,0.727,31,0,6,openverse/flickr,condition_reports,786432,171124
+da_898a11d8e4b2,da_94a3f399df2f,0.2818,0.7252,30,9,0,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1085440
+op_b1f786c11e46,re_671686ee7f58,0.2345,0.7217,39,0,0,openverse/flickr,dch_lowrise454,786432,1228800
+da_898a11d8e4b2,re_cd01c04d956c,0.1732,0.719,25,9,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+da_14049bf69dd0,op_b1f786c11e46,0.2163,0.7152,31,6,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",openverse/flickr,777600,786432
+da_94a3f399df2f,re_cd01c04d956c,0.2328,0.7079,31,0,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1085440,1228800
+da_14049bf69dd0,da_72047a39ed4b,0.1238,0.6989,34,6,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dacl10k v2 via Hugging Face Voxel51/dacl10k,777600,1228800
+da_898a11d8e4b2,op_550221a0343a,0.2011,0.6982,37,9,0,IDEA (Eucentre) via Zenodo,openverse/flickr,1228800,786432
+op_550221a0343a,re_cd01c04d956c,0.1193,0.6968,37,0,0,openverse/flickr,dch_lowrise454,786432,1228800
+da_1b5c628b3569,re_8f78917946df,0.2197,0.6893,28,0,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1085440,1228800
+re_0b6e1b00b0ae,re_2a20f4785126,0.1557,0.685,40,0,1,dch_lowrise454,dch_aci133_turkey2023,1228800,1088000
+da_94a3f399df2f,re_0cbd33e5e743,0.3813,0.6271,35,0,1,IDEA (Eucentre) via Zenodo,usgs_media,1085440,1085440
+da_94a3f399df2f,re_d3708195387d,0.3809,0.6307,32,0,0,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1085440,1228800
+op_b1f786c11e46,team_041,0.2611,0.6785,40,0,1,openverse/flickr,team dataset,786432,267456
+da_bbca0bc212ac,re_cd01c04d956c,0.1703,0.6748,36,1,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+re_88cfbd69ef63,re_8f78917946df,0.2739,0.6747,23,0,0,dch_aci133_turkey2023,dch_lowrise454,1230080,1228800
+da_d20307253b47,re_2a20f4785126,0.2098,0.6727,22,0,1,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1228800,1088000
+re_8f78917946df,re_b4a34a3e5c7d,0.2088,0.6711,35,0,1,dch_lowrise454,dch_lowrise454,1228800,1228800
+re_88cfbd69ef63,re_d3708195387d,0.3672,0.546,39,0,0,dch_aci133_turkey2023,dch_aci133_turkey2023,1230080,1228800
+re_88cfbd69ef63,team_073,0.1685,0.6599,36,0,1,dch_aci133_turkey2023,team dataset,1230080,267456
+da_d20307253b47,re_8f78917946df,0.2283,0.6573,19,0,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+re_68ea17fce480,re_88cfbd69ef63,0.2176,0.6552,31,1,0,dch_ecuador2016,dch_aci133_turkey2023,1089280,1230080
+re_2a20f4785126,re_a34f0c9743de,0.2715,0.6518,40,1,2,dch_aci133_turkey2023,dch_aci133_turkey2023,1088000,1228800
+da_14049bf69dd0,we_7cc2d7ba59de,0.2413,0.6489,26,6,6,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",condition_reports,777600,171124
+op_b1f786c11e46,re_65a6e78ab8e6,0.1792,0.6476,26,0,0,openverse/flickr,dch_lowrise454,786432,1228800
+da_0c5a2db93451,re_d3708195387d,0.1005,0.6461,37,6,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dch_aci133_turkey2023,777600,1228800
+re_0b6e1b00b0ae,team_073,0.0267,0.6458,34,0,1,dch_lowrise454,team dataset,1228800,267456
+da_bbca0bc212ac,re_6a0cbf65de9b,0.2207,0.6418,40,1,1,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1228800,1228800
+re_8f78917946df,team_014,0.2361,0.641,36,0,9,dch_lowrise454,team dataset,1228800,267456
+team_150,team_152,0.1666,0.6402,40,10,11,team dataset,team dataset,306432,267456
+re_6a0cbf65de9b,re_88cfbd69ef63,0.1398,0.6324,40,1,0,dch_aci133_turkey2023,dch_aci133_turkey2023,1228800,1230080
+da_0c5a2db93451,re_617ac53e08d4,0.2404,0.6317,40,6,1,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dch_lowrise454,777600,1228800
+re_cd01c04d956c,team_014,0.0802,0.6264,23,0,9,dch_lowrise454,team dataset,1228800,267456
+da_d20307253b47,re_0b6e1b00b0ae,0.1018,0.6259,20,0,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+co_d30b79bfb8cd,da_94a3f399df2f,0.324,0.5684,38,7,0,wikimedia_commons,IDEA (Eucentre) via Zenodo,1091840,1085440
+op_f2c8f3d0400f,re_0b6e1b00b0ae,0.1081,0.616,34,0,0,openverse/flickr,dch_lowrise454,786432,1228800
+re_0b6e1b00b0ae,team_060,0.0744,0.6122,37,0,1,dch_lowrise454,team dataset,1228800,200704
+re_cd01c04d956c,re_d3708195387d,0.2371,0.612,35,0,0,dch_lowrise454,dch_aci133_turkey2023,1228800,1228800
+da_b2706290d05a,re_8f78917946df,0.2045,0.6111,39,9,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+da_130c9f658360,da_d20307253b47,0.0696,0.61,38,0,0,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+re_2a20f4785126,team_156,0.2254,0.6096,40,1,0,dch_aci133_turkey2023,team dataset,1088000,267456
+re_2a20f4785126,team_060,0.2213,0.6086,39,1,1,dch_aci133_turkey2023,team dataset,1088000,200704
+da_0c5a2db93451,da_94a3f399df2f,0.1299,0.6051,37,6,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",IDEA (Eucentre) via Zenodo,777600,1085440
+da_0c5a2db93451,re_cd01c04d956c,0.1395,0.605,30,6,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dch_lowrise454,777600,1228800
+op_b1f786c11e46,team_154,0.1758,0.6027,39,0,1,openverse/flickr,team dataset,786432,267456
+da_e67eeecb85f1,op_b1f786c11e46,0.2176,0.6002,13,0,0,IDEA (Eucentre) via Zenodo,openverse/flickr,1228800,786432
+da_b2706290d05a,re_cd01c04d956c,0.1291,0.5947,40,9,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+da_14049bf69dd0,re_65a6e78ab8e6,0.1159,0.5937,29,6,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dch_lowrise454,777600,1228800
+da_d20307253b47,op_f2c8f3d0400f,0.1309,0.5916,26,0,0,IDEA (Eucentre) via Zenodo,openverse/flickr,1228800,786432
+da_f6db2e0f4abc,op_b1f786c11e46,0.289,0.5911,33,0,0,IDEA (Eucentre) via Zenodo,openverse/flickr,1228800,786432
+da_a3eccb5bfe60,re_65a6e78ab8e6,0.2873,0.5613,38,6,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+da_72047a39ed4b,op_b1f786c11e46,0.1895,0.5862,23,0,0,dacl10k v2 via Hugging Face Voxel51/dacl10k,openverse/flickr,1228800,786432
+da_898a11d8e4b2,re_d3708195387d,0.1228,0.5772,30,9,0,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1228800,1228800
+da_e67eeecb85f1,re_65a6e78ab8e6,0.1603,0.5756,33,0,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+op_550221a0343a,team_150,0.2699,0.3968,34,0,10,openverse/flickr,team dataset,786432,306432
+da_a3eccb5bfe60,da_f6db2e0f4abc,0.2696,0.4851,35,6,0,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+da_898a11d8e4b2,re_0cbd33e5e743,0.2694,0.5072,31,9,1,IDEA (Eucentre) via Zenodo,usgs_media,1228800,1085440
+da_898a11d8e4b2,re_bd2f73658ff5,0.2684,0.465,36,9,3,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1228800,1228800
+da_898a11d8e4b2,we_a9f5bf3059d7,0.1946,0.568,28,9,6,IDEA (Eucentre) via Zenodo,condition_reports,1228800,786432
+da_310b7485545b,da_d20307253b47,0.1171,0.5648,35,3,0,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+re_0b6e1b00b0ae,re_b4a34a3e5c7d,0.1125,0.5647,38,0,1,dch_lowrise454,dch_lowrise454,1228800,1228800
+da_94a3f399df2f,team_014,0.1726,0.5625,40,0,9,IDEA (Eucentre) via Zenodo,team dataset,1085440,267456
+re_0b6e1b00b0ae,team_156,0.0995,0.5621,40,0,0,dch_lowrise454,team dataset,1228800,267456
+op_f2c8f3d0400f,re_8f78917946df,0.1379,0.5605,33,0,0,openverse/flickr,dch_lowrise454,786432,1228800
+da_94a3f399df2f,we_a9f5bf3059d7,0.2589,0.5503,34,0,6,IDEA (Eucentre) via Zenodo,condition_reports,1085440,786432
+da_e67eeecb85f1,we_7cc2d7ba59de,0.1586,0.557,38,0,6,IDEA (Eucentre) via Zenodo,condition_reports,1228800,171124
+re_8f78917946df,team_150,0.2547,0.427,29,0,10,dch_lowrise454,team dataset,1228800,306432
+da_bbca0bc212ac,re_8f78917946df,0.144,0.5496,39,1,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+op_f2c8f3d0400f,re_b4a34a3e5c7d,0.1815,0.5483,40,0,1,openverse/flickr,dch_lowrise454,786432,1228800
+da_94a3f399df2f,re_bd2f73658ff5,0.244,0.5017,34,0,3,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1085440,1228800
+op_f2c8f3d0400f,re_88cfbd69ef63,0.2437,0.4689,34,0,0,openverse/flickr,dch_aci133_turkey2023,786432,1230080
+da_e67eeecb85f1,da_f6db2e0f4abc,0.2392,0.511,24,0,0,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+re_bd2f73658ff5,re_cd01c04d956c,0.1492,0.536,38,3,0,dch_aci133_turkey2023,dch_lowrise454,1228800,1228800
+da_0c5a2db93451,we_a9f5bf3059d7,0.2358,0.4248,37,6,6,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",condition_reports,777600,786432
+da_d20307253b47,team_156,0.2198,0.5332,34,0,0,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_72047a39ed4b,re_65a6e78ab8e6,0.0902,0.5301,31,0,0,dacl10k v2 via Hugging Face Voxel51/dacl10k,dch_lowrise454,1228800,1228800
+da_d20307253b47,team_073,0.2244,0.5271,34,0,1,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_d20307253b47,re_88cfbd69ef63,0.19,0.5248,36,0,0,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1228800,1230080
+da_130c9f658360,re_8f78917946df,0.1237,0.5247,37,0,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+da_14049bf69dd0,da_e67eeecb85f1,0.0677,0.5243,38,6,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",IDEA (Eucentre) via Zenodo,777600,1228800
+da_72047a39ed4b,da_e67eeecb85f1,0.0658,0.5234,26,0,0,dacl10k v2 via Hugging Face Voxel51/dacl10k,IDEA (Eucentre) via Zenodo,1228800,1228800
+re_0b6e1b00b0ae,re_88cfbd69ef63,0.1259,0.5147,32,0,0,dch_lowrise454,dch_aci133_turkey2023,1228800,1230080
+da_d20307253b47,re_a34f0c9743de,0.1799,0.511,38,0,2,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1228800,1228800
+da_e7f847f9596b,re_8f78917946df,0.1997,0.5091,39,0,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+re_88cfbd69ef63,we_a9f5bf3059d7,0.1915,0.5074,39,0,6,dch_aci133_turkey2023,condition_reports,1230080,786432
+da_72047a39ed4b,we_7cc2d7ba59de,0.0542,0.5058,32,0,6,dacl10k v2 via Hugging Face Voxel51/dacl10k,condition_reports,1228800,171124
+da_0c5a2db93451,re_88cfbd69ef63,0.1069,0.5053,37,6,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",dch_aci133_turkey2023,777600,1230080
+re_88cfbd69ef63,team_014,0.2016,0.505,29,0,9,dch_aci133_turkey2023,team dataset,1230080,267456
+re_88cfbd69ef63,team_156,0.1997,0.4446,36,0,0,dch_aci133_turkey2023,team dataset,1230080,267456
+da_02b06f8918a9,re_88cfbd69ef63,0.1171,0.4981,30,0,0,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1228800,1230080
+da_f6db2e0f4abc,we_7cc2d7ba59de,0.1044,0.4911,38,0,6,IDEA (Eucentre) via Zenodo,condition_reports,1228800,171124
+co_d30b79bfb8cd,da_898a11d8e4b2,0.1858,0.4744,33,7,9,wikimedia_commons,IDEA (Eucentre) via Zenodo,1091840,1228800
+da_02b06f8918a9,re_cd01c04d956c,0.1234,0.4851,37,0,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+re_d3708195387d,we_a9f5bf3059d7,0.1834,0.3812,32,0,6,dch_aci133_turkey2023,condition_reports,1228800,786432
+da_1b5c628b3569,da_d20307253b47,0.0699,0.4804,33,0,0,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1085440,1228800
+da_94a3f399df2f,team_150,0.1792,0.4504,36,0,10,IDEA (Eucentre) via Zenodo,team dataset,1085440,306432
+re_88cfbd69ef63,team_152,0.0673,0.4773,31,0,11,dch_aci133_turkey2023,team dataset,1230080,267456
+da_130c9f658360,team_060,0.177,0.3845,39,0,1,IDEA (Eucentre) via Zenodo,team dataset,1228800,200704
+da_dddd725b92cb,da_f6db2e0f4abc,0.1766,0.3655,40,0,0,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+re_cd01c04d956c,we_a9f5bf3059d7,0.0782,0.4704,33,0,6,dch_lowrise454,condition_reports,1228800,786432
+da_130c9f658360,team_156,0.1703,0.4669,34,0,0,IDEA (Eucentre) via Zenodo,team dataset,1228800,267456
+da_f3b4913c401a,re_cd01c04d956c,0.0483,0.4673,38,1,0,dacl10k v2 via Hugging Face Voxel51/dacl10k,dch_lowrise454,786432,1228800
+re_8f78917946df,team_152,0.0936,0.4659,34,0,11,dch_lowrise454,team dataset,1228800,267456
+da_94a3f399df2f,team_152,0.1037,0.4652,38,0,11,IDEA (Eucentre) via Zenodo,team dataset,1085440,267456
+da_898a11d8e4b2,re_617ac53e08d4,0.1629,0.454,39,9,1,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+op_7e673d908c70,re_8f78917946df,0.1301,0.461,34,1,0,openverse/flickr,dch_lowrise454,697686,1228800
+re_88cfbd69ef63,re_bd2f73658ff5,0.1186,0.461,34,0,3,dch_aci133_turkey2023,dch_aci133_turkey2023,1230080,1228800
+da_72047a39ed4b,da_a3eccb5bfe60,-0.0048,0.456,35,0,6,dacl10k v2 via Hugging Face Voxel51/dacl10k,IDEA (Eucentre) via Zenodo,1228800,1228800
+da_02b06f8918a9,re_8f78917946df,0.1384,0.4492,40,0,0,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+co_233859fa3d38,da_d20307253b47,0.14,0.4025,37,0,0,wikimedia_commons,IDEA (Eucentre) via Zenodo,1228800,1228800
+da_b2706290d05a,re_88cfbd69ef63,0.137,0.4391,35,9,0,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1228800,1230080
+da_130c9f658360,re_88cfbd69ef63,0.1369,0.3737,36,0,0,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1228800,1230080
+da_0c5a2db93451,re_0cbd33e5e743,0.1285,0.3923,38,6,1,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",usgs_media,777600,1085440
+da_d20307253b47,team_060,0.1251,0.347,27,0,1,IDEA (Eucentre) via Zenodo,team dataset,1228800,200704
+da_72047a39ed4b,team_154,0.0229,0.4248,38,0,1,dacl10k v2 via Hugging Face Voxel51/dacl10k,team dataset,1228800,267456
+re_88cfbd69ef63,team_150,0.1174,0.4214,25,0,10,dch_aci133_turkey2023,team dataset,1230080,306432
+da_02b06f8918a9,da_89925d3f60d6,0.1201,0.3099,40,0,9,IDEA (Eucentre) via Zenodo,IDEA (Eucentre) via Zenodo,1228800,1228800
+co_d30b79bfb8cd,re_d3708195387d,0.1161,0.3489,39,7,0,wikimedia_commons,dch_aci133_turkey2023,1091840,1228800
+da_e7f847f9596b,re_88cfbd69ef63,0.115,0.3802,35,0,0,IDEA (Eucentre) via Zenodo,dch_aci133_turkey2023,1228800,1230080
+da_130c9f658360,team_150,0.1089,0.3103,39,0,10,IDEA (Eucentre) via Zenodo,team dataset,1228800,306432
+da_72047a39ed4b,re_c64c8a14b1d8,0.0533,0.4073,39,0,3,dacl10k v2 via Hugging Face Voxel51/dacl10k,dch_lowrise454,1228800,1228800
+da_72047a39ed4b,da_f6db2e0f4abc,0.0964,0.3303,20,0,0,dacl10k v2 via Hugging Face Voxel51/dacl10k,IDEA (Eucentre) via Zenodo,1228800,1228800
+da_d20307253b47,op_7e673d908c70,0.0962,0.3276,37,0,1,IDEA (Eucentre) via Zenodo,openverse/flickr,1228800,697686
+da_14049bf69dd0,da_f6db2e0f4abc,0.0941,0.3937,24,6,0,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)",IDEA (Eucentre) via Zenodo,777600,1228800
+da_02b06f8918a9,re_b4a34a3e5c7d,0.0462,0.3724,39,0,1,IDEA (Eucentre) via Zenodo,dch_lowrise454,1228800,1228800
+op_f2c8f3d0400f,team_060,0.0549,0.3527,39,0,1,openverse/flickr,team dataset,786432,200704
+co_1558f7e0f3fc,da_94a3f399df2f,0.0217,0.262,40,9,0,wikimedia_commons,IDEA (Eucentre) via Zenodo,1093120,1085440

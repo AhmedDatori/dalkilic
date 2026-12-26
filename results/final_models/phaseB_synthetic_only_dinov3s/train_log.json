@@ -1,0 +1,101 @@
+{
+ "model": "dinov3_s",
+ "seed": 20261220,
+ "n_train": 4008,
+ "steps_per_epoch": 126,
+ "schedule_steps": 1890,
+ "warmup_steps": 126,
+ "steps_done": 1008,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_loss": 1.7157,
+   "element_loss": 0.9599,
+   "damage_loss": 0.7559,
+   "steps_done": 126,
+   "backbone_lr_last_step": 2.976e-05,
+   "head_lr_last_step": 0.0009921,
+   "seconds": 8.8
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.7145,
+   "element_loss": 0.3976,
+   "damage_loss": 0.317,
+   "steps_done": 252,
+   "backbone_lr_last_step": 2.963e-05,
+   "head_lr_last_step": 0.0009877,
+   "seconds": 8.2
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.6761,
+   "element_loss": 0.3737,
+   "damage_loss": 0.3025,
+   "steps_done": 378,
+   "backbone_lr_last_step": 2.853e-05,
+   "head_lr_last_step": 0.0009509,
+   "seconds": 8.3
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.6654,
+   "element_loss": 0.366,
+   "damage_loss": 0.2995,
+   "steps_done": 504,
+   "backbone_lr_last_step": 2.674e-05,
+   "head_lr_last_step": 0.0008915,
+   "seconds": 8.4
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.6603,
+   "element_loss": 0.3628,
+   "damage_loss": 0.2975,
+   "steps_done": 630,
+   "backbone_lr_last_step": 2.437e-05,
+   "head_lr_last_step": 0.0008124,
+   "seconds": 8.4
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.6563,
+   "element_loss": 0.3601,
+   "damage_loss": 0.2962,
+   "steps_done": 756,
+   "backbone_lr_last_step": 2.153e-05,
+   "head_lr_last_step": 0.0007177,
+   "seconds": 8.5
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.6513,
+   "element_loss": 0.3561,
+   "damage_loss": 0.2952,
+   "steps_done": 882,
+   "backbone_lr_last_step": 1.836e-05,
+   "head_lr_last_step": 0.0006121,
+   "seconds": 8.5
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.6504,
+   "element_loss": 0.356,
+   "damage_loss": 0.2945,
+   "steps_done": 1008,
+   "backbone_lr_last_step": 1.503e-05,
+   "head_lr_last_step": 0.0005009,
+   "seconds": 8.4
+  }
+ ],
+ "loss_check": {
+  "all_finite": true,
+  "falls_every_epoch": true
+ },
+ "seconds": {
+  "cache": 1.2,
+  "train": 67.5,
+  "total_script": 117.9
+ },
+ "gpu": "NVIDIA L4"
+}

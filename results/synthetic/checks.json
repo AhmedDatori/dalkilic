@@ -1,0 +1,2481 @@
+{
+ "near_copy_threshold": 10,
+ "dup_threshold": 6,
+ "flags": [
+  {
+   "task_id": "syn_BM_f4_0002",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_SL_f4_0002",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_CM_f0_0002",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f1_0003",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_WH_f1_0004",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_SH_f2_0004",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Medium"
+  },
+  {
+   "task_id": "syn_CM_f1_0004",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_CH_f1_0004",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_WM_f0_0004",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_WH_f0_0003",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_BM_f4_0004",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BH_f1_0003",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Low"
+  },
+  {
+   "task_id": "syn_SM_f0_0004",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Low"
+  },
+  {
+   "task_id": "syn_SH_f1_0004",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Low"
+  },
+  {
+   "task_id": "syn_CM_f0_0004",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_SH_f4_0007",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Medium"
+  },
+  {
+   "task_id": "syn_CL_f4_0006",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f4_0007",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_CH_f0_0006",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_WH_f2_0010",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Medium"
+  },
+  {
+   "task_id": "syn_BM_f3_0007",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BH_f0_0008",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_SM_f2_0009",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SH_f1_0008",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_CL_f0_0007",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Medium"
+  },
+  {
+   "task_id": "syn_WM_f4_0008",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WH_f3_0008",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_BM_f0_0007",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Low"
+  },
+  {
+   "task_id": "syn_SL_f4_0010",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Medium"
+  },
+  {
+   "task_id": "syn_SM_f3_0009",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_CH_f3_0012",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WL_f4_0013",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f1_0010",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f4_0011",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BM_f3_0011",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BH_f1_0009",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_SL_f4_0015",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_SM_f1_0012",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_SH_f0_0011",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_CL_f0_0011",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_CM_f4_0012",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_CH_f0_0010",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WL_f2_0010",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f0_0013",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f3_0014",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BM_f1_0012",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BH_f0_0013",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WL_f0_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f0_0016",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f1_0016",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f4_0018",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f0_0015",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f1_0015",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f0_0014",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f4_0015",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f3_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f3_0016",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f4_0014",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f3_0014",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f1_0012",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f4_0015",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f2_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f0_0016",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_SL_f4_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f3_0015",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f4_0013",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f3_0015",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f3_0018",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f0_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f1_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f0_0014",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f2_0022",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f1_0016",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f2_0022",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f4_0016",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f2_0013",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f3_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f4_0015",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f3_0015",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f3_0013",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f1_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f3_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f0_0018",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f2_0014",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f3_0018",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f3_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f1_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f0_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f2_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f4_0014",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f4_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f4_0019",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f2_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f4_0016",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f3_0016",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BH_f4_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Low"
+  },
+  {
+   "task_id": "syn_SM_f1_0019",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Low"
+  },
+  {
+   "task_id": "syn_SH_f4_0019",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Low"
+  },
+  {
+   "task_id": "syn_CM_f4_0019",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_CH_f4_0022",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_WM_f4_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_WH_f3_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_BM_f0_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Low"
+  },
+  {
+   "task_id": "syn_BH_f1_0015",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Low"
+  },
+  {
+   "task_id": "syn_SM_f4_0019",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Low"
+  },
+  {
+   "task_id": "syn_SH_f1_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Low"
+  },
+  {
+   "task_id": "syn_CM_f2_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_CH_f2_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_WM_f2_0024",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_WH_f4_0018",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_BH_f0_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/High"
+  },
+  {
+   "task_id": "syn_SL_f0_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Low"
+  },
+  {
+   "task_id": "syn_SM_f3_0019",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Medium"
+  },
+  {
+   "task_id": "syn_SH_f3_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/High"
+  },
+  {
+   "task_id": "syn_CL_f1_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Low"
+  },
+  {
+   "task_id": "syn_CM_f3_0019",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Medium"
+  },
+  {
+   "task_id": "syn_CH_f0_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/High"
+  },
+  {
+   "task_id": "syn_WL_f0_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Low"
+  },
+  {
+   "task_id": "syn_WM_f1_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Medium"
+  },
+  {
+   "task_id": "syn_WH_f1_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/High"
+  },
+  {
+   "task_id": "syn_BL_f0_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Low"
+  },
+  {
+   "task_id": "syn_BM_f1_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Medium"
+  },
+  {
+   "task_id": "syn_BH_f3_0019",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/High"
+  },
+  {
+   "task_id": "syn_SL_f2_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Low"
+  },
+  {
+   "task_id": "syn_SM_f1_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Medium"
+  },
+  {
+   "task_id": "syn_SH_f4_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/High"
+  },
+  {
+   "task_id": "syn_CL_f3_0025",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Low"
+  },
+  {
+   "task_id": "syn_CM_f4_0020",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Medium"
+  },
+  {
+   "task_id": "syn_CH_f4_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/High"
+  },
+  {
+   "task_id": "syn_WL_f3_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Low"
+  },
+  {
+   "task_id": "syn_WM_f4_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Medium"
+  },
+  {
+   "task_id": "syn_WH_f3_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/High"
+  },
+  {
+   "task_id": "syn_BL_f2_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Unclear/Low"
+  },
+  {
+   "task_id": "syn_BH_f1_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/unclear"
+  },
+  {
+   "task_id": "syn_SL_f0_0022",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/unclear"
+  },
+  {
+   "task_id": "syn_SM_f3_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/unclear"
+  },
+  {
+   "task_id": "syn_SH_f3_0022",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/unclear"
+  },
+  {
+   "task_id": "syn_CL_f4_0018",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/unclear"
+  },
+  {
+   "task_id": "syn_CM_f3_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/unclear"
+  },
+  {
+   "task_id": "syn_CH_f1_0026",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/unclear"
+  },
+  {
+   "task_id": "syn_WL_f2_0018",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/unclear"
+  },
+  {
+   "task_id": "syn_WM_f4_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/unclear"
+  },
+  {
+   "task_id": "syn_WH_f2_0029",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/unclear"
+  },
+  {
+   "task_id": "syn_BL_f0_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/unclear"
+  },
+  {
+   "task_id": "syn_BM_f4_0027",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "/"
+  },
+  {
+   "task_id": "syn_BH_f2_0027",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "/"
+  },
+  {
+   "task_id": "syn_SL_f3_0017",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "/"
+  },
+  {
+   "task_id": "syn_SM_f2_0026",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "/"
+  },
+  {
+   "task_id": "syn_SH_f1_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "/"
+  },
+  {
+   "task_id": "syn_CL_f1_0019",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "/"
+  },
+  {
+   "task_id": "syn_CM_f1_0026",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "/"
+  },
+  {
+   "task_id": "syn_CH_f2_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "/"
+  },
+  {
+   "task_id": "syn_WL_f1_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "/"
+  },
+  {
+   "task_id": "syn_BM_f3_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_BH_f0_0024",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_SL_f4_0029",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_SM_f0_0025",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_SH_f0_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CL_f3_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f0_0024",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_BH_f2_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Medium"
+  },
+  {
+   "task_id": "syn_SM_f3_0022",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f2_0032",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Medium"
+  },
+  {
+   "task_id": "syn_CM_f3_0022",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f2_0019",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_WM_f4_0024",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WH_f0_0019",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_BL_f0_0026",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f0_0022",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f4_0032",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f3_0024",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f0_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f3_0024",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f0_0029",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f0_0027",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f2_0026",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f1_0025",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f2_0035",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f0_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f2_0035",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f2_0026",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f3_0029",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f3_0027",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BM_f2_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_BH_f4_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_SL_f0_0027",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_SM_f0_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_SH_f0_0025",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_CL_f0_0025",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_CM_f2_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_CH_f2_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_WH_f3_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_BL_f2_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_BM_f4_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_BH_f3_0026",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_SL_f3_0021",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_SM_f3_0026",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_SH_f1_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_CL_f1_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_CM_f3_0026",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_CH_f3_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_WL_f3_0031",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_WM_f0_0029",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_BL_f4_0026",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A beam/Low"
+  },
+  {
+   "task_id": "syn_BM_f3_0026",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A beam/Medium"
+  },
+  {
+   "task_id": "syn_BH_f0_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A beam/High"
+  },
+  {
+   "task_id": "syn_SL_f2_0039",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A slab/Low"
+  },
+  {
+   "task_id": "syn_SM_f2_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A slab/Medium"
+  },
+  {
+   "task_id": "syn_SH_f0_0026",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A slab/High"
+  },
+  {
+   "task_id": "syn_CL_f2_0039",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A column/Low"
+  },
+  {
+   "task_id": "syn_CH_f3_0029",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A column/High"
+  },
+  {
+   "task_id": "syn_WL_f2_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A wall/Low"
+  },
+  {
+   "task_id": "syn_WH_f0_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A wall/High"
+  },
+  {
+   "task_id": "syn_BL_f3_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A beam/Low"
+  },
+  {
+   "task_id": "syn_BM_f1_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A beam/Medium"
+  },
+  {
+   "task_id": "syn_BH_f3_0027",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A beam/High"
+  },
+  {
+   "task_id": "syn_SL_f4_0036",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A slab/Low"
+  },
+  {
+   "task_id": "syn_SM_f3_0027",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A slab/Medium"
+  },
+  {
+   "task_id": "syn_SH_f2_0036",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A slab/High"
+  },
+  {
+   "task_id": "syn_CL_f4_0023",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A column/Low"
+  },
+  {
+   "task_id": "syn_CM_f0_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A column/Medium"
+  },
+  {
+   "task_id": "syn_CH_f1_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A column/High"
+  },
+  {
+   "task_id": "syn_WL_f4_0031",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A wall/Low"
+  },
+  {
+   "task_id": "syn_WM_f1_0024",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A wall/Medium"
+  },
+  {
+   "task_id": "syn_WH_f2_0037",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "A wall/High"
+  },
+  {
+   "task_id": "syn_BM_f2_0035",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BH_f2_0035",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_SL_f2_0040",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Medium"
+  },
+  {
+   "task_id": "syn_SM_f0_0032",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SH_f2_0037",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Low"
+  },
+  {
+   "task_id": "syn_CL_f3_0036",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Medium"
+  },
+  {
+   "task_id": "syn_CH_f4_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_WL_f3_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WM_f4_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_WH_f2_0038",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Medium"
+  },
+  {
+   "task_id": "syn_BL_f0_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_BM_f4_0035",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_BH_f4_0035",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_SL_f4_0037",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_SM_f1_0029",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_SH_f3_0029",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_CL_f2_0040",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_CM_f1_0034",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_CH_f1_0034",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_WL_f1_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_WM_f0_0031",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_WH_f3_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_BL_f2_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_BM_f3_0027",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_BH_f0_0031",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_SL_f0_0029",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_SM_f2_0034",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_SH_f1_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_CL_f0_0027",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_CM_f2_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_WL_f4_0032",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_WM_f3_0031",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_WH_f4_0027",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/Low"
+  },
+  {
+   "task_id": "syn_CL_f0_0029",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_WL_f3_0036",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Medium"
+  },
+  {
+   "task_id": "syn_CL_f4_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Medium"
+  },
+  {
+   "task_id": "syn_CM_f1_0040",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CH_f4_0039",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Medium"
+  },
+  {
+   "task_id": "syn_WH_f2_0045",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_BH_f4_0042",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Medium"
+  },
+  {
+   "task_id": "syn_SM_f4_0035",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_CL_f1_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_CH_f0_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_WL_f4_0039",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WM_f0_0038",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_WH_f4_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BL_f1_0038",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Medium"
+  },
+  {
+   "task_id": "syn_BM_f1_0035",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Low"
+  },
+  {
+   "task_id": "syn_BH_f3_0034",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_SL_f1_0028",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Low"
+  },
+  {
+   "task_id": "syn_SH_f0_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Medium"
+  },
+  {
+   "task_id": "syn_CL_f4_0029",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f0_0038",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_CH_f2_0037",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_WL_f1_0037",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_WM_f3_0038",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_BL_f0_0037",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_BM_f3_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_BH_f0_0038",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f2_0037",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_BH_f2_0044",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WL_f2_0032",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Medium"
+  },
+  {
+   "task_id": "syn_WM_f1_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_BL_f4_0036",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f3_0036",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BH_f1_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Low"
+  },
+  {
+   "task_id": "syn_SL_f3_0030",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f1_0039",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Low"
+  },
+  {
+   "task_id": "syn_SH_f0_0036",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Low"
+  },
+  {
+   "task_id": "syn_CM_f4_0039",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CH_f0_0033",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/Low"
+  },
+  {
+   "task_id": "syn_WL_f4_0043",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WH_f0_0032",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/Low"
+  },
+  {
+   "task_id": "syn_BL_f3_0046",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BH_f2_0048",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/Medium"
+  },
+  {
+   "task_id": "syn_SL_f4_0050",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SH_f2_0050",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/Medium"
+  },
+  {
+   "task_id": "syn_CM_f1_0046",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f0_0045",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f0_0042",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f1_0042",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f4_0048",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f1_0031",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f4_0039",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f3_0049",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f0_0042",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f3_0045",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f3_0042",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f0_0041",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f1_0039",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f2_0055",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f0_0044",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_WM_f3_0048",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f3_0053",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f4_0055",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f4_0058",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f0_0050",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f4_0037",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f0_0048",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f1_0047",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f2_0055",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f4_0042",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f3_0042",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f2_0063",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f2_0053",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f2_0063",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f1_0053",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f0_0052",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_SH_f2_0061",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/high"
+  },
+  {
+   "task_id": "syn_WL_f2_0039",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/low"
+  },
+  {
+   "task_id": "syn_WM_f0_0051",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/medium"
+  },
+  {
+   "task_id": "syn_WH_f0_0039",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/high"
+  },
+  {
+   "task_id": "syn_BL_f3_0056",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/low"
+  },
+  {
+   "task_id": "syn_BM_f1_0047",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/medium"
+  },
+  {
+   "task_id": "syn_BH_f0_0051",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "unclear/high"
+  },
+  {
+   "task_id": "syn_SM_f0_0060",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SH_f0_0050",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_CL_f0_0050",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_CM_f2_0056",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_CH_f3_0056",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_WL_f0_0062",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_WM_f1_0046",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_WH_f3_0056",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BL_f2_0056",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f4_0066",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f3_0042",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SM_f3_0052",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SH_f1_0056",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_CL_f1_0046",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_CM_f3_0052",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_CH_f4_0062",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_WL_f3_0062",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_WM_f0_0058",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_WH_f1_0062",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BL_f1_0058",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f0_0048",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f1_0043",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f1_0055",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f4_0045",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f4_0055",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f1_0057",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f4_0057",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f0_0057",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f4_0067",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f0_0055",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f0_0061",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f0_0051",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f2_0057",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f0_0063",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f0_0059",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f2_0057",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f3_0051",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_WL_f4_0069",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f0_0067",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f2_0065",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_BM_f1_0062",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f0_0063",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f1_0063",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_CL_f0_0058",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_CM_f2_0065",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Column/High"
+  },
+  {
+   "task_id": "syn_WL_f0_0072",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_WM_f3_0067",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Wall/High"
+  },
+  {
+   "task_id": "syn_BL_f1_0067",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Beam/High"
+  },
+  {
+   "task_id": "syn_SL_f4_0081",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_SM_f0_0070",
+   "kind": "reading_mismatch",
+   "effort": "high",
+   "seen": "Slab/High"
+  },
+  {
+   "task_id": "syn_WL_f3_0013",
+   "other": "syn_WL_f3_0060",
+   "kind": "synthetic_duplicate",
+   "distance": 6
+  },
+  {
+   "task_id": "syn_BL_f3_0020",
+   "other": "syn_SM_f2_0055",
+   "kind": "synthetic_duplicate",
+   "distance": 6
+  }
+ ],
+ "failed": [
+  {
+   "task_id": "syn_BL_f3_0004",
+   "class": "Beam/Low",
+   "fold": "3",
+   "tries": 2,
+   "reason": "Damage was not clearly visible at the requested severity in the generated image."
+  },
+  {
+   "task_id": "syn_CL_f1_0003",
+   "class": "Column/Low",
+   "fold": "1",
+   "tries": 2,
+   "reason": "Damage was not clearly visible at the requested severity in the generated image."
+  },
+  {
+   "task_id": "syn_WL_f2_0003",
+   "class": "Wall/Low",
+   "fold": "2",
+   "tries": 2,
+   "reason": "Damage was not clearly visible at the requested severity in the generated image."
+  },
+  {
+   "task_id": "syn_BL_f1_0004",
+   "class": "Beam/Low",
+   "fold": "1",
+   "tries": 2,
+   "reason": "Damage was not clearly visible at the requested severity in the generated image."
+  },
+  {
+   "task_id": "syn_SL_f2_0005",
+   "class": "Slab/Low",
+   "fold": "2",
+   "tries": 2,
+   "reason": "Damage was not clearly visible at the requested severity in the generated image."
+  },
+  {
+   "task_id": "syn_CL_f4_0003",
+   "class": "Column/Low",
+   "fold": "4",
+   "tries": 2,
+   "reason": "Damage was not clearly visible at the requested severity in the generated image."
+  },
+  {
+   "task_id": "syn_WL_f4_0004",
+   "class": "Wall/Low",
+   "fold": "4",
+   "tries": 2,
+   "reason": "Damage was not clearly visible at the requested severity in the generated image."
+  },
+  {
+   "task_id": "syn_BM_f2_0027",
+   "class": "Beam/Medium",
+   "fold": "2",
+   "tries": 2,
+   "reason": "too small 2166x726"
+  },
+  {
+   "task_id": "syn_WM_f1_0019",
+   "class": "Wall/Medium",
+   "fold": "1",
+   "tries": 2,
+   "reason": null
+  },
+  {
+   "task_id": "syn_WH_f3_0023",
+   "class": "Wall/High",
+   "fold": "3",
+   "tries": 2,
+   "reason": null
+  },
+  {
+   "task_id": "syn_BL_f2_0023",
+   "class": "Beam/Low",
+   "fold": "2",
+   "tries": 2,
+   "reason": null
+  },
+  {
+   "task_id": "syn_WL_f0_0026",
+   "class": "Wall/Low",
+   "fold": "0",
+   "tries": 2,
+   "reason": "Visual check did not clearly meet the requested damage level."
+  },
+  {
+   "task_id": "syn_WM_f0_0024",
+   "class": "Wall/Medium",
+   "fold": "0",
+   "tries": 2,
+   "reason": "Visual check did not clearly meet the requested damage level."
+  },
+  {
+   "task_id": "syn_BM_f2_0044",
+   "class": "Beam/Medium",
+   "fold": "2",
+   "tries": 2,
+   "reason": "too small 2170x725"
+  },
+  {
+   "task_id": "syn_BM_f2_0056",
+   "class": "Beam/Medium",
+   "fold": "2",
+   "tries": 2,
+   "reason": "too small 2076x757"
+  },
+  {
+   "task_id": "syn_BM_f2_0077",
+   "class": "Beam/Medium",
+   "fold": "2",
+   "tries": 2,
+   "reason": "too small 2172x724"
+  }
+ ],
+ "slips_per_effort": {
+  "high": {
+   "identical_file": 0,
+   "reading_mismatch": 390
+  }
+ },
+ "slips_note": "identical_file counts task records (not invalid packets) whose PNG equals another task's; the 9 invalid medium packets of 11:22 (5 with 24 identical files each) are not included",
+ "n_done": 4008,
+ "pending_check": "neural-feature copy check (needs Colab): not run in this job"
+}

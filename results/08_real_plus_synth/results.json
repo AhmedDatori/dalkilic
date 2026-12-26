@@ -1,0 +1,7171 @@
+{
+ "phase": "8: a model trained on the real photos and the synthetic images together",
+ "model": "dinov3_s, both heads, 224 px",
+ "rotations": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "partial": false,
+ "n_runs_mix": 10,
+ "failed_runs": [],
+ "B": 4000,
+ "seed": 20261220,
+ "arms": {
+  "real": "real photos only (phase 7 run; the study's model)",
+  "synth": "synthetic images only (phase 7 run)",
+  "mix": "real photos and synthetic images together"
+ },
+ "selections": {
+  "real|rv": "real photos only",
+  "synth|sv": "synthetic images only",
+  "mix|rv": "real + synthetic",
+  "mix|pooled": "real + synthetic (chosen on pooled validation)"
+ },
+ "tests": {
+  "rt": "real test photos",
+  "st": "synthetic test images",
+  "all": "real and synthetic test images together"
+ },
+ "n_test": {
+  "rt": 1704,
+  "st": 4008,
+  "all": 5712
+ },
+ "rule": "clear only if the 95% interval excludes zero AND at least 4 of 5 folds agree with the sign; otherwise no measurable difference (fixed before any number existed)",
+ "choice_rules": {
+  "real|rv": "real validation photos (as in the study)",
+  "synth|sv": "synthetic validation images (phase 7's main rule)",
+  "mix|rv": "real validation photos (main rule for the mixed model)",
+  "mix|pooled": "real and synthetic validation images pooled (second reading)"
+ },
+ "unit": "F1 and percentages in points; differences are first minus second, pooled over the test folds",
+ "chance": {
+  "element_right_pct": 25.0,
+  "damage_right_pct": 33.3,
+  "both_right_pct": 8.3
+ },
+ "n_train_per_rotation": {
+  "real": [
+   1060,
+   998,
+   987,
+   1028,
+   1039
+  ],
+  "synth": [
+   2493,
+   2348,
+   2322,
+   2418,
+   2443
+  ],
+  "mix": [
+   3553,
+   3346,
+   3309,
+   3446,
+   3482
+  ]
+ },
+ "mean_train_seconds_per_run": {
+  "real": 71.5,
+  "synth": 167.2,
+  "mix": 257.3
+ },
+ "choices": {
+  "real|rv": [
+   {
+    "rotation": 0,
+    "lr": 0.0001,
+    "epoch": 6,
+    "chosen_on": "rv_score",
+    "val_score": 0.6234,
+    "rv_score": 0.6234,
+    "sv_score": 0.8453,
+    "pooled_val_score": 0.7783,
+    "n_train": 1060,
+    "train_seconds": 74.1
+   },
+   {
+    "rotation": 1,
+    "lr": 0.0001,
+    "epoch": 5,
+    "chosen_on": "rv_score",
+    "val_score": 0.6556,
+    "rv_score": 0.6556,
+    "sv_score": 0.8654,
+    "pooled_val_score": 0.8024,
+    "n_train": 998,
+    "train_seconds": 69.2
+   },
+   {
+    "rotation": 2,
+    "lr": 3e-05,
+    "epoch": 7,
+    "chosen_on": "rv_score",
+    "val_score": 0.6608,
+    "rv_score": 0.6608,
+    "sv_score": 0.9024,
+    "pooled_val_score": 0.8299,
+    "n_train": 987,
+    "train_seconds": 69.5
+   },
+   {
+    "rotation": 3,
+    "lr": 3e-05,
+    "epoch": 6,
+    "chosen_on": "rv_score",
+    "val_score": 0.6426,
+    "rv_score": 0.6426,
+    "sv_score": 0.7615,
+    "pooled_val_score": 0.7269,
+    "n_train": 1028,
+    "train_seconds": 72.3
+   },
+   {
+    "rotation": 4,
+    "lr": 3e-05,
+    "epoch": 7,
+    "chosen_on": "rv_score",
+    "val_score": 0.6563,
+    "rv_score": 0.6563,
+    "sv_score": 0.881,
+    "pooled_val_score": 0.813,
+    "n_train": 1039,
+    "train_seconds": 73.1
+   }
+  ],
+  "synth|sv": [
+   {
+    "rotation": 0,
+    "lr": 3e-05,
+    "epoch": 6,
+    "chosen_on": "sv_score",
+    "val_score": 0.9947,
+    "rv_score": 0.6202,
+    "sv_score": 0.9947,
+    "pooled_val_score": 0.8848,
+    "n_train": 2493,
+    "train_seconds": 172.9
+   },
+   {
+    "rotation": 1,
+    "lr": 0.0001,
+    "epoch": 12,
+    "chosen_on": "sv_score",
+    "val_score": 0.9962,
+    "rv_score": 0.6281,
+    "sv_score": 0.9962,
+    "pooled_val_score": 0.8876,
+    "n_train": 2348,
+    "train_seconds": 163.3
+   },
+   {
+    "rotation": 2,
+    "lr": 3e-05,
+    "epoch": 11,
+    "chosen_on": "sv_score",
+    "val_score": 0.9969,
+    "rv_score": 0.6293,
+    "sv_score": 0.9969,
+    "pooled_val_score": 0.8879,
+    "n_train": 2322,
+    "train_seconds": 162.6
+   },
+   {
+    "rotation": 3,
+    "lr": 0.0001,
+    "epoch": 8,
+    "chosen_on": "sv_score",
+    "val_score": 0.9981,
+    "rv_score": 0.5631,
+    "sv_score": 0.9981,
+    "pooled_val_score": 0.8736,
+    "n_train": 2418,
+    "train_seconds": 167.3
+   },
+   {
+    "rotation": 4,
+    "lr": 0.0001,
+    "epoch": 9,
+    "chosen_on": "sv_score",
+    "val_score": 0.9953,
+    "rv_score": 0.6058,
+    "sv_score": 0.9953,
+    "pooled_val_score": 0.8808,
+    "n_train": 2443,
+    "train_seconds": 169.4
+   }
+  ],
+  "mix|rv": [
+   {
+    "rotation": 0,
+    "lr": 0.0001,
+    "epoch": 5,
+    "chosen_on": "rv_score",
+    "val_score": 0.6578,
+    "rv_score": 0.6578,
+    "sv_score": 0.986,
+    "pooled_val_score": 0.8882,
+    "n_train": 3553,
+    "train_seconds": 345.1
+   },
+   {
+    "rotation": 1,
+    "lr": 3e-05,
+    "epoch": 7,
+    "chosen_on": "rv_score",
+    "val_score": 0.677,
+    "rv_score": 0.677,
+    "sv_score": 0.9911,
+    "pooled_val_score": 0.8977,
+    "n_train": 3346,
+    "train_seconds": 231.1
+   },
+   {
+    "rotation": 2,
+    "lr": 0.0001,
+    "epoch": 7,
+    "chosen_on": "rv_score",
+    "val_score": 0.6816,
+    "rv_score": 0.6816,
+    "sv_score": 0.9942,
+    "pooled_val_score": 0.9007,
+    "n_train": 3309,
+    "train_seconds": 229.8
+   },
+   {
+    "rotation": 3,
+    "lr": 3e-05,
+    "epoch": 14,
+    "chosen_on": "rv_score",
+    "val_score": 0.654,
+    "rv_score": 0.654,
+    "sv_score": 0.9926,
+    "pooled_val_score": 0.8917,
+    "n_train": 3446,
+    "train_seconds": 239.9
+   },
+   {
+    "rotation": 4,
+    "lr": 0.0001,
+    "epoch": 14,
+    "chosen_on": "rv_score",
+    "val_score": 0.6592,
+    "rv_score": 0.6592,
+    "sv_score": 0.9928,
+    "pooled_val_score": 0.8939,
+    "n_train": 3482,
+    "train_seconds": 240.5
+   }
+  ],
+  "mix|pooled": [
+   {
+    "rotation": 0,
+    "lr": 3e-05,
+    "epoch": 9,
+    "chosen_on": "pooled",
+    "val_score": 0.8926,
+    "rv_score": 0.6525,
+    "sv_score": 0.9947,
+    "pooled_val_score": 0.8926,
+    "n_train": 3553,
+    "train_seconds": 344.8
+   },
+   {
+    "rotation": 1,
+    "lr": 3e-05,
+    "epoch": 3,
+    "chosen_on": "pooled",
+    "val_score": 0.8978,
+    "rv_score": 0.6764,
+    "sv_score": 0.9917,
+    "pooled_val_score": 0.8978,
+    "n_train": 3346,
+    "train_seconds": 231.1
+   },
+   {
+    "rotation": 2,
+    "lr": 0.0001,
+    "epoch": 7,
+    "chosen_on": "pooled",
+    "val_score": 0.9007,
+    "rv_score": 0.6816,
+    "sv_score": 0.9942,
+    "pooled_val_score": 0.9007,
+    "n_train": 3309,
+    "train_seconds": 229.8
+   },
+   {
+    "rotation": 3,
+    "lr": 3e-05,
+    "epoch": 15,
+    "chosen_on": "pooled",
+    "val_score": 0.8917,
+    "rv_score": 0.6526,
+    "sv_score": 0.9931,
+    "pooled_val_score": 0.8917,
+    "n_train": 3446,
+    "train_seconds": 239.9
+   },
+   {
+    "rotation": 4,
+    "lr": 0.0001,
+    "epoch": 14,
+    "chosen_on": "pooled",
+    "val_score": 0.8939,
+    "rv_score": 0.6592,
+    "sv_score": 0.9928,
+    "pooled_val_score": 0.8939,
+    "n_train": 3482,
+    "train_seconds": 240.5
+   }
+  ]
+ },
+ "mean_validation_curves": {
+  "real": {
+   "rv_score": {
+    "3e-05": [
+     49.23,
+     57.92,
+     61.08,
+     62.02,
+     63.51,
+     63.69,
+     63.44,
+     63.44,
+     63.07,
+     63.29,
+     63.06,
+     63.58,
+     63.23,
+     63.32,
+     63.08
+    ],
+    "0.0001": [
+     53.64,
+     58.39,
+     62.59,
+     62.42,
+     62.84,
+     62.89,
+     61.31,
+     62.49,
+     62.34,
+     61.57,
+     61.95,
+     62.21,
+     61.93,
+     62.31,
+     62.16
+    ]
+   },
+   "sv_score": {
+    "3e-05": [
+     58.8,
+     74.28,
+     75.68,
+     78.31,
+     81.55,
+     82.93,
+     85.0,
+     85.48,
+     84.92,
+     86.98,
+     86.7,
+     86.29,
+     86.35,
+     86.4,
+     86.54
+    ],
+    "0.0001": [
+     65.37,
+     74.33,
+     81.27,
+     81.97,
+     89.29,
+     86.45,
+     86.3,
+     86.32,
+     88.52,
+     87.12,
+     87.21,
+     87.67,
+     87.18,
+     87.33,
+     87.5
+    ]
+   },
+   "pooled": {
+    "3e-05": [
+     56.23,
+     69.39,
+     71.44,
+     73.51,
+     76.18,
+     77.23,
+     78.58,
+     78.93,
+     78.4,
+     79.89,
+     79.65,
+     79.5,
+     79.45,
+     79.51,
+     79.54
+    ],
+    "0.0001": [
+     62.05,
+     69.56,
+     75.74,
+     76.18,
+     81.35,
+     79.38,
+     78.89,
+     79.22,
+     80.67,
+     79.47,
+     79.68,
+     80.05,
+     79.64,
+     79.85,
+     79.93
+    ]
+   }
+  },
+  "synth": {
+   "rv_score": {
+    "3e-05": [
+     58.55,
+     60.94,
+     60.02,
+     60.79,
+     60.96,
+     60.53,
+     60.65,
+     60.48,
+     60.86,
+     61.06,
+     60.72,
+     61.16,
+     61.15,
+     60.96,
+     60.94
+    ],
+    "0.0001": [
+     57.41,
+     59.29,
+     60.45,
+     60.81,
+     60.2,
+     60.91,
+     60.77,
+     61.23,
+     61.15,
+     61.31,
+     61.12,
+     61.29,
+     61.04,
+     61.08,
+     61.08
+    ]
+   },
+   "sv_score": {
+    "3e-05": [
+     95.13,
+     99.1,
+     99.39,
+     99.35,
+     99.49,
+     99.48,
+     99.45,
+     99.56,
+     99.48,
+     99.53,
+     99.56,
+     99.47,
+     99.5,
+     99.5,
+     99.52
+    ],
+    "0.0001": [
+     98.0,
+     98.0,
+     99.21,
+     99.26,
+     99.18,
+     98.94,
+     99.42,
+     99.45,
+     99.53,
+     99.51,
+     99.54,
+     99.51,
+     99.49,
+     99.49,
+     99.5
+    ]
+   },
+   "pooled": {
+    "3e-05": [
+     84.31,
+     87.91,
+     87.84,
+     88.04,
+     88.2,
+     88.08,
+     88.09,
+     88.14,
+     88.18,
+     88.26,
+     88.18,
+     88.24,
+     88.26,
+     88.2,
+     88.22
+    ],
+    "0.0001": [
+     86.14,
+     86.67,
+     87.86,
+     87.99,
+     87.75,
+     87.79,
+     88.07,
+     88.24,
+     88.3,
+     88.32,
+     88.27,
+     88.31,
+     88.21,
+     88.23,
+     88.24
+    ]
+   }
+  },
+  "mix": {
+   "rv_score": {
+    "3e-05": [
+     62.02,
+     63.48,
+     64.97,
+     64.76,
+     65.39,
+     65.21,
+     64.91,
+     64.92,
+     64.76,
+     65.07,
+     65.06,
+     64.92,
+     65.1,
+     64.92,
+     65.02
+    ],
+    "0.0001": [
+     59.88,
+     63.87,
+     63.91,
+     63.08,
+     64.43,
+     65.22,
+     65.09,
+     64.32,
+     64.75,
+     64.92,
+     65.01,
+     65.28,
+     65.71,
+     65.66,
+     65.63
+    ]
+   },
+   "sv_score": {
+    "3e-05": [
+     96.16,
+     98.8,
+     99.19,
+     99.05,
+     99.09,
+     99.24,
+     99.25,
+     99.27,
+     99.23,
+     99.28,
+     99.19,
+     99.26,
+     99.25,
+     99.25,
+     99.25
+    ],
+    "0.0001": [
+     96.91,
+     98.46,
+     99.17,
+     98.63,
+     98.77,
+     99.11,
+     99.3,
+     99.1,
+     99.18,
+     99.34,
+     99.37,
+     99.35,
+     99.41,
+     99.4,
+     99.4
+    ]
+   },
+   "pooled": {
+    "3e-05": [
+     86.0,
+     88.37,
+     89.0,
+     88.84,
+     89.05,
+     89.15,
+     89.04,
+     89.02,
+     88.96,
+     89.08,
+     89.0,
+     89.01,
+     89.06,
+     89.01,
+     89.03
+    ],
+    "0.0001": [
+     85.95,
+     88.23,
+     88.67,
+     88.07,
+     88.56,
+     89.05,
+     89.15,
+     88.79,
+     88.93,
+     89.08,
+     89.14,
+     89.21,
+     89.37,
+     89.36,
+     89.35
+    ]
+   }
+  }
+ },
+ "final_setting": {
+  "arm": "mix",
+  "lr": 0.0001,
+  "epoch": 13,
+  "mean_real_validation_score": 65.71,
+  "mean_synthetic_validation_score_at_that_setting": 99.41,
+  "mean_pooled_validation_score_at_that_setting": 89.37,
+  "rule": "best mean real-validation score over the five rotations (the rule of the main reading)"
+ },
+ "scores": {
+  "real|rv": {
+   "rt": {
+    "el": {
+     "name": "element macro F1",
+     "per_fold": [
+      72.45,
+      68.96,
+      72.0,
+      69.3,
+      67.53
+     ],
+     "mean": 70.05,
+     "sd": 2.1,
+     "pooled": 70.11
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "per_fold": [
+      56.98,
+      55.81,
+      62.45,
+      55.78,
+      57.23
+     ],
+     "mean": 57.65,
+     "sd": 2.76,
+     "pooled": 58.29
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "per_fold": [
+      42.55,
+      42.24,
+      46.35,
+      40.54,
+      37.61
+     ],
+     "mean": 41.86,
+     "sd": 3.19,
+     "pooled": 41.96
+    },
+    "high": {
+     "name": "High recall (%)",
+     "per_fold": [
+      80.81,
+      75.0,
+      65.15,
+      53.21,
+      68.1
+     ],
+     "mean": 68.45,
+     "sd": 10.47,
+     "pooled": 68.13
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "per_fold": [
+      72.67,
+      69.25,
+      72.14,
+      69.67,
+      67.35
+     ],
+     "mean": 70.22,
+     "sd": 2.19,
+     "pooled": 70.25
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "per_fold": [
+      58.7,
+      56.52,
+      61.98,
+      57.06,
+      58.02
+     ],
+     "mean": 58.45,
+     "sd": 2.14,
+     "pooled": 58.57
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "per_fold": [
+      65.81,
+      65.75,
+      68.97,
+      67.78,
+      64.52
+     ],
+     "mean": 66.56,
+     "sd": 1.78,
+     "pooled": 66.67
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "per_fold": [
+      69.68,
+      61.82,
+      69.89,
+      64.05,
+      67.01
+     ],
+     "mean": 66.49,
+     "sd": 3.53,
+     "pooled": 66.59
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "per_fold": [
+      74.07,
+      66.67,
+      70.53,
+      67.11,
+      62.15
+     ],
+     "mean": 68.11,
+     "sd": 4.47,
+     "pooled": 68.15
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "per_fold": [
+      80.23,
+      81.61,
+      78.61,
+      78.26,
+      76.43
+     ],
+     "mean": 79.03,
+     "sd": 1.98,
+     "pooled": 79.05
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "per_fold": [
+      65.81,
+      49.2,
+      65.53,
+      66.2,
+      62.4
+     ],
+     "mean": 61.83,
+     "sd": 7.22,
+     "pooled": 62.52
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "per_fold": [
+      35.56,
+      47.06,
+      53.0,
+      38.78,
+      41.18
+     ],
+     "mean": 43.11,
+     "sd": 6.95,
+     "pooled": 44.1
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "per_fold": [
+      69.57,
+      71.19,
+      68.8,
+      62.37,
+      68.1
+     ],
+     "mean": 68.0,
+     "sd": 3.35,
+     "pooled": 68.25
+    }
+   },
+   "st": {
+    "el": {
+     "name": "element macro F1",
+     "per_fold": [
+      93.09,
+      95.35,
+      94.96,
+      95.52,
+      96.28
+     ],
+     "mean": 95.04,
+     "sd": 1.19,
+     "pooled": 95.08
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "per_fold": [
+      70.83,
+      81.81,
+      83.36,
+      59.76,
+      81.32
+     ],
+     "mean": 75.41,
+     "sd": 10.06,
+     "pooled": 76.1
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "per_fold": [
+      68.34,
+      78.47,
+      79.62,
+      59.51,
+      79.43
+     ],
+     "mean": 73.07,
+     "sd": 8.93,
+     "pooled": 73.3
+    },
+    "high": {
+     "name": "High recall (%)",
+     "per_fold": [
+      89.27,
+      93.54,
+      78.71,
+      54.09,
+      87.55
+     ],
+     "mean": 80.63,
+     "sd": 15.79,
+     "pooled": 80.54
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "per_fold": [
+      93.14,
+      95.38,
+      95.02,
+      95.53,
+      96.28
+     ],
+     "mean": 95.07,
+     "sd": 1.17,
+     "pooled": 95.08
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "per_fold": [
+      72.82,
+      82.69,
+      83.39,
+      62.45,
+      81.91
+     ],
+     "mean": 76.65,
+     "sd": 9.03,
+     "pooled": 76.87
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "per_fold": [
+      89.27,
+      94.59,
+      93.14,
+      96.57,
+      96.1
+     ],
+     "mean": 93.93,
+     "sd": 2.94,
+     "pooled": 94.03
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "per_fold": [
+      94.36,
+      94.71,
+      96.72,
+      94.68,
+      96.41
+     ],
+     "mean": 95.38,
+     "sd": 1.1,
+     "pooled": 95.45
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "per_fold": [
+      97.35,
+      95.65,
+      96.0,
+      95.5,
+      96.0
+     ],
+     "mean": 96.1,
+     "sd": 0.73,
+     "pooled": 96.12
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "per_fold": [
+      91.37,
+      96.44,
+      93.99,
+      95.35,
+      96.61
+     ],
+     "mean": 94.75,
+     "sd": 2.16,
+     "pooled": 94.75
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "per_fold": [
+      75.0,
+      81.87,
+      87.33,
+      75.89,
+      83.49
+     ],
+     "mean": 80.72,
+     "sd": 5.21,
+     "pooled": 80.49
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "per_fold": [
+      44.62,
+      68.59,
+      74.83,
+      33.18,
+      68.53
+     ],
+     "mean": 57.95,
+     "sd": 18.04,
+     "pooled": 59.5
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "per_fold": [
+      92.86,
+      94.98,
+      87.93,
+      70.2,
+      91.92
+     ],
+     "mean": 87.58,
+     "sd": 10.04,
+     "pooled": 88.31
+    }
+   },
+   "all": {
+    "el": {
+     "name": "element macro F1",
+     "per_fold": [
+      86.95,
+      87.44,
+      88.12,
+      87.71,
+      87.7
+     ],
+     "mean": 87.59,
+     "sd": 0.43,
+     "pooled": 87.63
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "per_fold": [
+      66.44,
+      74.18,
+      77.12,
+      58.59,
+      74.08
+     ],
+     "mean": 70.08,
+     "sd": 7.54,
+     "pooled": 70.73
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "per_fold": [
+      60.65,
+      67.66,
+      69.7,
+      53.85,
+      66.96
+     ],
+     "mean": 63.76,
+     "sd": 6.49,
+     "pooled": 63.95
+    },
+    "high": {
+     "name": "High recall (%)",
+     "per_fold": [
+      86.75,
+      88.0,
+      74.66,
+      53.83,
+      81.75
+     ],
+     "mean": 77.0,
+     "sd": 13.97,
+     "pooled": 76.84
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "per_fold": [
+      87.04,
+      87.58,
+      88.19,
+      87.81,
+      87.65
+     ],
+     "mean": 87.65,
+     "sd": 0.42,
+     "pooled": 87.68
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "per_fold": [
+      68.61,
+      74.88,
+      77.0,
+      60.84,
+      74.78
+     ],
+     "mean": 71.22,
+     "sd": 6.6,
+     "pooled": 71.41
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "per_fold": [
+      82.12,
+      86.43,
+      85.91,
+      87.76,
+      87.04
+     ],
+     "mean": 85.85,
+     "sd": 2.2,
+     "pooled": 85.92
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "per_fold": [
+      87.34,
+      84.71,
+      88.96,
+      86.13,
+      87.4
+     ],
+     "mean": 86.91,
+     "sd": 1.58,
+     "pooled": 87.0
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "per_fold": [
+      90.37,
+      86.51,
+      88.27,
+      86.72,
+      85.62
+     ],
+     "mean": 87.5,
+     "sd": 1.87,
+     "pooled": 87.54
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "per_fold": [
+      87.99,
+      92.1,
+      89.36,
+      90.23,
+      90.74
+     ],
+     "mean": 90.08,
+     "sd": 1.54,
+     "pooled": 90.07
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "per_fold": [
+      72.69,
+      73.89,
+      81.57,
+      73.18,
+      77.5
+     ],
+     "mean": 75.77,
+     "sd": 3.76,
+     "pooled": 75.71
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "per_fold": [
+      41.67,
+      61.13,
+      67.8,
+      34.91,
+      60.18
+     ],
+     "mean": 53.14,
+     "sd": 14.08,
+     "pooled": 54.55
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "per_fold": [
+      84.96,
+      87.53,
+      81.99,
+      67.7,
+      84.57
+     ],
+     "mean": 81.35,
+     "sd": 7.88,
+     "pooled": 81.94
+    }
+   }
+  },
+  "synth|sv": {
+   "rt": {
+    "el": {
+     "name": "element macro F1",
+     "per_fold": [
+      71.02,
+      68.47,
+      68.47,
+      69.38,
+      69.59
+     ],
+     "mean": 69.39,
+     "sd": 1.05,
+     "pooled": 69.4
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "per_fold": [
+      54.71,
+      54.04,
+      57.05,
+      52.34,
+      47.46
+     ],
+     "mean": 53.12,
+     "sd": 3.59,
+     "pooled": 53.32
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "per_fold": [
+      36.65,
+      41.3,
+      41.41,
+      35.14,
+      34.99
+     ],
+     "mean": 37.9,
+     "sd": 3.22,
+     "pooled": 37.97
+    },
+    "high": {
+     "name": "High recall (%)",
+     "per_fold": [
+      64.65,
+      71.43,
+      72.73,
+      66.97,
+      62.93
+     ],
+     "mean": 67.74,
+     "sd": 4.24,
+     "pooled": 67.96
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "per_fold": [
+      70.81,
+      68.63,
+      68.75,
+      69.67,
+      69.68
+     ],
+     "mean": 69.51,
+     "sd": 0.88,
+     "pooled": 69.48
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "per_fold": [
+      54.35,
+      56.21,
+      58.07,
+      52.25,
+      49.27
+     ],
+     "mean": 54.03,
+     "sd": 3.43,
+     "pooled": 54.11
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "per_fold": [
+      64.74,
+      68.42,
+      69.31,
+      62.35,
+      68.71
+     ],
+     "mean": 66.71,
+     "sd": 3.02,
+     "pooled": 66.82
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "per_fold": [
+      70.13,
+      63.95,
+      60.36,
+      66.19,
+      66.27
+     ],
+     "mean": 65.38,
+     "sd": 3.58,
+     "pooled": 65.29
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "per_fold": [
+      71.08,
+      66.67,
+      68.97,
+      71.19,
+      66.29
+     ],
+     "mean": 68.84,
+     "sd": 2.33,
+     "pooled": 68.89
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "per_fold": [
+      78.15,
+      74.85,
+      75.26,
+      77.78,
+      77.09
+     ],
+     "mean": 76.62,
+     "sd": 1.49,
+     "pooled": 76.59
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "per_fold": [
+      47.46,
+      38.36,
+      46.67,
+      46.24,
+      31.85
+     ],
+     "mean": 42.11,
+     "sd": 6.82,
+     "pooled": 42.5
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "per_fold": [
+      50.36,
+      55.09,
+      53.63,
+      45.02,
+      48.14
+     ],
+     "mean": 50.45,
+     "sd": 4.08,
+     "pooled": 50.49
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "per_fold": [
+      66.32,
+      68.67,
+      70.85,
+      65.77,
+      62.39
+     ],
+     "mean": 66.8,
+     "sd": 3.19,
+     "pooled": 66.96
+    }
+   },
+   "st": {
+    "el": {
+     "name": "element macro F1",
+     "per_fold": [
+      99.34,
+      99.06,
+      99.12,
+      99.37,
+      99.62
+     ],
+     "mean": 99.3,
+     "sd": 0.22,
+     "pooled": 99.3
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "per_fold": [
+      99.87,
+      99.87,
+      99.89,
+      100.0,
+      100.0
+     ],
+     "mean": 99.93,
+     "sd": 0.07,
+     "pooled": 99.93
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "per_fold": [
+      99.21,
+      98.94,
+      99.0,
+      99.36,
+      99.63
+     ],
+     "mean": 99.23,
+     "sd": 0.28,
+     "pooled": 99.23
+    },
+    "high": {
+     "name": "High recall (%)",
+     "per_fold": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+     ],
+     "mean": 100.0,
+     "sd": 0.0,
+     "pooled": 100.0
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "per_fold": [
+      99.34,
+      99.08,
+      99.11,
+      99.36,
+      99.63
+     ],
+     "mean": 99.3,
+     "sd": 0.22,
+     "pooled": 99.3
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "per_fold": [
+      99.87,
+      99.87,
+      99.89,
+      100.0,
+      100.0
+     ],
+     "mean": 99.93,
+     "sd": 0.07,
+     "pooled": 99.93
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "per_fold": [
+      98.71,
+      99.22,
+      99.3,
+      99.27,
+      99.48
+     ],
+     "mean": 99.2,
+     "sd": 0.29,
+     "pooled": 99.2
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "per_fold": [
+      99.47,
+      98.61,
+      98.67,
+      99.49,
+      99.77
+     ],
+     "mean": 99.2,
+     "sd": 0.53,
+     "pooled": 99.2
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "per_fold": [
+      99.74,
+      98.88,
+      98.97,
+      99.43,
+      99.76
+     ],
+     "mean": 99.36,
+     "sd": 0.41,
+     "pooled": 99.35
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "per_fold": [
+      99.45,
+      99.51,
+      99.55,
+      99.28,
+      99.47
+     ],
+     "mean": 99.45,
+     "sd": 0.1,
+     "pooled": 99.45
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "per_fold": [
+      99.81,
+      100.0,
+      99.83,
+      100.0,
+      100.0
+     ],
+     "mean": 99.93,
+     "sd": 0.1,
+     "pooled": 99.93
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "per_fold": [
+      99.81,
+      99.8,
+      99.83,
+      100.0,
+      100.0
+     ],
+     "mean": 99.89,
+     "sd": 0.1,
+     "pooled": 99.89
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "per_fold": [
+      100.0,
+      99.81,
+      100.0,
+      100.0,
+      100.0
+     ],
+     "mean": 99.96,
+     "sd": 0.08,
+     "pooled": 99.96
+    }
+   },
+   "all": {
+    "el": {
+     "name": "element macro F1",
+     "per_fold": [
+      90.89,
+      89.94,
+      90.04,
+      90.48,
+      90.71
+     ],
+     "mean": 90.41,
+     "sd": 0.41,
+     "pooled": 90.4
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "per_fold": [
+      86.53,
+      86.78,
+      87.44,
+      85.84,
+      84.92
+     ],
+     "mean": 86.3,
+     "sd": 0.96,
+     "pooled": 86.34
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "per_fold": [
+      80.56,
+      81.74,
+      81.82,
+      80.2,
+      80.35
+     ],
+     "mean": 80.93,
+     "sd": 0.79,
+     "pooled": 80.95
+    },
+    "high": {
+     "name": "High recall (%)",
+     "per_fold": [
+      89.46,
+      91.47,
+      91.86,
+      90.16,
+      88.95
+     ],
+     "mean": 90.38,
+     "sd": 1.26,
+     "pooled": 90.44
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "per_fold": [
+      90.83,
+      89.99,
+      90.05,
+      90.5,
+      90.7
+     ],
+     "mean": 90.42,
+     "sd": 0.38,
+     "pooled": 90.41
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "per_fold": [
+      86.3,
+      86.84,
+      87.41,
+      85.75,
+      84.87
+     ],
+     "mean": 86.23,
+     "sd": 0.98,
+     "pooled": 86.26
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "per_fold": [
+      88.21,
+      89.04,
+      89.67,
+      88.47,
+      90.38
+     ],
+     "mean": 89.15,
+     "sd": 0.89,
+     "pooled": 89.16
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "per_fold": [
+      91.01,
+      88.58,
+      88.21,
+      90.74,
+      90.45
+     ],
+     "mean": 89.8,
+     "sd": 1.3,
+     "pooled": 89.77
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "per_fold": [
+      91.14,
+      89.64,
+      90.14,
+      89.9,
+      89.71
+     ],
+     "mean": 90.11,
+     "sd": 0.61,
+     "pooled": 90.12
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "per_fold": [
+      93.18,
+      92.5,
+      92.14,
+      92.8,
+      92.31
+     ],
+     "mean": 92.58,
+     "sd": 0.41,
+     "pooled": 92.56
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "per_fold": [
+      86.61,
+      85.53,
+      87.45,
+      87.21,
+      84.33
+     ],
+     "mean": 86.23,
+     "sd": 1.29,
+     "pooled": 86.28
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "per_fold": [
+      82.85,
+      84.54,
+      83.74,
+      80.62,
+      81.72
+     ],
+     "mean": 82.69,
+     "sd": 1.56,
+     "pooled": 82.72
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "per_fold": [
+      90.14,
+      90.26,
+      91.13,
+      89.67,
+      88.72
+     ],
+     "mean": 89.99,
+     "sd": 0.88,
+     "pooled": 90.02
+    }
+   }
+  },
+  "mix|rv": {
+   "rt": {
+    "el": {
+     "name": "element macro F1",
+     "per_fold": [
+      75.6,
+      73.95,
+      71.53,
+      71.8,
+      69.33
+     ],
+     "mean": 72.44,
+     "sd": 2.41,
+     "pooled": 72.3
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "per_fold": [
+      56.56,
+      58.13,
+      62.01,
+      59.56,
+      57.88
+     ],
+     "mean": 58.83,
+     "sd": 2.07,
+     "pooled": 59.16
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "per_fold": [
+      43.48,
+      43.48,
+      44.27,
+      42.94,
+      39.36
+     ],
+     "mean": 42.71,
+     "sd": 1.93,
+     "pooled": 42.72
+    },
+    "high": {
+     "name": "High recall (%)",
+     "per_fold": [
+      56.57,
+      76.79,
+      60.61,
+      60.55,
+      75.86
+     ],
+     "mean": 66.07,
+     "sd": 9.5,
+     "pooled": 66.2
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "per_fold": [
+      75.47,
+      73.91,
+      71.61,
+      71.77,
+      69.1
+     ],
+     "mean": 72.37,
+     "sd": 2.43,
+     "pooled": 72.3
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "per_fold": [
+      56.83,
+      58.7,
+      61.72,
+      59.16,
+      58.31
+     ],
+     "mean": 58.94,
+     "sd": 1.78,
+     "pooled": 59.04
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "per_fold": [
+      71.51,
+      69.14,
+      64.55,
+      65.54,
+      69.28
+     ],
+     "mean": 68.0,
+     "sd": 2.88,
+     "pooled": 67.91
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "per_fold": [
+      71.05,
+      71.35,
+      70.65,
+      70.24,
+      64.77
+     ],
+     "mean": 69.61,
+     "sd": 2.74,
+     "pooled": 69.57
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "per_fold": [
+      77.5,
+      74.83,
+      72.36,
+      72.11,
+      64.21
+     ],
+     "mean": 72.2,
+     "sd": 4.97,
+     "pooled": 71.89
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "per_fold": [
+      82.35,
+      80.49,
+      78.57,
+      79.31,
+      79.04
+     ],
+     "mean": 79.95,
+     "sd": 1.52,
+     "pooled": 79.86
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "per_fold": [
+      64.84,
+      59.46,
+      69.26,
+      64.91,
+      56.48
+     ],
+     "mean": 62.99,
+     "sd": 5.03,
+     "pooled": 63.4
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "per_fold": [
+      41.9,
+      45.28,
+      50.37,
+      48.1,
+      45.33
+     ],
+     "mean": 46.2,
+     "sd": 3.2,
+     "pooled": 46.45
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "per_fold": [
+      62.92,
+      69.64,
+      66.39,
+      65.67,
+      71.84
+     ],
+     "mean": 67.29,
+     "sd": 3.49,
+     "pooled": 67.63
+    }
+   },
+   "st": {
+    "el": {
+     "name": "element macro F1",
+     "per_fold": [
+      98.94,
+      99.07,
+      99.22,
+      99.61,
+      99.38
+     ],
+     "mean": 99.24,
+     "sd": 0.26,
+     "pooled": 99.25
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "per_fold": [
+      98.32,
+      99.61,
+      99.33,
+      99.87,
+      99.63
+     ],
+     "mean": 99.35,
+     "sd": 0.61,
+     "pooled": 99.35
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "per_fold": [
+      97.36,
+      98.68,
+      98.56,
+      99.49,
+      99.01
+     ],
+     "mean": 98.62,
+     "sd": 0.79,
+     "pooled": 98.63
+    },
+    "high": {
+     "name": "High recall (%)",
+     "per_fold": [
+      99.14,
+      100.0,
+      99.35,
+      99.61,
+      100.0
+     ],
+     "mean": 99.62,
+     "sd": 0.38,
+     "pooled": 99.63
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "per_fold": [
+      98.94,
+      99.08,
+      99.22,
+      99.62,
+      99.38
+     ],
+     "mean": 99.25,
+     "sd": 0.26,
+     "pooled": 99.25
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "per_fold": [
+      98.28,
+      99.6,
+      99.34,
+      99.87,
+      99.63
+     ],
+     "mean": 99.34,
+     "sd": 0.62,
+     "pooled": 99.35
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "per_fold": [
+      98.16,
+      99.22,
+      99.06,
+      99.76,
+      99.48
+     ],
+     "mean": 99.14,
+     "sd": 0.61,
+     "pooled": 99.15
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "per_fold": [
+      99.21,
+      98.9,
+      99.11,
+      99.49,
+      99.3
+     ],
+     "mean": 99.2,
+     "sd": 0.22,
+     "pooled": 99.21
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "per_fold": [
+      99.74,
+      98.88,
+      99.18,
+      99.43,
+      99.52
+     ],
+     "mean": 99.35,
+     "sd": 0.33,
+     "pooled": 99.35
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "per_fold": [
+      98.64,
+      99.27,
+      99.55,
+      99.76,
+      99.21
+     ],
+     "mean": 99.28,
+     "sd": 0.42,
+     "pooled": 99.3
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "per_fold": [
+      98.13,
+      99.79,
+      99.33,
+      100.0,
+      99.62
+     ],
+     "mean": 99.37,
+     "sd": 0.74,
+     "pooled": 99.37
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "per_fold": [
+      97.49,
+      99.41,
+      98.99,
+      99.8,
+      99.44
+     ],
+     "mean": 99.03,
+     "sd": 0.91,
+     "pooled": 99.02
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "per_fold": [
+      99.35,
+      99.62,
+      99.68,
+      99.81,
+      99.82
+     ],
+     "mean": 99.65,
+     "sd": 0.19,
+     "pooled": 99.66
+    }
+   },
+   "all": {
+    "el": {
+     "name": "element macro F1",
+     "per_fold": [
+      91.98,
+      91.54,
+      90.95,
+      91.3,
+      90.43
+     ],
+     "mean": 91.24,
+     "sd": 0.59,
+     "pooled": 91.21
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "per_fold": [
+      86.01,
+      87.36,
+      88.13,
+      87.71,
+      87.26
+     ],
+     "mean": 87.29,
+     "sd": 0.79,
+     "pooled": 87.33
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "per_fold": [
+      81.3,
+      82.21,
+      82.36,
+      82.62,
+      81.22
+     ],
+     "mean": 81.94,
+     "sd": 0.64,
+     "pooled": 81.95
+    },
+    "high": {
+     "name": "High recall (%)",
+     "per_fold": [
+      86.45,
+      93.07,
+      87.78,
+      87.98,
+      92.8
+     ],
+     "mean": 89.62,
+     "sd": 3.09,
+     "pooled": 89.65
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "per_fold": [
+      91.94,
+      91.57,
+      90.99,
+      91.31,
+      90.35
+     ],
+     "mean": 91.23,
+     "sd": 0.61,
+     "pooled": 91.21
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "per_fold": [
+      85.93,
+      87.4,
+      88.11,
+      87.72,
+      87.3
+     ],
+     "mean": 87.29,
+     "sd": 0.83,
+     "pooled": 87.32
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "per_fold": [
+      89.64,
+      90.31,
+      88.46,
+      89.49,
+      90.94
+     ],
+     "mean": 89.77,
+     "sd": 0.93,
+     "pooled": 89.73
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "per_fold": [
+      91.18,
+      90.09,
+      90.82,
+      90.68,
+      89.29
+     ],
+     "mean": 90.41,
+     "sd": 0.74,
+     "pooled": 90.4
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "per_fold": [
+      93.24,
+      91.85,
+      91.41,
+      91.31,
+      88.45
+     ],
+     "mean": 91.25,
+     "sd": 1.74,
+     "pooled": 91.19
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "per_fold": [
+      93.85,
+      93.89,
+      93.12,
+      93.72,
+      93.04
+     ],
+     "mean": 93.52,
+     "sd": 0.41,
+     "pooled": 93.51
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "per_fold": [
+      87.34,
+      88.52,
+      90.25,
+      89.77,
+      87.1
+     ],
+     "mean": 88.59,
+     "sd": 1.41,
+     "pooled": 88.64
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "per_fold": [
+      81.43,
+      83.5,
+      83.8,
+      83.15,
+      83.51
+     ],
+     "mean": 83.08,
+     "sd": 0.95,
+     "pooled": 83.11
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "per_fold": [
+      89.27,
+      90.06,
+      90.34,
+      90.2,
+      91.16
+     ],
+     "mean": 90.21,
+     "sd": 0.68,
+     "pooled": 90.25
+    }
+   }
+  },
+  "mix|pooled": {
+   "rt": {
+    "el": {
+     "name": "element macro F1",
+     "per_fold": [
+      76.21,
+      74.63,
+      71.53,
+      72.37,
+      69.33
+     ],
+     "mean": 72.81,
+     "sd": 2.68,
+     "pooled": 72.67
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "per_fold": [
+      57.39,
+      57.23,
+      62.01,
+      59.56,
+      57.88
+     ],
+     "mean": 58.81,
+     "sd": 2.01,
+     "pooled": 59.03
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "per_fold": [
+      44.72,
+      43.48,
+      44.27,
+      42.94,
+      39.36
+     ],
+     "mean": 42.95,
+     "sd": 2.12,
+     "pooled": 42.96
+    },
+    "high": {
+     "name": "High recall (%)",
+     "per_fold": [
+      65.66,
+      71.43,
+      60.61,
+      60.55,
+      75.86
+     ],
+     "mean": 66.82,
+     "sd": 6.75,
+     "pooled": 66.73
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "per_fold": [
+      76.09,
+      74.84,
+      71.61,
+      72.37,
+      69.1
+     ],
+     "mean": 72.8,
+     "sd": 2.75,
+     "pooled": 72.71
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "per_fold": [
+      56.52,
+      57.45,
+      61.72,
+      59.16,
+      58.31
+     ],
+     "mean": 58.63,
+     "sd": 1.98,
+     "pooled": 58.74
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "per_fold": [
+      71.17,
+      72.51,
+      64.55,
+      65.91,
+      69.28
+     ],
+     "mean": 68.68,
+     "sd": 3.39,
+     "pooled": 68.54
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "per_fold": [
+      73.05,
+      69.57,
+      70.65,
+      71.01,
+      64.77
+     ],
+     "mean": 69.81,
+     "sd": 3.09,
+     "pooled": 69.78
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "per_fold": [
+      76.73,
+      72.99,
+      72.36,
+      72.11,
+      64.21
+     ],
+     "mean": 71.68,
+     "sd": 4.57,
+     "pooled": 71.39
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "per_fold": [
+      83.87,
+      83.43,
+      78.57,
+      80.46,
+      79.04
+     ],
+     "mean": 81.07,
+     "sd": 2.46,
+     "pooled": 80.97
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "per_fold": [
+      58.37,
+      59.79,
+      69.26,
+      64.91,
+      56.48
+     ],
+     "mean": 61.76,
+     "sd": 5.23,
+     "pooled": 62.14
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "per_fold": [
+      46.09,
+      43.52,
+      50.37,
+      48.1,
+      45.33
+     ],
+     "mean": 46.68,
+     "sd": 2.64,
+     "pooled": 46.85
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "per_fold": [
+      67.71,
+      68.38,
+      66.39,
+      65.67,
+      71.84
+     ],
+     "mean": 68.0,
+     "sd": 2.4,
+     "pooled": 68.1
+    }
+   },
+   "st": {
+    "el": {
+     "name": "element macro F1",
+     "per_fold": [
+      98.81,
+      98.92,
+      99.22,
+      99.61,
+      99.38
+     ],
+     "mean": 99.19,
+     "sd": 0.33,
+     "pooled": 99.2
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "per_fold": [
+      99.62,
+      99.74,
+      99.33,
+      99.87,
+      99.63
+     ],
+     "mean": 99.64,
+     "sd": 0.2,
+     "pooled": 99.63
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "per_fold": [
+      98.42,
+      98.68,
+      98.56,
+      99.49,
+      99.01
+     ],
+     "mean": 98.83,
+     "sd": 0.43,
+     "pooled": 98.83
+    },
+    "high": {
+     "name": "High recall (%)",
+     "per_fold": [
+      100.0,
+      99.62,
+      99.35,
+      99.61,
+      100.0
+     ],
+     "mean": 99.72,
+     "sd": 0.28,
+     "pooled": 99.7
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "per_fold": [
+      98.81,
+      98.94,
+      99.22,
+      99.62,
+      99.38
+     ],
+     "mean": 99.2,
+     "sd": 0.33,
+     "pooled": 99.2
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "per_fold": [
+      99.6,
+      99.74,
+      99.34,
+      99.87,
+      99.63
+     ],
+     "mean": 99.64,
+     "sd": 0.2,
+     "pooled": 99.63
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "per_fold": [
+      97.89,
+      98.96,
+      99.06,
+      99.76,
+      99.48
+     ],
+     "mean": 99.03,
+     "sd": 0.71,
+     "pooled": 99.05
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "per_fold": [
+      98.96,
+      98.62,
+      99.11,
+      99.49,
+      99.3
+     ],
+     "mean": 99.1,
+     "sd": 0.33,
+     "pooled": 99.11
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "per_fold": [
+      99.48,
+      98.59,
+      99.18,
+      99.43,
+      99.52
+     ],
+     "mean": 99.24,
+     "sd": 0.39,
+     "pooled": 99.25
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "per_fold": [
+      98.91,
+      99.51,
+      99.55,
+      99.76,
+      99.21
+     ],
+     "mean": 99.39,
+     "sd": 0.33,
+     "pooled": 99.4
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "per_fold": [
+      99.43,
+      99.79,
+      99.33,
+      100.0,
+      99.62
+     ],
+     "mean": 99.63,
+     "sd": 0.27,
+     "pooled": 99.63
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "per_fold": [
+      99.43,
+      99.61,
+      98.99,
+      99.8,
+      99.44
+     ],
+     "mean": 99.45,
+     "sd": 0.3,
+     "pooled": 99.44
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "per_fold": [
+      100.0,
+      99.81,
+      99.68,
+      99.81,
+      99.82
+     ],
+     "mean": 99.82,
+     "sd": 0.12,
+     "pooled": 99.81
+    }
+   },
+   "all": {
+    "el": {
+     "name": "element macro F1",
+     "per_fold": [
+      92.06,
+      91.68,
+      90.95,
+      91.47,
+      90.43
+     ],
+     "mean": 91.32,
+     "sd": 0.64,
+     "pooled": 91.29
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "per_fold": [
+      86.95,
+      87.1,
+      88.13,
+      87.71,
+      87.26
+     ],
+     "mean": 87.43,
+     "sd": 0.48,
+     "pooled": 87.46
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "per_fold": [
+      82.41,
+      82.21,
+      82.36,
+      82.62,
+      81.22
+     ],
+     "mean": 82.16,
+     "sd": 0.55,
+     "pooled": 82.16
+    },
+    "high": {
+     "name": "High recall (%)",
+     "per_fold": [
+      89.76,
+      91.2,
+      87.78,
+      87.98,
+      92.8
+     ],
+     "mean": 89.9,
+     "sd": 2.14,
+     "pooled": 89.86
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "per_fold": [
+      92.04,
+      91.75,
+      90.99,
+      91.49,
+      90.35
+     ],
+     "mean": 91.32,
+     "sd": 0.67,
+     "pooled": 91.3
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "per_fold": [
+      86.76,
+      87.12,
+      88.11,
+      87.72,
+      87.3
+     ],
+     "mean": 87.4,
+     "sd": 0.53,
+     "pooled": 87.43
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "per_fold": [
+      89.87,
+      90.84,
+      88.46,
+      89.64,
+      90.94
+     ],
+     "mean": 89.95,
+     "sd": 1.01,
+     "pooled": 89.91
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "per_fold": [
+      91.11,
+      89.69,
+      90.82,
+      90.88,
+      89.29
+     ],
+     "mean": 90.36,
+     "sd": 0.81,
+     "pooled": 90.36
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "per_fold": [
+      92.84,
+      91.46,
+      91.41,
+      91.31,
+      88.45
+     ],
+     "mean": 91.1,
+     "sd": 1.61,
+     "pooled": 91.04
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "per_fold": [
+      94.43,
+      94.7,
+      93.12,
+      94.06,
+      93.04
+     ],
+     "mean": 93.87,
+     "sd": 0.76,
+     "pooled": 93.86
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "per_fold": [
+      87.77,
+      88.23,
+      90.25,
+      89.77,
+      87.1
+     ],
+     "mean": 88.62,
+     "sd": 1.34,
+     "pooled": 88.69
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "per_fold": [
+      82.51,
+      82.97,
+      83.8,
+      83.15,
+      83.51
+     ],
+     "mean": 83.19,
+     "sd": 0.5,
+     "pooled": 83.2
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "per_fold": [
+      90.58,
+      90.12,
+      90.34,
+      90.2,
+      91.16
+     ],
+     "mean": 90.48,
+     "sd": 0.42,
+     "pooled": 90.48
+    }
+   }
+  }
+ },
+ "comparisons": [
+  {
+   "first": "mix|rv",
+   "second": "real|rv",
+   "test": "rt",
+   "test_name": "real test photos",
+   "resampled": "1266 scene groups",
+   "n": 1704,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": 2.19,
+     "ci95": [
+      0.07,
+      4.41
+     ],
+     "fold_diffs": [
+      3.16,
+      4.99,
+      -0.47,
+      2.5,
+      1.8
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": 0.87,
+     "ci95": [
+      -1.31,
+      3.18
+     ],
+     "fold_diffs": [
+      -0.42,
+      2.31,
+      -0.44,
+      3.78,
+      0.66
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": 0.76,
+     "ci95": [
+      -1.73,
+      3.38
+     ],
+     "fold_diffs": [
+      0.93,
+      1.24,
+      -2.08,
+      2.4,
+      1.75
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": -1.94,
+     "ci95": [
+      -5.74,
+      1.94
+     ],
+     "fold_diffs": [
+      -24.24,
+      1.79,
+      -4.55,
+      7.34,
+      7.76
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": 2.05,
+     "ci95": [
+      -0.06,
+      4.26
+     ],
+     "fold_diffs": [
+      2.8,
+      4.66,
+      -0.52,
+      2.1,
+      1.75
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": 0.47,
+     "ci95": [
+      -1.73,
+      2.81
+     ],
+     "fold_diffs": [
+      -1.86,
+      2.17,
+      -0.26,
+      2.1,
+      0.29
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 1.24,
+     "ci95": [
+      -2.12,
+      4.74
+     ],
+     "fold_diffs": [
+      5.7,
+      3.38,
+      -4.42,
+      -2.24,
+      4.76
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 2.98,
+     "ci95": [
+      -0.11,
+      6.2
+     ],
+     "fold_diffs": [
+      1.38,
+      9.53,
+      0.76,
+      6.19,
+      -2.23
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 3.74,
+     "ci95": [
+      0.72,
+      6.89
+     ],
+     "fold_diffs": [
+      3.43,
+      8.16,
+      1.83,
+      4.99,
+      2.06
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": 0.81,
+     "ci95": [
+      -1.91,
+      3.84
+     ],
+     "fold_diffs": [
+      2.12,
+      -1.12,
+      -0.04,
+      1.05,
+      2.61
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": 0.88,
+     "ci95": [
+      -2.17,
+      4.06
+     ],
+     "fold_diffs": [
+      -0.97,
+      10.26,
+      3.73,
+      -1.28,
+      -5.92
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": 2.35,
+     "ci95": [
+      -1.18,
+      6.11
+     ],
+     "fold_diffs": [
+      6.35,
+      -1.78,
+      -2.63,
+      9.33,
+      4.16
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": -0.63,
+     "ci95": [
+      -3.4,
+      2.18
+     ],
+     "fold_diffs": [
+      -6.64,
+      -1.55,
+      -2.41,
+      3.31,
+      3.73
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    }
+   }
+  },
+  {
+   "first": "mix|rv",
+   "second": "real|rv",
+   "test": "st",
+   "test_name": "synthetic test images",
+   "resampled": "4008 images, one by one",
+   "n": 4008,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": 4.17,
+     "ci95": [
+      3.53,
+      4.81
+     ],
+     "fold_diffs": [
+      5.85,
+      3.72,
+      4.26,
+      4.08,
+      3.1
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": 23.25,
+     "ci95": [
+      22.0,
+      24.57
+     ],
+     "fold_diffs": [
+      27.5,
+      17.8,
+      15.97,
+      40.11,
+      18.31
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": 25.32,
+     "ci95": [
+      23.95,
+      26.7
+     ],
+     "fold_diffs": [
+      29.02,
+      20.21,
+      18.94,
+      39.97,
+      19.58
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": 19.09,
+     "ci95": [
+      17.04,
+      21.29
+     ],
+     "fold_diffs": [
+      9.87,
+      6.46,
+      20.65,
+      45.53,
+      12.45
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": 4.17,
+     "ci95": [
+      3.54,
+      4.82
+     ],
+     "fold_diffs": [
+      5.8,
+      3.7,
+      4.21,
+      4.09,
+      3.1
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": 22.48,
+     "ci95": [
+      21.21,
+      23.78
+     ],
+     "fold_diffs": [
+      25.46,
+      16.91,
+      15.95,
+      37.42,
+      17.72
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 5.12,
+     "ci95": [
+      4.1,
+      6.19
+     ],
+     "fold_diffs": [
+      8.9,
+      4.63,
+      5.92,
+      3.19,
+      3.38
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 3.76,
+     "ci95": [
+      2.88,
+      4.7
+     ],
+     "fold_diffs": [
+      4.85,
+      4.19,
+      2.39,
+      4.8,
+      2.89
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 3.23,
+     "ci95": [
+      2.39,
+      4.1
+     ],
+     "fold_diffs": [
+      2.39,
+      3.22,
+      3.18,
+      3.93,
+      3.52
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": 4.56,
+     "ci95": [
+      3.65,
+      5.49
+     ],
+     "fold_diffs": [
+      7.27,
+      2.83,
+      5.56,
+      4.41,
+      2.6
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": 18.88,
+     "ci95": [
+      17.46,
+      20.37
+     ],
+     "fold_diffs": [
+      23.13,
+      17.93,
+      12.0,
+      24.11,
+      16.13
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": 39.52,
+     "ci95": [
+      37.22,
+      41.93
+     ],
+     "fold_diffs": [
+      52.86,
+      30.83,
+      24.16,
+      66.62,
+      30.91
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": 11.36,
+     "ci95": [
+      10.09,
+      12.76
+     ],
+     "fold_diffs": [
+      6.5,
+      4.64,
+      11.75,
+      29.6,
+      7.89
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    }
+   }
+  },
+  {
+   "first": "mix|rv",
+   "second": "real|rv",
+   "test": "all",
+   "test_name": "real and synthetic test images together",
+   "resampled": "1266 scene groups and 4008 images, one by one, resampled at the same time",
+   "n": 5712,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": 3.58,
+     "ci95": [
+      2.76,
+      4.36
+     ],
+     "fold_diffs": [
+      5.02,
+      4.1,
+      2.83,
+      3.59,
+      2.73
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": 16.6,
+     "ci95": [
+      15.37,
+      17.86
+     ],
+     "fold_diffs": [
+      19.58,
+      13.18,
+      11.01,
+      29.11,
+      13.17
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": 18.0,
+     "ci95": [
+      16.61,
+      19.36
+     ],
+     "fold_diffs": [
+      20.65,
+      14.55,
+      12.67,
+      28.76,
+      14.26
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": 12.82,
+     "ci95": [
+      10.8,
+      14.92
+     ],
+     "fold_diffs": [
+      -0.3,
+      5.07,
+      13.12,
+      34.15,
+      11.05
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": 3.54,
+     "ci95": [
+      2.73,
+      4.32
+     ],
+     "fold_diffs": [
+      4.91,
+      3.99,
+      2.8,
+      3.49,
+      2.7
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": 15.91,
+     "ci95": [
+      14.7,
+      17.17
+     ],
+     "fold_diffs": [
+      17.31,
+      12.51,
+      11.11,
+      26.88,
+      12.52
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 3.81,
+     "ci95": [
+      2.5,
+      5.09
+     ],
+     "fold_diffs": [
+      7.52,
+      3.88,
+      2.54,
+      1.74,
+      3.91
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 3.41,
+     "ci95": [
+      2.32,
+      4.52
+     ],
+     "fold_diffs": [
+      3.84,
+      5.38,
+      1.86,
+      4.55,
+      1.89
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 3.65,
+     "ci95": [
+      2.53,
+      4.81
+     ],
+     "fold_diffs": [
+      2.87,
+      5.34,
+      3.14,
+      4.59,
+      2.83
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": 3.44,
+     "ci95": [
+      2.37,
+      4.56
+     ],
+     "fold_diffs": [
+      5.86,
+      1.79,
+      3.77,
+      3.49,
+      2.3
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": 12.93,
+     "ci95": [
+      11.69,
+      14.19
+     ],
+     "fold_diffs": [
+      14.65,
+      14.63,
+      8.67,
+      16.59,
+      9.6
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": 28.56,
+     "ci95": [
+      26.42,
+      30.71
+     ],
+     "fold_diffs": [
+      39.76,
+      22.37,
+      15.99,
+      48.25,
+      23.33
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": 8.31,
+     "ci95": [
+      6.98,
+      9.75
+     ],
+     "fold_diffs": [
+      4.31,
+      2.53,
+      8.35,
+      22.5,
+      6.59
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    }
+   }
+  },
+  {
+   "first": "mix|rv",
+   "second": "synth|sv",
+   "test": "rt",
+   "test_name": "real test photos",
+   "resampled": "1266 scene groups",
+   "n": 1704,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": 2.91,
+     "ci95": [
+      0.58,
+      5.29
+     ],
+     "fold_diffs": [
+      4.58,
+      5.48,
+      3.06,
+      2.42,
+      -0.26
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": 5.84,
+     "ci95": [
+      3.34,
+      8.32
+     ],
+     "fold_diffs": [
+      1.84,
+      4.09,
+      4.96,
+      7.22,
+      10.43
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": 4.75,
+     "ci95": [
+      1.94,
+      7.52
+     ],
+     "fold_diffs": [
+      6.83,
+      2.17,
+      2.86,
+      7.81,
+      4.37
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": -1.76,
+     "ci95": [
+      -6.12,
+      2.47
+     ],
+     "fold_diffs": [
+      -8.08,
+      5.36,
+      -12.12,
+      -6.42,
+      12.93
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": 2.82,
+     "ci95": [
+      0.47,
+      5.23
+     ],
+     "fold_diffs": [
+      4.66,
+      5.28,
+      2.86,
+      2.1,
+      -0.58
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": 4.93,
+     "ci95": [
+      2.3,
+      7.51
+     ],
+     "fold_diffs": [
+      2.48,
+      2.48,
+      3.65,
+      6.91,
+      9.04
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 1.09,
+     "ci95": [
+      -2.25,
+      4.56
+     ],
+     "fold_diffs": [
+      6.77,
+      0.71,
+      -4.76,
+      3.18,
+      0.57
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 4.27,
+     "ci95": [
+      0.42,
+      8.15
+     ],
+     "fold_diffs": [
+      0.92,
+      7.4,
+      10.3,
+      4.05,
+      -1.49
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 2.99,
+     "ci95": [
+      -0.33,
+      6.42
+     ],
+     "fold_diffs": [
+      6.42,
+      8.16,
+      3.4,
+      0.92,
+      -2.08
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": 3.27,
+     "ci95": [
+      0.15,
+      6.54
+     ],
+     "fold_diffs": [
+      4.21,
+      5.64,
+      3.31,
+      1.53,
+      1.95
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": 20.9,
+     "ci95": [
+      16.63,
+      25.23
+     ],
+     "fold_diffs": [
+      17.39,
+      21.1,
+      22.59,
+      18.67,
+      24.63
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": -4.05,
+     "ci95": [
+      -7.52,
+      -0.56
+     ],
+     "fold_diffs": [
+      -8.46,
+      -9.81,
+      -3.26,
+      3.08,
+      -2.8
+     ],
+     "folds_a_ahead": 1,
+     "folds_a_behind": 4,
+     "verdict": "clear: second better"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": 0.67,
+     "ci95": [
+      -2.49,
+      3.85
+     ],
+     "fold_diffs": [
+      -3.4,
+      0.97,
+      -4.46,
+      -0.09,
+      9.44
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    }
+   }
+  },
+  {
+   "first": "mix|rv",
+   "second": "synth|sv",
+   "test": "st",
+   "test_name": "synthetic test images",
+   "resampled": "4008 images, one by one",
+   "n": 4008,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": -0.05,
+     "ci95": [
+      -0.32,
+      0.22
+     ],
+     "fold_diffs": [
+      -0.4,
+      0.01,
+      0.1,
+      0.24,
+      -0.24
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": -0.57,
+     "ci95": [
+      -0.83,
+      -0.35
+     ],
+     "fold_diffs": [
+      -1.55,
+      -0.26,
+      -0.56,
+      -0.13,
+      -0.37
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 5,
+     "verdict": "clear: second better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": -0.6,
+     "ci95": [
+      -0.95,
+      -0.25
+     ],
+     "fold_diffs": [
+      -1.85,
+      -0.26,
+      -0.44,
+      0.13,
+      -0.62
+     ],
+     "folds_a_ahead": 1,
+     "folds_a_behind": 4,
+     "verdict": "clear: second better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": -0.37,
+     "ci95": [
+      -0.75,
+      -0.07
+     ],
+     "fold_diffs": [
+      -0.86,
+      0.0,
+      -0.65,
+      -0.39,
+      0.0
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": -0.05,
+     "ci95": [
+      -0.32,
+      0.22
+     ],
+     "fold_diffs": [
+      -0.4,
+      0.0,
+      0.11,
+      0.26,
+      -0.25
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": -0.57,
+     "ci95": [
+      -0.82,
+      -0.35
+     ],
+     "fold_diffs": [
+      -1.58,
+      -0.26,
+      -0.55,
+      -0.13,
+      -0.37
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 5,
+     "verdict": "clear: second better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": -0.05,
+     "ci95": [
+      -0.51,
+      0.41
+     ],
+     "fold_diffs": [
+      -0.55,
+      0.0,
+      -0.24,
+      0.49,
+      0.0
+     ],
+     "folds_a_ahead": 1,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 0.0,
+     "ci95": [
+      -0.36,
+      0.36
+     ],
+     "fold_diffs": [
+      -0.26,
+      0.29,
+      0.44,
+      0.0,
+      -0.46
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 0.0,
+     "ci95": [
+      -0.25,
+      0.25
+     ],
+     "fold_diffs": [
+      0.0,
+      -0.01,
+      0.21,
+      0.0,
+      -0.24
+     ],
+     "folds_a_ahead": 1,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": -0.15,
+     "ci95": [
+      -0.56,
+      0.26
+     ],
+     "fold_diffs": [
+      -0.81,
+      -0.25,
+      0.0,
+      0.48,
+      -0.27
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": -0.56,
+     "ci95": [
+      -0.87,
+      -0.29
+     ],
+     "fold_diffs": [
+      -1.68,
+      -0.21,
+      -0.5,
+      0.0,
+      -0.38
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 4,
+     "verdict": "clear: second better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": -0.87,
+     "ci95": [
+      -1.26,
+      -0.52
+     ],
+     "fold_diffs": [
+      -2.32,
+      -0.39,
+      -0.84,
+      -0.2,
+      -0.56
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 5,
+     "verdict": "clear: second better"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": -0.3,
+     "ci95": [
+      -0.55,
+      -0.08
+     ],
+     "fold_diffs": [
+      -0.65,
+      -0.19,
+      -0.32,
+      -0.19,
+      -0.18
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 5,
+     "verdict": "clear: second better"
+    }
+   }
+  },
+  {
+   "first": "mix|rv",
+   "second": "synth|sv",
+   "test": "all",
+   "test_name": "real and synthetic test images together",
+   "resampled": "1266 scene groups and 4008 images, one by one, resampled at the same time",
+   "n": 5712,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": 0.81,
+     "ci95": [
+      0.09,
+      1.54
+     ],
+     "fold_diffs": [
+      1.09,
+      1.6,
+      0.91,
+      0.82,
+      -0.28
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": 0.99,
+     "ci95": [
+      0.19,
+      1.76
+     ],
+     "fold_diffs": [
+      -0.52,
+      0.58,
+      0.69,
+      1.87,
+      2.33
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": 1.0,
+     "ci95": [
+      0.15,
+      1.84
+     ],
+     "fold_diffs": [
+      0.74,
+      0.46,
+      0.54,
+      2.42,
+      0.87
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": -0.79,
+     "ci95": [
+      -2.2,
+      0.48
+     ],
+     "fold_diffs": [
+      -3.01,
+      1.6,
+      -4.07,
+      -2.19,
+      3.86
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": 0.81,
+     "ci95": [
+      0.09,
+      1.54
+     ],
+     "fold_diffs": [
+      1.11,
+      1.58,
+      0.93,
+      0.81,
+      -0.35
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": 1.07,
+     "ci95": [
+      0.26,
+      1.85
+     ],
+     "fold_diffs": [
+      -0.37,
+      0.56,
+      0.7,
+      1.97,
+      2.43
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 0.57,
+     "ci95": [
+      -0.5,
+      1.66
+     ],
+     "fold_diffs": [
+      1.43,
+      1.27,
+      -1.21,
+      1.02,
+      0.56
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 0.63,
+     "ci95": [
+      -0.45,
+      1.7
+     ],
+     "fold_diffs": [
+      0.17,
+      1.51,
+      2.62,
+      -0.06,
+      -1.16
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 1.08,
+     "ci95": [
+      0.08,
+      2.1
+     ],
+     "fold_diffs": [
+      2.1,
+      2.21,
+      1.27,
+      1.41,
+      -1.26
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": 0.95,
+     "ci95": [
+      -0.03,
+      1.95
+     ],
+     "fold_diffs": [
+      0.67,
+      1.4,
+      0.99,
+      0.92,
+      0.73
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "no measurable difference"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": 2.35,
+     "ci95": [
+      1.25,
+      3.46
+     ],
+     "fold_diffs": [
+      0.73,
+      2.99,
+      2.8,
+      2.56,
+      2.76
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": 0.39,
+     "ci95": [
+      -0.73,
+      1.51
+     ],
+     "fold_diffs": [
+      -1.42,
+      -1.04,
+      0.06,
+      2.53,
+      1.79
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": 0.23,
+     "ci95": [
+      -0.71,
+      1.13
+     ],
+     "fold_diffs": [
+      -0.87,
+      -0.2,
+      -0.8,
+      0.52,
+      2.44
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    }
+   }
+  },
+  {
+   "first": "mix|pooled",
+   "second": "real|rv",
+   "test": "rt",
+   "test_name": "real test photos",
+   "resampled": "1266 scene groups",
+   "n": 1704,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": 2.56,
+     "ci95": [
+      0.47,
+      4.8
+     ],
+     "fold_diffs": [
+      3.76,
+      5.66,
+      -0.47,
+      3.07,
+      1.8
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": 0.74,
+     "ci95": [
+      -1.6,
+      3.18
+     ],
+     "fold_diffs": [
+      0.41,
+      1.42,
+      -0.44,
+      3.78,
+      0.66
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": 1.0,
+     "ci95": [
+      -1.56,
+      3.78
+     ],
+     "fold_diffs": [
+      2.17,
+      1.24,
+      -2.08,
+      2.4,
+      1.75
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": -1.41,
+     "ci95": [
+      -5.19,
+      2.49
+     ],
+     "fold_diffs": [
+      -15.15,
+      -3.57,
+      -4.55,
+      7.34,
+      7.76
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": 2.46,
+     "ci95": [
+      0.39,
+      4.67
+     ],
+     "fold_diffs": [
+      3.42,
+      5.59,
+      -0.52,
+      2.7,
+      1.75
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": 0.18,
+     "ci95": [
+      -2.16,
+      2.69
+     ],
+     "fold_diffs": [
+      -2.17,
+      0.93,
+      -0.26,
+      2.1,
+      0.29
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 1.88,
+     "ci95": [
+      -1.46,
+      5.34
+     ],
+     "fold_diffs": [
+      5.36,
+      6.76,
+      -4.42,
+      -1.87,
+      4.76
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 3.19,
+     "ci95": [
+      0.09,
+      6.32
+     ],
+     "fold_diffs": [
+      3.38,
+      7.75,
+      0.76,
+      6.95,
+      -2.23
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 3.24,
+     "ci95": [
+      0.18,
+      6.4
+     ],
+     "fold_diffs": [
+      2.66,
+      6.33,
+      1.83,
+      4.99,
+      2.06
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": 1.91,
+     "ci95": [
+      -0.81,
+      4.99
+     ],
+     "fold_diffs": [
+      3.64,
+      1.82,
+      -0.04,
+      2.2,
+      2.61
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": -0.38,
+     "ci95": [
+      -3.74,
+      2.94
+     ],
+     "fold_diffs": [
+      -7.44,
+      10.6,
+      3.73,
+      -1.28,
+      -5.92
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": 2.76,
+     "ci95": [
+      -1.08,
+      6.61
+     ],
+     "fold_diffs": [
+      10.53,
+      -3.54,
+      -2.63,
+      9.33,
+      4.16
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": -0.15,
+     "ci95": [
+      -2.94,
+      2.82
+     ],
+     "fold_diffs": [
+      -1.86,
+      -2.81,
+      -2.41,
+      3.31,
+      3.73
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    }
+   }
+  },
+  {
+   "first": "mix|pooled",
+   "second": "real|rv",
+   "test": "st",
+   "test_name": "synthetic test images",
+   "resampled": "4008 images, one by one",
+   "n": 4008,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": 4.12,
+     "ci95": [
+      3.5,
+      4.75
+     ],
+     "fold_diffs": [
+      5.72,
+      3.57,
+      4.26,
+      4.08,
+      3.1
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": 23.53,
+     "ci95": [
+      22.28,
+      24.86
+     ],
+     "fold_diffs": [
+      28.79,
+      17.93,
+      15.97,
+      40.11,
+      18.31
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": 25.52,
+     "ci95": [
+      24.15,
+      26.9
+     ],
+     "fold_diffs": [
+      30.08,
+      20.21,
+      18.94,
+      39.97,
+      19.58
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": 19.16,
+     "ci95": [
+      17.14,
+      21.38
+     ],
+     "fold_diffs": [
+      10.73,
+      6.08,
+      20.65,
+      45.53,
+      12.45
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": 4.12,
+     "ci95": [
+      3.49,
+      4.77
+     ],
+     "fold_diffs": [
+      5.67,
+      3.57,
+      4.21,
+      4.09,
+      3.1
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": 22.75,
+     "ci95": [
+      21.46,
+      24.05
+     ],
+     "fold_diffs": [
+      26.78,
+      17.04,
+      15.95,
+      37.42,
+      17.72
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 5.02,
+     "ci95": [
+      4.03,
+      6.09
+     ],
+     "fold_diffs": [
+      8.63,
+      4.37,
+      5.92,
+      3.19,
+      3.38
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 3.66,
+     "ci95": [
+      2.81,
+      4.55
+     ],
+     "fold_diffs": [
+      4.6,
+      3.91,
+      2.39,
+      4.8,
+      2.89
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 3.13,
+     "ci95": [
+      2.3,
+      3.96
+     ],
+     "fold_diffs": [
+      2.13,
+      2.94,
+      3.18,
+      3.93,
+      3.52
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": 4.66,
+     "ci95": [
+      3.76,
+      5.6
+     ],
+     "fold_diffs": [
+      7.54,
+      3.08,
+      5.56,
+      4.41,
+      2.6
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": 19.14,
+     "ci95": [
+      17.69,
+      20.61
+     ],
+     "fold_diffs": [
+      24.43,
+      17.93,
+      12.0,
+      24.11,
+      16.13
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": 39.94,
+     "ci95": [
+      37.65,
+      42.33
+     ],
+     "fold_diffs": [
+      54.8,
+      31.02,
+      24.16,
+      66.62,
+      30.91
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": 11.51,
+     "ci95": [
+      10.21,
+      12.93
+     ],
+     "fold_diffs": [
+      7.14,
+      4.83,
+      11.75,
+      29.6,
+      7.89
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    }
+   }
+  },
+  {
+   "first": "mix|pooled",
+   "second": "real|rv",
+   "test": "all",
+   "test_name": "real and synthetic test images together",
+   "resampled": "1266 scene groups and 4008 images, one by one, resampled at the same time",
+   "n": 5712,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": 3.66,
+     "ci95": [
+      2.87,
+      4.45
+     ],
+     "fold_diffs": [
+      5.11,
+      4.24,
+      2.83,
+      3.76,
+      2.73
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": 16.72,
+     "ci95": [
+      15.49,
+      18.02
+     ],
+     "fold_diffs": [
+      20.52,
+      12.92,
+      11.01,
+      29.11,
+      13.17
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": 18.21,
+     "ci95": [
+      16.83,
+      19.6
+     ],
+     "fold_diffs": [
+      21.76,
+      14.55,
+      12.67,
+      28.76,
+      14.26
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": 13.03,
+     "ci95": [
+      11.01,
+      15.16
+     ],
+     "fold_diffs": [
+      3.01,
+      3.2,
+      13.12,
+      34.15,
+      11.05
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": 3.62,
+     "ci95": [
+      2.84,
+      4.41
+     ],
+     "fold_diffs": [
+      5.0,
+      4.17,
+      2.8,
+      3.67,
+      2.7
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": 16.02,
+     "ci95": [
+      14.8,
+      17.29
+     ],
+     "fold_diffs": [
+      18.15,
+      12.23,
+      11.11,
+      26.88,
+      12.52
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 3.99,
+     "ci95": [
+      2.71,
+      5.22
+     ],
+     "fold_diffs": [
+      7.75,
+      4.41,
+      2.54,
+      1.89,
+      3.91
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 3.36,
+     "ci95": [
+      2.27,
+      4.44
+     ],
+     "fold_diffs": [
+      3.77,
+      4.98,
+      1.86,
+      4.75,
+      1.89
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 3.5,
+     "ci95": [
+      2.38,
+      4.65
+     ],
+     "fold_diffs": [
+      2.47,
+      4.96,
+      3.14,
+      4.59,
+      2.83
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": 3.78,
+     "ci95": [
+      2.71,
+      4.88
+     ],
+     "fold_diffs": [
+      6.45,
+      2.6,
+      3.77,
+      3.83,
+      2.3
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": 12.97,
+     "ci95": [
+      11.7,
+      14.31
+     ],
+     "fold_diffs": [
+      15.08,
+      14.34,
+      8.67,
+      16.59,
+      9.6
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": 28.65,
+     "ci95": [
+      26.54,
+      30.81
+     ],
+     "fold_diffs": [
+      40.84,
+      21.84,
+      15.99,
+      48.25,
+      23.33
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": 8.54,
+     "ci95": [
+      7.19,
+      10.0
+     ],
+     "fold_diffs": [
+      5.62,
+      2.59,
+      8.35,
+      22.5,
+      6.59
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    }
+   }
+  },
+  {
+   "first": "mix|pooled",
+   "second": "synth|sv",
+   "test": "rt",
+   "test_name": "real test photos",
+   "resampled": "1266 scene groups",
+   "n": 1704,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": 3.28,
+     "ci95": [
+      0.97,
+      5.59
+     ],
+     "fold_diffs": [
+      5.18,
+      6.16,
+      3.06,
+      2.99,
+      -0.26
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": 5.72,
+     "ci95": [
+      3.31,
+      8.08
+     ],
+     "fold_diffs": [
+      2.68,
+      3.19,
+      4.96,
+      7.22,
+      10.43
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": 4.99,
+     "ci95": [
+      2.21,
+      7.76
+     ],
+     "fold_diffs": [
+      8.07,
+      2.17,
+      2.86,
+      7.81,
+      4.37
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": -1.23,
+     "ci95": [
+      -5.52,
+      2.93
+     ],
+     "fold_diffs": [
+      1.01,
+      0.0,
+      -12.12,
+      -6.42,
+      12.93
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": 3.23,
+     "ci95": [
+      0.89,
+      5.55
+     ],
+     "fold_diffs": [
+      5.28,
+      6.21,
+      2.86,
+      2.7,
+      -0.58
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": 4.64,
+     "ci95": [
+      2.13,
+      7.1
+     ],
+     "fold_diffs": [
+      2.17,
+      1.24,
+      3.65,
+      6.91,
+      9.04
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 1.73,
+     "ci95": [
+      -1.51,
+      4.98
+     ],
+     "fold_diffs": [
+      6.43,
+      4.09,
+      -4.76,
+      3.56,
+      0.57
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 4.49,
+     "ci95": [
+      0.88,
+      8.07
+     ],
+     "fold_diffs": [
+      2.92,
+      5.62,
+      10.3,
+      4.82,
+      -1.49
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 2.5,
+     "ci95": [
+      -0.79,
+      5.73
+     ],
+     "fold_diffs": [
+      5.65,
+      6.33,
+      3.4,
+      0.92,
+      -2.08
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": 4.38,
+     "ci95": [
+      1.16,
+      7.75
+     ],
+     "fold_diffs": [
+      5.73,
+      8.58,
+      3.31,
+      2.68,
+      1.95
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": 19.64,
+     "ci95": [
+      15.38,
+      23.93
+     ],
+     "fold_diffs": [
+      10.92,
+      21.44,
+      22.59,
+      18.67,
+      24.63
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": -3.64,
+     "ci95": [
+      -6.99,
+      -0.19
+     ],
+     "fold_diffs": [
+      -4.27,
+      -11.58,
+      -3.26,
+      3.08,
+      -2.8
+     ],
+     "folds_a_ahead": 1,
+     "folds_a_behind": 4,
+     "verdict": "clear: second better"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": 1.15,
+     "ci95": [
+      -1.94,
+      4.28
+     ],
+     "fold_diffs": [
+      1.39,
+      -0.29,
+      -4.46,
+      -0.09,
+      9.44
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    }
+   }
+  },
+  {
+   "first": "mix|pooled",
+   "second": "synth|sv",
+   "test": "st",
+   "test_name": "synthetic test images",
+   "resampled": "4008 images, one by one",
+   "n": 4008,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": -0.1,
+     "ci95": [
+      -0.37,
+      0.15
+     ],
+     "fold_diffs": [
+      -0.53,
+      -0.14,
+      0.1,
+      0.24,
+      -0.24
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": -0.3,
+     "ci95": [
+      -0.5,
+      -0.12
+     ],
+     "fold_diffs": [
+      -0.25,
+      -0.14,
+      -0.56,
+      -0.13,
+      -0.37
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 5,
+     "verdict": "clear: second better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": -0.4,
+     "ci95": [
+      -0.72,
+      -0.07
+     ],
+     "fold_diffs": [
+      -0.79,
+      -0.26,
+      -0.44,
+      0.13,
+      -0.62
+     ],
+     "folds_a_ahead": 1,
+     "folds_a_behind": 4,
+     "verdict": "clear: second better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": -0.3,
+     "ci95": [
+      -0.61,
+      -0.07
+     ],
+     "fold_diffs": [
+      0.0,
+      -0.38,
+      -0.65,
+      -0.39,
+      0.0
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": -0.1,
+     "ci95": [
+      -0.37,
+      0.15
+     ],
+     "fold_diffs": [
+      -0.53,
+      -0.13,
+      0.11,
+      0.26,
+      -0.25
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": -0.3,
+     "ci95": [
+      -0.5,
+      -0.12
+     ],
+     "fold_diffs": [
+      -0.26,
+      -0.13,
+      -0.55,
+      -0.13,
+      -0.37
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 5,
+     "verdict": "clear: second better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": -0.15,
+     "ci95": [
+      -0.59,
+      0.29
+     ],
+     "fold_diffs": [
+      -0.81,
+      -0.26,
+      -0.24,
+      0.49,
+      0.0
+     ],
+     "folds_a_ahead": 1,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": -0.1,
+     "ci95": [
+      -0.44,
+      0.24
+     ],
+     "fold_diffs": [
+      -0.52,
+      0.01,
+      0.44,
+      0.0,
+      -0.46
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": -0.1,
+     "ci95": [
+      -0.39,
+      0.16
+     ],
+     "fold_diffs": [
+      -0.26,
+      -0.29,
+      0.21,
+      0.0,
+      -0.24
+     ],
+     "folds_a_ahead": 1,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": -0.05,
+     "ci95": [
+      -0.45,
+      0.35
+     ],
+     "fold_diffs": [
+      -0.54,
+      0.0,
+      0.0,
+      0.48,
+      -0.27
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": -0.3,
+     "ci95": [
+      -0.54,
+      -0.08
+     ],
+     "fold_diffs": [
+      -0.38,
+      -0.21,
+      -0.5,
+      0.0,
+      -0.38
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 4,
+     "verdict": "clear: second better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": -0.45,
+     "ci95": [
+      -0.75,
+      -0.18
+     ],
+     "fold_diffs": [
+      -0.38,
+      -0.19,
+      -0.84,
+      -0.2,
+      -0.56
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 5,
+     "verdict": "clear: second better"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": -0.15,
+     "ci95": [
+      -0.34,
+      0.0
+     ],
+     "fold_diffs": [
+      0.0,
+      -0.0,
+      -0.32,
+      -0.19,
+      -0.18
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 4,
+     "verdict": "no measurable difference"
+    }
+   }
+  },
+  {
+   "first": "mix|pooled",
+   "second": "synth|sv",
+   "test": "all",
+   "test_name": "real and synthetic test images together",
+   "resampled": "1266 scene groups and 4008 images, one by one, resampled at the same time",
+   "n": 5712,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": 0.89,
+     "ci95": [
+      0.2,
+      1.59
+     ],
+     "fold_diffs": [
+      1.18,
+      1.73,
+      0.91,
+      1.0,
+      -0.28
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": 1.12,
+     "ci95": [
+      0.36,
+      1.85
+     ],
+     "fold_diffs": [
+      0.42,
+      0.33,
+      0.69,
+      1.87,
+      2.33
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": 1.21,
+     "ci95": [
+      0.38,
+      2.03
+     ],
+     "fold_diffs": [
+      1.85,
+      0.46,
+      0.54,
+      2.42,
+      0.87
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": -0.58,
+     "ci95": [
+      -1.94,
+      0.68
+     ],
+     "fold_diffs": [
+      0.3,
+      -0.27,
+      -4.07,
+      -2.19,
+      3.86
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": 0.89,
+     "ci95": [
+      0.2,
+      1.59
+     ],
+     "fold_diffs": [
+      1.2,
+      1.76,
+      0.93,
+      0.99,
+      -0.35
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": 1.17,
+     "ci95": [
+      0.41,
+      1.91
+     ],
+     "fold_diffs": [
+      0.46,
+      0.28,
+      0.7,
+      1.97,
+      2.43
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 0.75,
+     "ci95": [
+      -0.28,
+      1.76
+     ],
+     "fold_diffs": [
+      1.66,
+      1.8,
+      -1.21,
+      1.18,
+      0.56
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 0.58,
+     "ci95": [
+      -0.45,
+      1.63
+     ],
+     "fold_diffs": [
+      0.1,
+      1.11,
+      2.62,
+      0.14,
+      -1.16
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 0.93,
+     "ci95": [
+      -0.08,
+      1.92
+     ],
+     "fold_diffs": [
+      1.7,
+      1.82,
+      1.27,
+      1.41,
+      -1.26
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "no measurable difference"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": 1.29,
+     "ci95": [
+      0.31,
+      2.28
+     ],
+     "fold_diffs": [
+      1.26,
+      2.21,
+      0.99,
+      1.26,
+      0.73
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": 2.4,
+     "ci95": [
+      1.32,
+      3.45
+     ],
+     "fold_diffs": [
+      1.16,
+      2.7,
+      2.8,
+      2.56,
+      2.76
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": 0.49,
+     "ci95": [
+      -0.61,
+      1.56
+     ],
+     "fold_diffs": [
+      -0.35,
+      -1.57,
+      0.06,
+      2.53,
+      1.79
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": 0.47,
+     "ci95": [
+      -0.42,
+      1.34
+     ],
+     "fold_diffs": [
+      0.44,
+      -0.14,
+      -0.8,
+      0.52,
+      2.44
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    }
+   }
+  },
+  {
+   "first": "synth|sv",
+   "second": "real|rv",
+   "test": "rt",
+   "test_name": "real test photos",
+   "resampled": "1266 scene groups",
+   "n": 1704,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": -0.72,
+     "ci95": [
+      -2.92,
+      1.44
+     ],
+     "fold_diffs": [
+      -1.42,
+      -0.49,
+      -3.53,
+      0.07,
+      2.07
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": -4.98,
+     "ci95": [
+      -7.66,
+      -2.09
+     ],
+     "fold_diffs": [
+      -2.26,
+      -1.77,
+      -5.4,
+      -3.44,
+      -9.77
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 5,
+     "verdict": "clear: second better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": -3.99,
+     "ci95": [
+      -6.84,
+      -1.09
+     ],
+     "fold_diffs": [
+      -5.9,
+      -0.93,
+      -4.95,
+      -5.41,
+      -2.62
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 5,
+     "verdict": "clear: second better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": -0.18,
+     "ci95": [
+      -4.36,
+      4.13
+     ],
+     "fold_diffs": [
+      -16.16,
+      -3.57,
+      7.58,
+      13.76,
+      -5.17
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": -0.76,
+     "ci95": [
+      -2.95,
+      1.39
+     ],
+     "fold_diffs": [
+      -1.86,
+      -0.62,
+      -3.39,
+      0.0,
+      2.33
+     ],
+     "folds_a_ahead": 1,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": -4.46,
+     "ci95": [
+      -7.32,
+      -1.49
+     ],
+     "fold_diffs": [
+      -4.35,
+      -0.31,
+      -3.91,
+      -4.8,
+      -8.75
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 5,
+     "verdict": "clear: second better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 0.15,
+     "ci95": [
+      -2.96,
+      3.43
+     ],
+     "fold_diffs": [
+      -1.07,
+      2.67,
+      0.34,
+      -5.42,
+      4.2
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": -1.3,
+     "ci95": [
+      -5.18,
+      2.39
+     ],
+     "fold_diffs": [
+      0.45,
+      2.13,
+      -9.54,
+      2.13,
+      -0.74
+     ],
+     "folds_a_ahead": 3,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 0.74,
+     "ci95": [
+      -2.46,
+      4.12
+     ],
+     "fold_diffs": [
+      -2.99,
+      0.0,
+      -1.57,
+      4.07,
+      4.15
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 2,
+     "verdict": "no measurable difference"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": -2.47,
+     "ci95": [
+      -5.76,
+      0.63
+     ],
+     "fold_diffs": [
+      -2.09,
+      -6.76,
+      -3.35,
+      -0.48,
+      0.66
+     ],
+     "folds_a_ahead": 1,
+     "folds_a_behind": 4,
+     "verdict": "no measurable difference"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": -20.02,
+     "ci95": [
+      -24.91,
+      -15.31
+     ],
+     "fold_diffs": [
+      -18.35,
+      -10.84,
+      -18.87,
+      -19.95,
+      -30.55
+     ],
+     "folds_a_ahead": 0,
+     "folds_a_behind": 5,
+     "verdict": "clear: second better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": 6.4,
+     "ci95": [
+      2.45,
+      10.33
+     ],
+     "fold_diffs": [
+      14.81,
+      8.04,
+      0.62,
+      6.24,
+      6.96
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": -1.3,
+     "ci95": [
+      -4.46,
+      1.93
+     ],
+     "fold_diffs": [
+      -3.24,
+      -2.52,
+      2.05,
+      3.4,
+      -5.71
+     ],
+     "folds_a_ahead": 2,
+     "folds_a_behind": 3,
+     "verdict": "no measurable difference"
+    }
+   }
+  },
+  {
+   "first": "synth|sv",
+   "second": "real|rv",
+   "test": "st",
+   "test_name": "synthetic test images",
+   "resampled": "4008 images, one by one",
+   "n": 4008,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": 4.22,
+     "ci95": [
+      3.58,
+      4.85
+     ],
+     "fold_diffs": [
+      6.26,
+      3.71,
+      4.16,
+      3.84,
+      3.34
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": 23.83,
+     "ci95": [
+      22.57,
+      25.15
+     ],
+     "fold_diffs": [
+      29.05,
+      18.06,
+      16.52,
+      40.24,
+      18.68
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": 25.92,
+     "ci95": [
+      24.55,
+      27.3
+     ],
+     "fold_diffs": [
+      30.87,
+      20.48,
+      19.38,
+      39.85,
+      20.2
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": 19.46,
+     "ci95": [
+      17.41,
+      21.67
+     ],
+     "fold_diffs": [
+      10.73,
+      6.46,
+      21.29,
+      45.91,
+      12.45
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": 4.22,
+     "ci95": [
+      3.57,
+      4.84
+     ],
+     "fold_diffs": [
+      6.2,
+      3.7,
+      4.1,
+      3.83,
+      3.35
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": 23.05,
+     "ci95": [
+      21.78,
+      24.38
+     ],
+     "fold_diffs": [
+      27.04,
+      17.17,
+      16.5,
+      37.55,
+      18.09
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 5.17,
+     "ci95": [
+      4.12,
+      6.27
+     ],
+     "fold_diffs": [
+      9.44,
+      4.63,
+      6.16,
+      2.7,
+      3.38
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 3.75,
+     "ci95": [
+      2.88,
+      4.66
+     ],
+     "fold_diffs": [
+      5.11,
+      3.91,
+      1.95,
+      4.8,
+      3.36
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 3.23,
+     "ci95": [
+      2.41,
+      4.08
+     ],
+     "fold_diffs": [
+      2.39,
+      3.23,
+      2.97,
+      3.93,
+      3.76
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": 4.71,
+     "ci95": [
+      3.78,
+      5.69
+     ],
+     "fold_diffs": [
+      8.08,
+      3.08,
+      5.56,
+      3.93,
+      2.87
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": 19.44,
+     "ci95": [
+      18.0,
+      20.93
+     ],
+     "fold_diffs": [
+      24.81,
+      18.13,
+      12.5,
+      24.11,
+      16.51
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": 40.39,
+     "ci95": [
+      38.08,
+      42.81
+     ],
+     "fold_diffs": [
+      55.19,
+      31.22,
+      25.0,
+      66.82,
+      31.47
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": 11.66,
+     "ci95": [
+      10.37,
+      13.09
+     ],
+     "fold_diffs": [
+      7.14,
+      4.83,
+      12.07,
+      29.8,
+      8.08
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    }
+   }
+  },
+  {
+   "first": "synth|sv",
+   "second": "real|rv",
+   "test": "all",
+   "test_name": "real and synthetic test images together",
+   "resampled": "1266 scene groups and 4008 images, one by one, resampled at the same time",
+   "n": 5712,
+   "measures": {
+    "el": {
+     "name": "element macro F1",
+     "diff_pooled": 2.77,
+     "ci95": [
+      2.01,
+      3.58
+     ],
+     "fold_diffs": [
+      3.93,
+      2.5,
+      1.92,
+      2.77,
+      3.01
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "dm": {
+     "name": "damage macro F1",
+     "diff_pooled": 15.61,
+     "ci95": [
+      14.34,
+      16.91
+     ],
+     "fold_diffs": [
+      20.1,
+      12.59,
+      10.32,
+      27.24,
+      10.84
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "both": {
+     "name": "both labels right (%)",
+     "diff_pooled": 17.0,
+     "ci95": [
+      15.67,
+      18.33
+     ],
+     "fold_diffs": [
+      19.91,
+      14.09,
+      12.12,
+      26.34,
+      13.39
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "high": {
+     "name": "High recall (%)",
+     "diff_pooled": 13.6,
+     "ci95": [
+      11.65,
+      15.69
+     ],
+     "fold_diffs": [
+      2.71,
+      3.47,
+      17.19,
+      36.34,
+      7.2
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "el_acc": {
+     "name": "element right (%)",
+     "diff_pooled": 2.73,
+     "ci95": [
+      1.98,
+      3.53
+     ],
+     "fold_diffs": [
+      3.8,
+      2.41,
+      1.86,
+      2.69,
+      3.04
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "dm_acc": {
+     "name": "damage level right (%)",
+     "diff_pooled": 14.85,
+     "ci95": [
+      13.57,
+      16.19
+     ],
+     "fold_diffs": [
+      17.69,
+      11.96,
+      10.41,
+      24.91,
+      10.09
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_wall": {
+     "name": "F1 Wall",
+     "diff_pooled": 3.23,
+     "ci95": [
+      1.95,
+      4.53
+     ],
+     "fold_diffs": [
+      6.09,
+      2.61,
+      3.76,
+      0.71,
+      3.34
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_beam": {
+     "name": "F1 Beam",
+     "diff_pooled": 2.78,
+     "ci95": [
+      1.6,
+      4.01
+     ],
+     "fold_diffs": [
+      3.67,
+      3.87,
+      -0.75,
+      4.61,
+      3.05
+     ],
+     "folds_a_ahead": 4,
+     "folds_a_behind": 1,
+     "verdict": "clear: first better"
+    },
+    "f1_slab": {
+     "name": "F1 Slab",
+     "diff_pooled": 2.57,
+     "ci95": [
+      1.4,
+      3.81
+     ],
+     "fold_diffs": [
+      0.77,
+      3.13,
+      1.88,
+      3.18,
+      4.1
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_column": {
+     "name": "F1 Column",
+     "diff_pooled": 2.49,
+     "ci95": [
+      1.37,
+      3.64
+     ],
+     "fold_diffs": [
+      5.19,
+      0.39,
+      2.78,
+      2.57,
+      1.57
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_low": {
+     "name": "F1 Low",
+     "diff_pooled": 10.57,
+     "ci95": [
+      9.0,
+      12.14
+     ],
+     "fold_diffs": [
+      13.92,
+      11.64,
+      5.88,
+      14.03,
+      6.83
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_medium": {
+     "name": "F1 Medium",
+     "diff_pooled": 28.17,
+     "ci95": [
+      26.02,
+      30.32
+     ],
+     "fold_diffs": [
+      41.19,
+      23.41,
+      15.93,
+      45.72,
+      21.54
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    },
+    "f1_high": {
+     "name": "F1 High",
+     "diff_pooled": 8.08,
+     "ci95": [
+      6.73,
+      9.51
+     ],
+     "fold_diffs": [
+      5.18,
+      2.73,
+      9.15,
+      21.98,
+      4.14
+     ],
+     "folds_a_ahead": 5,
+     "folds_a_behind": 0,
+     "verdict": "clear: first better"
+    }
+   }
+  }
+ ],
+ "confusions": {
+  "real|rv": {
+   "rt": {
+    "element_rows_true_cols_pred": [
+     [
+      270,
+      38,
+      65,
+      53
+     ],
+     [
+      42,
+      285,
+      58,
+      41
+     ],
+     [
+      47,
+      71,
+      291,
+      17
+     ],
+     [
+      25,
+      36,
+      14,
+      351
+     ]
+    ],
+    "damage_rows_true_cols_pred": [
+     [
+      372,
+      152,
+      44
+     ],
+     [
+      194,
+      239,
+      135
+     ],
+     [
+      56,
+      125,
+      387
+     ]
+    ],
+    "element_recall": {
+     "Wall": 63.4,
+     "Beam": 66.9,
+     "Slab": 68.3,
+     "Column": 82.4
+    },
+    "damage_recall": {
+     "Low": 65.5,
+     "Medium": 42.1,
+     "High": 68.1
+    }
+   },
+   "st": {
+    "element_rows_true_cols_pred": [
+     [
+      905,
+      15,
+      0,
+      82
+     ],
+     [
+      1,
+      986,
+      1,
+      14
+     ],
+     [
+      12,
+      58,
+      928,
+      4
+     ],
+     [
+      5,
+      5,
+      0,
+      992
+     ]
+    ],
+    "damage_rows_true_cols_pred": [
+     [
+      1324,
+      12,
+      0
+     ],
+     [
+      630,
+      681,
+      25
+     ],
+     [
+      0,
+      260,
+      1076
+     ]
+    ],
+    "element_recall": {
+     "Wall": 90.3,
+     "Beam": 98.4,
+     "Slab": 92.6,
+     "Column": 99.0
+    },
+    "damage_recall": {
+     "Low": 99.1,
+     "Medium": 51.0,
+     "High": 80.5
+    }
+   },
+   "all": {
+    "element_rows_true_cols_pred": [
+     [
+      1175,
+      53,
+      65,
+      135
+     ],
+     [
+      43,
+      1271,
+      59,
+      55
+     ],
+     [
+      59,
+      129,
+      1219,
+      21
+     ],
+     [
+      30,
+      41,
+      14,
+      1343
+     ]
+    ],
+    "damage_rows_true_cols_pred": [
+     [
+      1696,
+      164,
+      44
+     ],
+     [
+      824,
+      920,
+      160
+     ],
+     [
+      56,
+      385,
+      1463
+     ]
+    ],
+    "element_recall": {
+     "Wall": 82.3,
+     "Beam": 89.0,
+     "Slab": 85.4,
+     "Column": 94.0
+    },
+    "damage_recall": {
+     "Low": 89.1,
+     "Medium": 48.3,
+     "High": 76.8
+    }
+   }
+  },
+  "synth|sv": {
+   "rt": {
+    "element_rows_true_cols_pred": [
+     [
+      300,
+      25,
+      58,
+      43
+     ],
+     [
+      67,
+      253,
+      62,
+      44
+     ],
+     [
+      52,
+      53,
+      299,
+      22
+     ],
+     [
+      53,
+      18,
+      23,
+      332
+     ]
+    ],
+    "damage_rows_true_cols_pred": [
+     [
+      177,
+      342,
+      49
+     ],
+     [
+      59,
+      359,
+      150
+     ],
+     [
+      29,
+      153,
+      386
+     ]
+    ],
+    "element_recall": {
+     "Wall": 70.4,
+     "Beam": 59.4,
+     "Slab": 70.2,
+     "Column": 77.9
+    },
+    "damage_recall": {
+     "Low": 31.2,
+     "Medium": 63.2,
+     "High": 68.0
+    }
+   },
+   "st": {
+    "element_rows_true_cols_pred": [
+     [
+      991,
+      2,
+      0,
+      9
+     ],
+     [
+      2,
+      998,
+      2,
+      0
+     ],
+     [
+      2,
+      9,
+      991,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1000
+     ]
+    ],
+    "damage_rows_true_cols_pred": [
+     [
+      1336,
+      0,
+      0
+     ],
+     [
+      2,
+      1333,
+      1
+     ],
+     [
+      0,
+      0,
+      1336
+     ]
+    ],
+    "element_recall": {
+     "Wall": 98.9,
+     "Beam": 99.6,
+     "Slab": 98.9,
+     "Column": 99.8
+    },
+    "damage_recall": {
+     "Low": 100.0,
+     "Medium": 99.8,
+     "High": 100.0
+    }
+   },
+   "all": {
+    "element_rows_true_cols_pred": [
+     [
+      1291,
+      27,
+      58,
+      52
+     ],
+     [
+      69,
+      1251,
+      64,
+      44
+     ],
+     [
+      54,
+      62,
+      1290,
+      22
+     ],
+     [
+      54,
+      19,
+      23,
+      1332
+     ]
+    ],
+    "damage_rows_true_cols_pred": [
+     [
+      1513,
+      342,
+      49
+     ],
+     [
+      61,
+      1692,
+      151
+     ],
+     [
+      29,
+      153,
+      1722
+     ]
+    ],
+    "element_recall": {
+     "Wall": 90.4,
+     "Beam": 87.6,
+     "Slab": 90.3,
+     "Column": 93.3
+    },
+    "damage_recall": {
+     "Low": 79.5,
+     "Medium": 88.9,
+     "High": 90.4
+    }
+   }
+  },
+  "mix|rv": {
+   "rt": {
+    "element_rows_true_cols_pred": [
+     [
+      292,
+      39,
+      53,
+      42
+     ],
+     [
+      49,
+      296,
+      50,
+      31
+     ],
+     [
+      52,
+      57,
+      303,
+      14
+     ],
+     [
+      41,
+      33,
+      11,
+      341
+     ]
+    ],
+    "damage_rows_true_cols_pred": [
+     [
+      362,
+      175,
+      31
+     ],
+     [
+      163,
+      268,
+      137
+     ],
+     [
+      49,
+      143,
+      376
+     ]
+    ],
+    "element_recall": {
+     "Wall": 68.5,
+     "Beam": 69.5,
+     "Slab": 71.1,
+     "Column": 80.0
+    },
+    "damage_recall": {
+     "Low": 63.7,
+     "Medium": 47.2,
+     "High": 66.2
+    }
+   },
+   "st": {
+    "element_rows_true_cols_pred": [
+     [
+      988,
+      4,
+      0,
+      10
+     ],
+     [
+      0,
+      999,
+      2,
+      1
+     ],
+     [
+      2,
+      8,
+      991,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1000
+     ]
+    ],
+    "damage_rows_true_cols_pred": [
+     [
+      1335,
+      1,
+      0
+     ],
+     [
+      16,
+      1316,
+      4
+     ],
+     [
+      0,
+      5,
+      1331
+     ]
+    ],
+    "element_recall": {
+     "Wall": 98.6,
+     "Beam": 99.7,
+     "Slab": 98.9,
+     "Column": 99.8
+    },
+    "damage_recall": {
+     "Low": 99.9,
+     "Medium": 98.5,
+     "High": 99.6
+    }
+   },
+   "all": {
+    "element_rows_true_cols_pred": [
+     [
+      1280,
+      43,
+      53,
+      52
+     ],
+     [
+      49,
+      1295,
+      52,
+      32
+     ],
+     [
+      54,
+      65,
+      1294,
+      15
+     ],
+     [
+      42,
+      34,
+      11,
+      1341
+     ]
+    ],
+    "damage_rows_true_cols_pred": [
+     [
+      1697,
+      176,
+      31
+     ],
+     [
+      179,
+      1584,
+      141
+     ],
+     [
+      49,
+      148,
+      1707
+     ]
+    ],
+    "element_recall": {
+     "Wall": 89.6,
+     "Beam": 90.7,
+     "Slab": 90.6,
+     "Column": 93.9
+    },
+    "damage_recall": {
+     "Low": 89.1,
+     "Medium": 83.2,
+     "High": 89.7
+    }
+   }
+  },
+  "mix|pooled": {
+   "rt": {
+    "element_rows_true_cols_pred": [
+     [
+      292,
+      41,
+      53,
+      40
+     ],
+     [
+      45,
+      299,
+      46,
+      36
+     ],
+     [
+      52,
+      63,
+      297,
+      14
+     ],
+     [
+      37,
+      28,
+      10,
+      351
+     ]
+    ],
+    "damage_rows_true_cols_pred": [
+     [
+      343,
+      195,
+      30
+     ],
+     [
+      153,
+      279,
+      136
+     ],
+     [
+      40,
+      149,
+      379
+     ]
+    ],
+    "element_recall": {
+     "Wall": 68.5,
+     "Beam": 70.2,
+     "Slab": 69.7,
+     "Column": 82.4
+    },
+    "damage_recall": {
+     "Low": 60.4,
+     "Medium": 49.1,
+     "High": 66.7
+    }
+   },
+   "st": {
+    "element_rows_true_cols_pred": [
+     [
+      987,
+      4,
+      0,
+      11
+     ],
+     [
+      1,
+      999,
+      2,
+      0
+     ],
+     [
+      3,
+      10,
+      989,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1001
+     ]
+    ],
+    "damage_rows_true_cols_pred": [
+     [
+      1335,
+      1,
+      0
+     ],
+     [
+      9,
+      1326,
+      1
+     ],
+     [
+      0,
+      4,
+      1332
+     ]
+    ],
+    "element_recall": {
+     "Wall": 98.5,
+     "Beam": 99.7,
+     "Slab": 98.7,
+     "Column": 99.9
+    },
+    "damage_recall": {
+     "Low": 99.9,
+     "Medium": 99.3,
+     "High": 99.7
+    }
+   },
+   "all": {
+    "element_rows_true_cols_pred": [
+     [
+      1279,
+      45,
+      53,
+      51
+     ],
+     [
+      46,
+      1298,
+      48,
+      36
+     ],
+     [
+      55,
+      73,
+      1286,
+      14
+     ],
+     [
+      37,
+      29,
+      10,
+      1352
+     ]
+    ],
+    "damage_rows_true_cols_pred": [
+     [
+      1678,
+      196,
+      30
+     ],
+     [
+      162,
+      1605,
+      137
+     ],
+     [
+      40,
+      153,
+      1711
+     ]
+    ],
+    "element_recall": {
+     "Wall": 89.6,
+     "Beam": 90.9,
+     "Slab": 90.1,
+     "Column": 94.7
+    },
+    "damage_recall": {
+     "Low": 88.1,
+     "Medium": 84.3,
+     "High": 89.9
+    }
+   }
+  }
+ },
+ "repeat_of_a_phase7_run": [
+  {
+   "tag": "real__lr3e-05__r0",
+   "epochs": 15,
+   "n_train": [
+    1060,
+    1060
+   ],
+   "same_training_images": true,
+   "history_identical": true,
+   "max_abs_history_diff": {
+    "train_loss": 0.0,
+    "rv_element_acc": 0.0,
+    "rv_element_f1": 0.0,
+    "rv_damage_acc": 0.0,
+    "rv_damage_f1": 0.0,
+    "rv_score": 0.0,
+    "sv_element_acc": 0.0,
+    "sv_element_f1": 0.0,
+    "sv_damage_acc": 0.0,
+    "sv_damage_f1": 0.0,
+    "sv_score": 0.0
+   },
+   "best_real_validation": {
+    "phase8": [
+     0.612,
+     -6
+    ],
+    "phase7": [
+     0.612,
+     -6
+    ]
+   },
+   "predictions": {
+    "rv_element": {
+     "same_answers_pct_over_all_epochs": 100.0,
+     "max_abs_prob_diff": 0.0,
+     "identical": true
+    },
+    "rv_damage": {
+     "same_answers_pct_over_all_epochs": 100.0,
+     "max_abs_prob_diff": 0.0,
+     "identical": true
+    },
+    "sv_element": {
+     "same_answers_pct_over_all_epochs": 100.0,
+     "max_abs_prob_diff": 0.0,
+     "identical": true
+    },
+    "sv_damage": {
+     "same_answers_pct_over_all_epochs": 100.0,
+     "max_abs_prob_diff": 0.0,
+     "identical": true
+    },
+    "rt_element": {
+     "same_answers_pct_over_all_epochs": 100.0,
+     "max_abs_prob_diff": 0.0,
+     "identical": true
+    },
+    "rt_damage": {
+     "same_answers_pct_over_all_epochs": 100.0,
+     "max_abs_prob_diff": 0.0,
+     "identical": true
+    },
+    "st_element": {
+     "same_answers_pct_over_all_epochs": 100.0,
+     "max_abs_prob_diff": 0.0,
+     "identical": true
+    },
+    "st_damage": {
+     "same_answers_pct_over_all_epochs": 100.0,
+     "max_abs_prob_diff": 0.0,
+     "identical": true
+    }
+   },
+   "all_predictions_identical": true,
+   "gpu": [
+    "NVIDIA L4",
+    "NVIDIA L4"
+   ]
+  }
+ ],
+ "phase7_numbers_check": {
+  "note": "Phase 7's scores, choices and differences recomputed by this script from the same run files.",
+  "identical": {
+   "scores real|rv rt": true,
+   "scores real|rv st": true,
+   "choices real|rv": true,
+   "scores synth|sv rt": true,
+   "scores synth|sv st": true,
+   "choices synth|sv": true,
+   "comparison synth minus real rt": true,
+   "comparison synth minus real st": true
+  },
+  "all_identical": true
+ }
+}

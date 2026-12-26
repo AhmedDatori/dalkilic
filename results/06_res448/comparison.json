@@ -1,0 +1,408 @@
+{
+ "model": "dinov3_s",
+ "regime": "C fine-tune, both heads",
+ "n_photos": 1704,
+ "n_groups": 1266,
+ "B": 4000,
+ "seed": 20261219,
+ "rule": "clear only if the 95% interval excludes zero AND at least 4 of 5 folds agree with the sign; otherwise no measurable difference (fixed before any 448 number existed)",
+ "unit": "F1 and percentages in points; diff = 448 minus 224, pooled over the 5 test folds",
+ "resample": "fold groups (photos of one building/specimen/scene move together); test photos only",
+ "choices_448": [
+  {
+   "rotation": 0,
+   "lr": 0.0001,
+   "epoch": 4,
+   "val_score": 0.6411
+  },
+  {
+   "rotation": 1,
+   "lr": 0.0001,
+   "epoch": 5,
+   "val_score": 0.6729
+  },
+  {
+   "rotation": 2,
+   "lr": 0.0001,
+   "epoch": 6,
+   "val_score": 0.6927
+  },
+  {
+   "rotation": 3,
+   "lr": 0.0001,
+   "epoch": 12,
+   "val_score": 0.6365
+  },
+  {
+   "rotation": 4,
+   "lr": 3e-05,
+   "epoch": 13,
+   "val_score": 0.6725
+  }
+ ],
+ "mean_val_curve_448": {
+  "3e-05": [
+   48.12,
+   56.42,
+   62.29,
+   63.15,
+   64.61,
+   64.71,
+   64.22,
+   64.45,
+   64.3,
+   63.87,
+   64.47,
+   64.67,
+   64.77,
+   64.37,
+   64.49
+  ],
+  "0.0001": [
+   52.45,
+   50.83,
+   61.71,
+   63.0,
+   63.48,
+   64.4,
+   63.45,
+   64.08,
+   64.1,
+   64.05,
+   64.84,
+   64.88,
+   64.65,
+   64.61,
+   64.58
+  ]
+ },
+ "final_448_setting": {
+  "lr": 0.0001,
+  "epoch": 12,
+  "mean_val_score": 64.88
+ },
+ "comparison": {
+  "el": {
+   "name": "element macro F1",
+   "per_fold_224": [
+    72.45,
+    68.96,
+    71.75,
+    69.3,
+    68.4
+   ],
+   "per_fold_448": [
+    74.88,
+    71.34,
+    71.67,
+    68.11,
+    70.11
+   ],
+   "mean_sd_224": [
+    70.17,
+    1.81
+   ],
+   "mean_sd_448": [
+    71.22,
+    2.47
+   ],
+   "pooled_224": 70.21,
+   "pooled_448": 71.24,
+   "diff_448_minus_224_pooled": 1.03,
+   "ci95": [
+    -0.68,
+    2.81
+   ],
+   "fold_diffs": [
+    2.43,
+    2.38,
+    -0.08,
+    -1.19,
+    1.71
+   ],
+   "folds_448_ahead": 3,
+   "folds_448_behind": 2,
+   "verdict": "no measurable difference"
+  },
+  "dm": {
+   "name": "damage macro F1",
+   "per_fold_224": [
+    56.98,
+    55.81,
+    62.42,
+    55.78,
+    57.89
+   ],
+   "per_fold_448": [
+    55.55,
+    55.49,
+    59.8,
+    57.86,
+    59.58
+   ],
+   "mean_sd_224": [
+    57.77,
+    2.74
+   ],
+   "mean_sd_448": [
+    57.65,
+    2.09
+   ],
+   "pooled_224": 58.4,
+   "pooled_448": 57.9,
+   "diff_448_minus_224_pooled": -0.5,
+   "ci95": [
+    -2.69,
+    1.68
+   ],
+   "fold_diffs": [
+    -1.43,
+    -0.33,
+    -2.62,
+    2.08,
+    1.69
+   ],
+   "folds_448_ahead": 2,
+   "folds_448_behind": 3,
+   "verdict": "no measurable difference"
+  },
+  "both": {
+   "name": "both labels right (%)",
+   "per_fold_224": [
+    42.55,
+    42.24,
+    46.09,
+    40.54,
+    39.65
+   ],
+   "per_fold_448": [
+    40.99,
+    39.13,
+    43.23,
+    37.84,
+    40.52
+   ],
+   "mean_sd_224": [
+    42.21,
+    2.48
+   ],
+   "mean_sd_448": [
+    40.34,
+    2.03
+   ],
+   "pooled_224": 42.31,
+   "pooled_448": 40.43,
+   "diff_448_minus_224_pooled": -1.88,
+   "ci95": [
+    -4.1,
+    0.38
+   ],
+   "fold_diffs": [
+    -1.55,
+    -3.11,
+    -2.86,
+    -2.7,
+    0.87
+   ],
+   "folds_448_ahead": 1,
+   "folds_448_behind": 4,
+   "verdict": "no measurable difference"
+  },
+  "high": {
+   "name": "High recall (%)",
+   "per_fold_224": [
+    80.81,
+    75.0,
+    65.15,
+    53.21,
+    65.52
+   ],
+   "per_fold_448": [
+    58.59,
+    75.0,
+    68.18,
+    57.8,
+    65.52
+   ],
+   "mean_sd_224": [
+    67.94,
+    10.56
+   ],
+   "mean_sd_448": [
+    65.02,
+    7.13
+   ],
+   "pooled_224": 67.61,
+   "pooled_448": 65.32,
+   "diff_448_minus_224_pooled": -2.29,
+   "ci95": [
+    -5.52,
+    0.91
+   ],
+   "fold_diffs": [
+    -22.22,
+    0.0,
+    3.03,
+    4.59,
+    0.0
+   ],
+   "folds_448_ahead": 2,
+   "folds_448_behind": 1,
+   "verdict": "no measurable difference"
+  },
+  "f1_low": {
+   "name": "F1 Low",
+   "per_fold_224": [
+    65.81,
+    49.2,
+    65.25,
+    66.2,
+    61.28
+   ],
+   "per_fold_448": [
+    57.92,
+    57.14,
+    65.1,
+    63.16,
+    57.94
+   ],
+   "mean_sd_224": [
+    61.55,
+    7.18
+   ],
+   "mean_sd_448": [
+    60.25,
+    3.62
+   ],
+   "pooled_224": 62.24,
+   "pooled_448": 60.48,
+   "diff_448_minus_224_pooled": -1.76,
+   "ci95": [
+    -4.59,
+    1.02
+   ],
+   "fold_diffs": [
+    -7.89,
+    7.94,
+    -0.16,
+    -3.04,
+    -3.33
+   ],
+   "folds_448_ahead": 1,
+   "folds_448_behind": 4,
+   "verdict": "no measurable difference"
+  },
+  "f1_medium": {
+   "name": "F1 Medium",
+   "per_fold_224": [
+    35.56,
+    47.06,
+    53.19,
+    38.78,
+    43.29
+   ],
+   "per_fold_448": [
+    44.63,
+    41.03,
+    45.06,
+    46.47,
+    51.38
+   ],
+   "mean_sd_224": [
+    43.57,
+    6.93
+   ],
+   "mean_sd_448": [
+    45.71,
+    3.75
+   ],
+   "pooled_224": 44.5,
+   "pooled_448": 45.95,
+   "diff_448_minus_224_pooled": 1.44,
+   "ci95": [
+    -2.37,
+    5.27
+   ],
+   "fold_diffs": [
+    9.07,
+    -6.03,
+    -8.13,
+    7.7,
+    8.09
+   ],
+   "folds_448_ahead": 3,
+   "folds_448_behind": 2,
+   "verdict": "no measurable difference"
+  },
+  "f1_high": {
+   "name": "F1 High",
+   "per_fold_224": [
+    69.57,
+    71.19,
+    68.8,
+    62.37,
+    69.09
+   ],
+   "per_fold_448": [
+    64.09,
+    68.29,
+    69.23,
+    63.96,
+    69.41
+   ],
+   "mean_sd_224": [
+    68.2,
+    3.39
+   ],
+   "mean_sd_448": [
+    67.0,
+    2.75
+   ],
+   "pooled_224": 68.45,
+   "pooled_448": 67.27,
+   "diff_448_minus_224_pooled": -1.18,
+   "ci95": [
+    -3.68,
+    1.26
+   ],
+   "fold_diffs": [
+    -5.48,
+    -2.89,
+    0.43,
+    1.59,
+    0.32
+   ],
+   "folds_448_ahead": 3,
+   "folds_448_behind": 2,
+   "verdict": "no measurable difference"
+  }
+ },
+ "speed": {
+  "train_seconds_per_run_448": {
+   "mean": 362.8,
+   "min": 347.3,
+   "max": 381.4,
+   "n": 10
+  },
+  "images_per_s_in_run_448": {
+   "mean": 134.3
+  },
+  "note": "in-run numbers were measured with two runs sharing the GPU, as in the study",
+  "benchmark_idle_gpu": {
+   "224": {
+    "input": 224,
+    "cache_side": 384,
+    "images_per_s_bs64_bf16": 1471.9,
+    "train_step_peak_gb_bs32": 1.66
+   },
+   "448": {
+    "input": 448,
+    "cache_side": 768,
+    "images_per_s_bs64_bf16": 270.9,
+    "train_step_peak_gb_bs32": 6.1
+   },
+   "gpu": "NVIDIA L4",
+   "note": "random pixels (speed does not depend on content); GPU otherwise idle"
+  }
+ }
+}

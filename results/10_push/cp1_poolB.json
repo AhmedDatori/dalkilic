@@ -1,0 +1,2081 @@
+{
+ "validation": [
+  {
+   "system": "s_kd2",
+   "val_score": 67.57,
+   "val_element_f1": 73.14,
+   "val_damage_f1": 61.99,
+   "val_per_rotation": [
+    66.33,
+    69.16,
+    68.08,
+    65.86,
+    68.4
+   ]
+  },
+  {
+   "system": "s_kd",
+   "val_score": 66.63,
+   "val_element_f1": 72.98,
+   "val_damage_f1": 60.29,
+   "val_per_rotation": [
+    65.06,
+    66.29,
+    68.12,
+    65.15,
+    68.56
+   ]
+  },
+  {
+   "system": "mix",
+   "val_score": 66.59,
+   "val_element_f1": 73.36,
+   "val_damage_f1": 59.82,
+   "val_per_rotation": [
+    65.78,
+    67.7,
+    68.16,
+    65.4,
+    65.92
+   ]
+  },
+  {
+   "system": "s_gce",
+   "val_score": 65.78,
+   "val_element_f1": 71.54,
+   "val_damage_f1": 60.01,
+   "val_per_rotation": [
+    63.89,
+    67.19,
+    66.86,
+    65.67,
+    65.27
+   ]
+  },
+  {
+   "system": "s_kd2 | offsets",
+   "val_score": 65.27,
+   "val_element_f1": 70.68,
+   "val_damage_f1": 59.85,
+   "val_per_rotation": [
+    63.57,
+    67.56,
+    66.73,
+    63.56,
+    64.9
+   ]
+  },
+  {
+   "system": "mix | offsets",
+   "val_score": 64.87,
+   "val_element_f1": 70.84,
+   "val_damage_f1": 58.91,
+   "val_per_rotation": [
+    64.52,
+    65.91,
+    66.73,
+    62.25,
+    64.97
+   ]
+  },
+  {
+   "system": "s_res",
+   "val_score": 64.85,
+   "val_element_f1": 71.4,
+   "val_damage_f1": 58.29,
+   "val_per_rotation": [
+    61.68,
+    65.8,
+    66.64,
+    63.99,
+    66.12
+   ]
+  },
+  {
+   "system": "real",
+   "val_score": 64.78,
+   "val_element_f1": 71.51,
+   "val_damage_f1": 58.04,
+   "val_per_rotation": [
+    62.34,
+    65.56,
+    66.09,
+    64.27,
+    65.63
+   ]
+  },
+  {
+   "system": "s_kd | offsets",
+   "val_score": 64.76,
+   "val_element_f1": 71.32,
+   "val_damage_f1": 58.21,
+   "val_per_rotation": [
+    64.74,
+    63.58,
+    67.29,
+    61.42,
+    66.79
+   ]
+  },
+  {
+   "system": "s_cnn",
+   "val_score": 64.63,
+   "val_element_f1": 69.56,
+   "val_damage_f1": 59.7,
+   "val_per_rotation": [
+    62.76,
+    65.46,
+    66.8,
+    63.06,
+    65.07
+   ]
+  },
+  {
+   "system": "s_attn",
+   "val_score": 64.57,
+   "val_element_f1": 72.46,
+   "val_damage_f1": 56.67,
+   "val_per_rotation": [
+    62.6,
+    64.96,
+    66.08,
+    64.07,
+    65.14
+   ]
+  },
+  {
+   "system": "s_ord",
+   "val_score": 64.5,
+   "val_element_f1": 70.55,
+   "val_damage_f1": 58.44,
+   "val_per_rotation": [
+    62.8,
+    64.98,
+    65.21,
+    64.57,
+    64.93
+   ]
+  },
+  {
+   "system": "s_joint",
+   "val_score": 64.47,
+   "val_element_f1": 71.68,
+   "val_damage_f1": 57.27,
+   "val_per_rotation": [
+    62.41,
+    64.45,
+    67.65,
+    63.61,
+    64.25
+   ]
+  },
+  {
+   "system": "s_gce | offsets",
+   "val_score": 64.43,
+   "val_element_f1": 70.55,
+   "val_damage_f1": 58.31,
+   "val_per_rotation": [
+    62.56,
+    64.99,
+    65.32,
+    64.59,
+    64.71
+   ]
+  },
+  {
+   "system": "real | offsets",
+   "val_score": 63.16,
+   "val_element_f1": 69.74,
+   "val_damage_f1": 56.58,
+   "val_per_rotation": [
+    61.22,
+    63.91,
+    64.42,
+    61.29,
+    64.97
+   ]
+  },
+  {
+   "system": "s_res | offsets",
+   "val_score": 63.15,
+   "val_element_f1": 69.96,
+   "val_damage_f1": 56.33,
+   "val_per_rotation": [
+    59.59,
+    64.37,
+    66.25,
+    61.41,
+    64.13
+   ]
+  },
+  {
+   "system": "s_ord | offsets",
+   "val_score": 62.89,
+   "val_element_f1": 68.89,
+   "val_damage_f1": 56.88,
+   "val_per_rotation": [
+    59.55,
+    64.17,
+    63.51,
+    63.07,
+    64.14
+   ]
+  },
+  {
+   "system": "s_cnn | offsets",
+   "val_score": 62.61,
+   "val_element_f1": 68.6,
+   "val_damage_f1": 56.63,
+   "val_per_rotation": [
+    61.47,
+    63.05,
+    65.33,
+    59.57,
+    63.63
+   ]
+  },
+  {
+   "system": "s_joint | offsets",
+   "val_score": 62.54,
+   "val_element_f1": 69.32,
+   "val_damage_f1": 55.77,
+   "val_per_rotation": [
+    62.34,
+    62.58,
+    65.75,
+    61.0,
+    61.05
+   ]
+  },
+  {
+   "system": "s_attn | offsets",
+   "val_score": 62.12,
+   "val_element_f1": 70.4,
+   "val_damage_f1": 53.84,
+   "val_per_rotation": [
+    61.41,
+    63.39,
+    62.54,
+    60.38,
+    62.91
+   ]
+  }
+ ],
+ "choices": {
+  "real": [
+   {
+    "lr": 0.0001,
+    "epoch": 6,
+    "view": "plain",
+    "val": 62.34
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 5,
+    "view": "plain",
+    "val": 65.56
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 7,
+    "view": "plain",
+    "val": 66.09
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 6,
+    "view": "plain",
+    "val": 64.27
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 7,
+    "view": "plain",
+    "val": 65.63
+   }
+  ],
+  "mix": [
+   {
+    "lr": 0.0001,
+    "epoch": 5,
+    "view": "plain",
+    "val": 65.78
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 7,
+    "view": "plain",
+    "val": 67.7
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 7,
+    "view": "plain",
+    "val": 68.16
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 14,
+    "view": "plain",
+    "val": 65.4
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 14,
+    "view": "plain",
+    "val": 65.92
+   }
+  ],
+  "s_kd": [
+   {
+    "lr": 0.0001,
+    "epoch": 6,
+    "view": "tta",
+    "val": 65.06
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 9,
+    "view": "plain",
+    "val": 66.29
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 4,
+    "view": "plain",
+    "val": 68.12
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 13,
+    "view": "plain",
+    "val": 65.15
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 15,
+    "view": "tta",
+    "val": 68.56
+   }
+  ],
+  "s_kd2": [
+   {
+    "lr": 0.0001,
+    "epoch": 7,
+    "view": "plain",
+    "val": 66.33
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 3,
+    "view": "plain",
+    "val": 69.16
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 6,
+    "view": "tta",
+    "val": 68.08
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 15,
+    "view": "plain",
+    "val": 65.86
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 13,
+    "view": "tta",
+    "val": 68.4
+   }
+  ],
+  "s_gce": [
+   {
+    "lr": 0.0001,
+    "epoch": 11,
+    "view": "tta",
+    "val": 63.89
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 11,
+    "view": "tta",
+    "val": 67.19
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 9,
+    "view": "tta",
+    "val": 66.86
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 6,
+    "view": "tta",
+    "val": 65.67
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 12,
+    "view": "plain",
+    "val": 65.27
+   }
+  ],
+  "s_res": [
+   {
+    "lr": 0.0001,
+    "epoch": 13,
+    "view": "tta",
+    "val": 61.68
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 9,
+    "view": "plain",
+    "val": 65.8
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 6,
+    "view": "tta",
+    "val": 66.64
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 10,
+    "view": "tta",
+    "val": 63.99
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 8,
+    "view": "plain",
+    "val": 66.12
+   }
+  ],
+  "s_ord": [
+   {
+    "lr": 0.0001,
+    "epoch": 8,
+    "view": "tta",
+    "val": 62.8
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 15,
+    "view": "tta",
+    "val": 64.98
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 4,
+    "view": "plain",
+    "val": 65.21
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 10,
+    "view": "tta",
+    "val": 64.57
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 6,
+    "view": "plain",
+    "val": 64.93
+   }
+  ],
+  "s_attn": [
+   {
+    "lr": 3e-05,
+    "epoch": 4,
+    "view": "plain",
+    "val": 62.6
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 5,
+    "view": "plain",
+    "val": 64.96
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 4,
+    "view": "tta",
+    "val": 66.08
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 9,
+    "view": "tta",
+    "val": 64.07
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 6,
+    "view": "tta",
+    "val": 65.14
+   }
+  ],
+  "s_cnn": [
+   {
+    "lr": 0.0001,
+    "epoch": 12,
+    "view": "tta",
+    "val": 62.76
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 9,
+    "view": "tta",
+    "val": 65.46
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 7,
+    "view": "tta",
+    "val": 66.8
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 14,
+    "view": "tta",
+    "val": 63.06
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 8,
+    "view": "plain",
+    "val": 65.07
+   }
+  ],
+  "s_joint": [
+   {
+    "lr": 0.0001,
+    "epoch": 5,
+    "view": "tta",
+    "val": 62.41
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 5,
+    "view": "plain",
+    "val": 64.45
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 10,
+    "view": "tta",
+    "val": 67.65
+   },
+   {
+    "lr": 3e-05,
+    "epoch": 9,
+    "view": "tta",
+    "val": 63.61
+   },
+   {
+    "lr": 0.0001,
+    "epoch": 7,
+    "view": "plain",
+    "val": 64.25
+   }
+  ]
+ },
+ "meta": {
+  "real": {
+   "params_total": 21589639,
+   "photos_per_s": null,
+   "train_seconds": [
+    74.1,
+    69.2,
+    68.6,
+    71.6,
+    72.1,
+    73.7,
+    70.4,
+    69.5,
+    72.3,
+    73.1
+   ]
+  },
+  "mix": {
+   "params_total": 21589639,
+   "photos_per_s": null,
+   "train_seconds": [
+    345.1,
+    231.1,
+    229.8,
+    239.2,
+    240.5,
+    344.8,
+    231.1,
+    230.1,
+    239.9,
+    241.5
+   ]
+  },
+  "s_kd": {
+   "params_total": 21589639,
+   "photos_per_s": 332.7,
+   "train_seconds": [
+    225.5,
+    212.1,
+    212.9,
+    227.8,
+    230.0,
+    226.0,
+    211.2,
+    209.2,
+    222.4,
+    231.0
+   ]
+  },
+  "s_kd2": {
+   "params_total": 21589639,
+   "photos_per_s": 383.2,
+   "train_seconds": [
+    264.3,
+    257.0,
+    256.9,
+    261.0,
+    262.2,
+    263.0,
+    256.8,
+    256.5,
+    253.6,
+    261.3
+   ]
+  },
+  "s_gce": {
+   "params_total": 21589639,
+   "photos_per_s": 326.0,
+   "train_seconds": [
+    149.4,
+    140.5,
+    141.1,
+    148.3,
+    114.1,
+    148.0,
+    141.6,
+    141.0,
+    148.0,
+    119.4
+   ]
+  },
+  "s_res": {
+   "params_total": 21589639,
+   "photos_per_s": 568.7,
+   "train_seconds": [
+    151.9,
+    115.7,
+    138.0,
+    220.2,
+    222.9,
+    168.8,
+    112.4,
+    112.5,
+    219.1,
+    223.3
+   ]
+  },
+  "s_ord": {
+   "params_total": 21589639,
+   "photos_per_s": 322.5,
+   "train_seconds": [
+    143.7,
+    158.9,
+    155.7,
+    162.7,
+    165.4,
+    130.0,
+    158.0,
+    155.3,
+    162.2,
+    165.7
+   ]
+  },
+  "s_attn": {
+   "params_total": 22184839,
+   "photos_per_s": 289.5,
+   "train_seconds": [
+    155.3,
+    140.6,
+    113.0,
+    115.5,
+    116.9,
+    91.0,
+    151.9,
+    152.4,
+    115.3,
+    116.3
+   ]
+  },
+  "s_cnn": {
+   "params_total": 22077703,
+   "photos_per_s": 273.4,
+   "train_seconds": [
+    178.0,
+    165.6,
+    118.8,
+    124.8,
+    123.5,
+    102.4,
+    151.6,
+    150.0,
+    124.9,
+    125.9
+   ]
+  },
+  "s_joint": {
+   "params_total": 21591564,
+   "photos_per_s": 323.4,
+   "train_seconds": [
+    152.8,
+    144.0,
+    108.6,
+    77.5,
+    77.8,
+    153.4,
+    144.1,
+    124.1,
+    90.0,
+    78.0
+   ]
+  }
+ },
+ "checkpoint": {
+  "checkpoint": "cp1_poolB_small",
+  "time": "2026-12-21 08:36",
+  "systems_considered": [
+   "real",
+   "real | offsets",
+   "mix",
+   "mix | offsets",
+   "s_kd",
+   "s_kd | offsets",
+   "s_kd2",
+   "s_kd2 | offsets",
+   "s_gce",
+   "s_gce | offsets",
+   "s_res",
+   "s_res | offsets",
+   "s_ord",
+   "s_ord | offsets",
+   "s_attn",
+   "s_attn | offsets",
+   "s_cnn",
+   "s_cnn | offsets",
+   "s_joint",
+   "s_joint | offsets"
+  ],
+  "main": {
+   "system": "s_kd2",
+   "val_score": 67.57,
+   "test": {
+    "element_f1": [
+     72.87,
+     2.1
+    ],
+    "damage_f1": [
+     60.03,
+     2.05
+    ],
+    "both_right": [
+     43.99,
+     1.97
+    ],
+    "high_recall": [
+     66.53,
+     3.53
+    ],
+    "element_acc": [
+     72.87,
+     2.0
+    ],
+    "damage_acc": [
+     59.87,
+     2.04
+    ],
+    "f1_Wall": [
+     67.72,
+     2.14
+    ],
+    "f1_Beam": [
+     69.99,
+     2.34
+    ],
+    "f1_Slab": [
+     71.66,
+     2.8
+    ],
+    "f1_Column": [
+     82.13,
+     2.88
+    ],
+    "f1_Low": [
+     63.54,
+     4.57
+    ],
+    "f1_Medium": [
+     47.28,
+     2.36
+    ],
+    "f1_High": [
+     69.28,
+     2.87
+    ]
+   },
+   "per_rotation": [
+    {
+     "element": 0.7636577752034084,
+     "damage": 0.5892570813372078
+    },
+    {
+     "element": 0.7253451087967311,
+     "damage": 0.5777097233823693
+    },
+    {
+     "element": 0.7245682006514775,
+     "damage": 0.6290720011264319
+    },
+    {
+     "element": 0.7236271572070179,
+     "damage": 0.6130189142716777
+    },
+    {
+     "element": 0.7064725525146094,
+     "damage": 0.5925363053022628
+    }
+   ]
+  },
+  "strict": {
+   "picks": [
+    "s_kd2",
+    "s_kd2",
+    "mix",
+    "s_kd2",
+    "s_kd"
+   ],
+   "test": {
+    "element_f1": [
+     72.2,
+     2.91
+    ],
+    "damage_f1": [
+     59.74,
+     1.81
+    ],
+    "both_right": [
+     43.31,
+     2.65
+    ],
+    "high_recall": [
+     64.52,
+     3.33
+    ],
+    "element_acc": [
+     72.19,
+     2.81
+    ],
+    "damage_acc": [
+     59.55,
+     1.75
+    ],
+    "f1_Wall": [
+     67.77,
+     3.03
+    ],
+    "f1_Beam": [
+     70.21,
+     2.39
+    ],
+    "f1_Slab": [
+     70.27,
+     5.34
+    ],
+    "f1_Column": [
+     80.56,
+     4.87
+    ],
+    "f1_Low": [
+     64.4,
+     4.84
+    ],
+    "f1_Medium": [
+     47.07,
+     2.45
+    ],
+    "f1_High": [
+     67.76,
+     2.02
+    ]
+   },
+   "per_rotation": [
+    {
+     "element": 0.7636577752034084,
+     "damage": 0.5892570813372078
+    },
+    {
+     "element": 0.7253451087967311,
+     "damage": 0.5777097233823693
+    },
+    {
+     "element": 0.7153391901999069,
+     "damage": 0.6200703741775045
+    },
+    {
+     "element": 0.7236271572070179,
+     "damage": 0.6130189142716777
+    },
+    {
+     "element": 0.6822115299772654,
+     "damage": 0.5871358559563322
+    }
+   ]
+  },
+  "per_system": {
+   "real": {
+    "val_score": 64.78,
+    "test": {
+     "element_f1": [
+      70.05,
+      2.1
+     ],
+     "damage_f1": [
+      57.65,
+      2.76
+     ],
+     "both_right": [
+      41.86,
+      3.19
+     ],
+     "high_recall": [
+      68.45,
+      10.48
+     ],
+     "element_acc": [
+      70.22,
+      2.19
+     ],
+     "damage_acc": [
+      58.45,
+      2.14
+     ],
+     "f1_Wall": [
+      66.57,
+      1.78
+     ],
+     "f1_Beam": [
+      66.49,
+      3.53
+     ],
+     "f1_Slab": [
+      68.11,
+      4.47
+     ],
+     "f1_Column": [
+      79.03,
+      1.98
+     ],
+     "f1_Low": [
+      61.83,
+      7.22
+     ],
+     "f1_Medium": [
+      43.12,
+      6.94
+     ],
+     "f1_High": [
+      68.01,
+      3.35
+     ]
+    }
+   },
+   "real | offsets": {
+    "val_score": 63.16,
+    "test": {
+     "element_f1": [
+      69.26,
+      1.66
+     ],
+     "damage_f1": [
+      56.93,
+      0.99
+     ],
+     "both_right": [
+      40.5,
+      1.98
+     ],
+     "high_recall": [
+      68.72,
+      6.79
+     ],
+     "element_acc": [
+      69.5,
+      1.64
+     ],
+     "damage_acc": [
+      57.35,
+      0.83
+     ],
+     "f1_Wall": [
+      67.1,
+      2.28
+     ],
+     "f1_Beam": [
+      66.59,
+      2.76
+     ],
+     "f1_Slab": [
+      65.76,
+      5.39
+     ],
+     "f1_Column": [
+      77.6,
+      1.07
+     ],
+     "f1_Low": [
+      60.07,
+      6.51
+     ],
+     "f1_Medium": [
+      42.81,
+      3.58
+     ],
+     "f1_High": [
+      67.91,
+      2.48
+     ]
+    }
+   },
+   "mix": {
+    "val_score": 66.59,
+    "test": {
+     "element_f1": [
+      72.44,
+      2.41
+     ],
+     "damage_f1": [
+      58.83,
+      2.07
+     ],
+     "both_right": [
+      42.71,
+      1.93
+     ],
+     "high_recall": [
+      66.08,
+      9.5
+     ],
+     "element_acc": [
+      72.37,
+      2.43
+     ],
+     "damage_acc": [
+      58.94,
+      1.78
+     ],
+     "f1_Wall": [
+      68.0,
+      2.88
+     ],
+     "f1_Beam": [
+      69.61,
+      2.74
+     ],
+     "f1_Slab": [
+      72.2,
+      4.97
+     ],
+     "f1_Column": [
+      79.95,
+      1.52
+     ],
+     "f1_Low": [
+      62.99,
+      5.03
+     ],
+     "f1_Medium": [
+      46.2,
+      3.21
+     ],
+     "f1_High": [
+      67.29,
+      3.49
+     ]
+    }
+   },
+   "mix | offsets": {
+    "val_score": 64.87,
+    "test": {
+     "element_f1": [
+      71.47,
+      1.84
+     ],
+     "damage_f1": [
+      58.52,
+      2.21
+     ],
+     "both_right": [
+      42.05,
+      2.37
+     ],
+     "high_recall": [
+      65.85,
+      8.05
+     ],
+     "element_acc": [
+      71.4,
+      2.04
+     ],
+     "damage_acc": [
+      58.55,
+      1.91
+     ],
+     "f1_Wall": [
+      67.23,
+      2.15
+     ],
+     "f1_Beam": [
+      68.41,
+      2.58
+     ],
+     "f1_Slab": [
+      71.39,
+      5.25
+     ],
+     "f1_Column": [
+      78.85,
+      1.38
+     ],
+     "f1_Low": [
+      61.02,
+      7.32
+     ],
+     "f1_Medium": [
+      46.77,
+      6.13
+     ],
+     "f1_High": [
+      67.76,
+      2.04
+     ]
+    }
+   },
+   "s_kd": {
+    "val_score": 66.63,
+    "test": {
+     "element_f1": [
+      70.89,
+      2.57
+     ],
+     "damage_f1": [
+      58.1,
+      1.01
+     ],
+     "both_right": [
+      42.3,
+      1.87
+     ],
+     "high_recall": [
+      64.79,
+      3.68
+     ],
+     "element_acc": [
+      71.09,
+      2.53
+     ],
+     "damage_acc": [
+      58.46,
+      1.19
+     ],
+     "f1_Wall": [
+      67.49,
+      2.73
+     ],
+     "f1_Beam": [
+      67.34,
+      3.3
+     ],
+     "f1_Slab": [
+      68.6,
+      5.66
+     ],
+     "f1_Column": [
+      80.15,
+      4.62
+     ],
+     "f1_Low": [
+      64.71,
+      6.31
+     ],
+     "f1_Medium": [
+      42.97,
+      3.55
+     ],
+     "f1_High": [
+      66.62,
+      2.17
+     ]
+    }
+   },
+   "s_kd | offsets": {
+    "val_score": 64.76,
+    "test": {
+     "element_f1": [
+      70.99,
+      2.22
+     ],
+     "damage_f1": [
+      57.73,
+      1.22
+     ],
+     "both_right": [
+      41.99,
+      2.6
+     ],
+     "high_recall": [
+      65.25,
+      5.1
+     ],
+     "element_acc": [
+      71.08,
+      2.33
+     ],
+     "damage_acc": [
+      58.03,
+      1.25
+     ],
+     "f1_Wall": [
+      67.29,
+      2.2
+     ],
+     "f1_Beam": [
+      67.61,
+      2.45
+     ],
+     "f1_Slab": [
+      69.92,
+      5.75
+     ],
+     "f1_Column": [
+      79.16,
+      3.38
+     ],
+     "f1_Low": [
+      64.11,
+      5.73
+     ],
+     "f1_Medium": [
+      42.58,
+      4.39
+     ],
+     "f1_High": [
+      66.51,
+      1.38
+     ]
+    }
+   },
+   "s_kd2": {
+    "val_score": 67.57,
+    "test": {
+     "element_f1": [
+      72.87,
+      2.1
+     ],
+     "damage_f1": [
+      60.03,
+      2.05
+     ],
+     "both_right": [
+      43.99,
+      1.97
+     ],
+     "high_recall": [
+      66.53,
+      3.53
+     ],
+     "element_acc": [
+      72.87,
+      2.0
+     ],
+     "damage_acc": [
+      59.87,
+      2.04
+     ],
+     "f1_Wall": [
+      67.72,
+      2.14
+     ],
+     "f1_Beam": [
+      69.99,
+      2.34
+     ],
+     "f1_Slab": [
+      71.66,
+      2.8
+     ],
+     "f1_Column": [
+      82.13,
+      2.88
+     ],
+     "f1_Low": [
+      63.54,
+      4.57
+     ],
+     "f1_Medium": [
+      47.28,
+      2.36
+     ],
+     "f1_High": [
+      69.28,
+      2.87
+     ]
+    }
+   },
+   "s_kd2 | offsets": {
+    "val_score": 65.27,
+    "test": {
+     "element_f1": [
+      71.15,
+      2.1
+     ],
+     "damage_f1": [
+      59.41,
+      0.88
+     ],
+     "both_right": [
+      42.69,
+      2.45
+     ],
+     "high_recall": [
+      67.85,
+      10.35
+     ],
+     "element_acc": [
+      71.37,
+      2.21
+     ],
+     "damage_acc": [
+      59.58,
+      1.15
+     ],
+     "f1_Wall": [
+      66.9,
+      3.55
+     ],
+     "f1_Beam": [
+      66.86,
+      3.2
+     ],
+     "f1_Slab": [
+      70.93,
+      3.55
+     ],
+     "f1_Column": [
+      79.9,
+      2.14
+     ],
+     "f1_Low": [
+      63.06,
+      4.42
+     ],
+     "f1_Medium": [
+      46.92,
+      4.46
+     ],
+     "f1_High": [
+      68.26,
+      3.72
+     ]
+    }
+   },
+   "s_gce": {
+    "val_score": 65.78,
+    "test": {
+     "element_f1": [
+      71.44,
+      2.6
+     ],
+     "damage_f1": [
+      57.65,
+      2.66
+     ],
+     "both_right": [
+      41.8,
+      2.08
+     ],
+     "high_recall": [
+      63.71,
+      7.46
+     ],
+     "element_acc": [
+      71.7,
+      2.58
+     ],
+     "damage_acc": [
+      57.93,
+      2.48
+     ],
+     "f1_Wall": [
+      67.77,
+      2.9
+     ],
+     "f1_Beam": [
+      69.09,
+      1.16
+     ],
+     "f1_Slab": [
+      68.37,
+      5.92
+     ],
+     "f1_Column": [
+      80.55,
+      3.46
+     ],
+     "f1_Low": [
+      62.5,
+      6.08
+     ],
+     "f1_Medium": [
+      44.31,
+      5.23
+     ],
+     "f1_High": [
+      66.13,
+      3.85
+     ]
+    }
+   },
+   "s_gce | offsets": {
+    "val_score": 64.43,
+    "test": {
+     "element_f1": [
+      69.99,
+      1.14
+     ],
+     "damage_f1": [
+      57.42,
+      2.99
+     ],
+     "both_right": [
+      40.48,
+      1.54
+     ],
+     "high_recall": [
+      64.17,
+      6.83
+     ],
+     "element_acc": [
+      70.19,
+      1.25
+     ],
+     "damage_acc": [
+      57.81,
+      2.83
+     ],
+     "f1_Wall": [
+      65.21,
+      3.57
+     ],
+     "f1_Beam": [
+      68.25,
+      1.89
+     ],
+     "f1_Slab": [
+      67.67,
+      4.75
+     ],
+     "f1_Column": [
+      78.81,
+      2.55
+     ],
+     "f1_Low": [
+      62.32,
+      7.18
+     ],
+     "f1_Medium": [
+      43.71,
+      6.5
+     ],
+     "f1_High": [
+      66.23,
+      2.84
+     ]
+    }
+   },
+   "s_res": {
+    "val_score": 64.85,
+    "test": {
+     "element_f1": [
+      69.44,
+      1.48
+     ],
+     "damage_f1": [
+      56.97,
+      2.34
+     ],
+     "both_right": [
+      40.46,
+      2.08
+     ],
+     "high_recall": [
+      64.13,
+      5.58
+     ],
+     "element_acc": [
+      69.41,
+      1.54
+     ],
+     "damage_acc": [
+      57.21,
+      2.14
+     ],
+     "f1_Wall": [
+      68.14,
+      3.64
+     ],
+     "f1_Beam": [
+      64.85,
+      2.25
+     ],
+     "f1_Slab": [
+      66.82,
+      4.69
+     ],
+     "f1_Column": [
+      77.96,
+      1.15
+     ],
+     "f1_Low": [
+      62.38,
+      5.71
+     ],
+     "f1_Medium": [
+      41.89,
+      5.71
+     ],
+     "f1_High": [
+      66.65,
+      2.99
+     ]
+    }
+   },
+   "s_res | offsets": {
+    "val_score": 63.15,
+    "test": {
+     "element_f1": [
+      70.48,
+      1.17
+     ],
+     "damage_f1": [
+      56.77,
+      2.31
+     ],
+     "both_right": [
+      40.2,
+      1.67
+     ],
+     "high_recall": [
+      63.97,
+      5.32
+     ],
+     "element_acc": [
+      70.59,
+      1.19
+     ],
+     "damage_acc": [
+      56.83,
+      2.17
+     ],
+     "f1_Wall": [
+      67.77,
+      3.99
+     ],
+     "f1_Beam": [
+      66.08,
+      2.37
+     ],
+     "f1_Slab": [
+      68.27,
+      3.12
+     ],
+     "f1_Column": [
+      79.82,
+      1.8
+     ],
+     "f1_Low": [
+      62.07,
+      6.1
+     ],
+     "f1_Medium": [
+      41.75,
+      4.31
+     ],
+     "f1_High": [
+      66.49,
+      2.55
+     ]
+    }
+   },
+   "s_ord": {
+    "val_score": 64.5,
+    "test": {
+     "element_f1": [
+      70.82,
+      2.93
+     ],
+     "damage_f1": [
+      54.88,
+      1.62
+     ],
+     "both_right": [
+      38.81,
+      3.17
+     ],
+     "high_recall": [
+      50.87,
+      7.05
+     ],
+     "element_acc": [
+      70.9,
+      2.97
+     ],
+     "damage_acc": [
+      54.38,
+      1.52
+     ],
+     "f1_Wall": [
+      67.06,
+      2.36
+     ],
+     "f1_Beam": [
+      68.32,
+      2.27
+     ],
+     "f1_Slab": [
+      68.01,
+      5.83
+     ],
+     "f1_Column": [
+      79.91,
+      2.82
+     ],
+     "f1_Low": [
+      53.16,
+      6.96
+     ],
+     "f1_Medium": [
+      50.73,
+      1.65
+     ],
+     "f1_High": [
+      60.75,
+      4.72
+     ]
+    }
+   },
+   "s_ord | offsets": {
+    "val_score": 62.89,
+    "test": {
+     "element_f1": [
+      70.2,
+      2.75
+     ],
+     "damage_f1": [
+      58.2,
+      1.72
+     ],
+     "both_right": [
+      40.6,
+      3.04
+     ],
+     "high_recall": [
+      56.6,
+      3.09
+     ],
+     "element_acc": [
+      70.33,
+      2.85
+     ],
+     "damage_acc": [
+      57.55,
+      1.76
+     ],
+     "f1_Wall": [
+      66.54,
+      1.79
+     ],
+     "f1_Beam": [
+      66.89,
+      2.11
+     ],
+     "f1_Slab": [
+      67.72,
+      5.27
+     ],
+     "f1_Column": [
+      79.66,
+      2.37
+     ],
+     "f1_Low": [
+      60.39,
+      5.48
+     ],
+     "f1_Medium": [
+      49.67,
+      3.01
+     ],
+     "f1_High": [
+      64.56,
+      1.66
+     ]
+    }
+   },
+   "s_attn": {
+    "val_score": 64.57,
+    "test": {
+     "element_f1": [
+      71.0,
+      1.59
+     ],
+     "damage_f1": [
+      57.7,
+      2.53
+     ],
+     "both_right": [
+      41.89,
+      1.53
+     ],
+     "high_recall": [
+      62.78,
+      9.92
+     ],
+     "element_acc": [
+      71.0,
+      1.67
+     ],
+     "damage_acc": [
+      57.63,
+      2.77
+     ],
+     "f1_Wall": [
+      67.48,
+      1.52
+     ],
+     "f1_Beam": [
+      68.02,
+      3.52
+     ],
+     "f1_Slab": [
+      69.65,
+      2.18
+     ],
+     "f1_Column": [
+      78.85,
+      4.15
+     ],
+     "f1_Low": [
+      60.44,
+      5.9
+     ],
+     "f1_Medium": [
+      47.86,
+      2.24
+     ],
+     "f1_High": [
+      64.79,
+      2.95
+     ]
+    }
+   },
+   "s_attn | offsets": {
+    "val_score": 62.12,
+    "test": {
+     "element_f1": [
+      70.32,
+      1.52
+     ],
+     "damage_f1": [
+      56.69,
+      2.79
+     ],
+     "both_right": [
+      40.4,
+      1.86
+     ],
+     "high_recall": [
+      62.39,
+      12.08
+     ],
+     "element_acc": [
+      70.32,
+      1.46
+     ],
+     "damage_acc": [
+      56.7,
+      2.48
+     ],
+     "f1_Wall": [
+      66.56,
+      2.42
+     ],
+     "f1_Beam": [
+      67.01,
+      2.88
+     ],
+     "f1_Slab": [
+      70.56,
+      3.01
+     ],
+     "f1_Column": [
+      77.16,
+      3.06
+     ],
+     "f1_Low": [
+      59.49,
+      5.21
+     ],
+     "f1_Medium": [
+      46.35,
+      4.74
+     ],
+     "f1_High": [
+      64.24,
+      4.36
+     ]
+    }
+   },
+   "s_cnn": {
+    "val_score": 64.63,
+    "test": {
+     "element_f1": [
+      70.47,
+      2.46
+     ],
+     "damage_f1": [
+      56.93,
+      1.69
+     ],
+     "both_right": [
+      39.87,
+      2.72
+     ],
+     "high_recall": [
+      66.0,
+      2.55
+     ],
+     "element_acc": [
+      70.63,
+      2.42
+     ],
+     "damage_acc": [
+      56.92,
+      1.75
+     ],
+     "f1_Wall": [
+      66.39,
+      3.63
+     ],
+     "f1_Beam": [
+      67.78,
+      1.96
+     ],
+     "f1_Slab": [
+      67.99,
+      4.92
+     ],
+     "f1_Column": [
+      79.7,
+      2.66
+     ],
+     "f1_Low": [
+      60.46,
+      5.64
+     ],
+     "f1_Medium": [
+      43.91,
+      2.8
+     ],
+     "f1_High": [
+      66.4,
+      0.85
+     ]
+    }
+   },
+   "s_cnn | offsets": {
+    "val_score": 62.61,
+    "test": {
+     "element_f1": [
+      68.88,
+      2.23
+     ],
+     "damage_f1": [
+      56.77,
+      1.58
+     ],
+     "both_right": [
+      38.47,
+      2.79
+     ],
+     "high_recall": [
+      64.54,
+      3.93
+     ],
+     "element_acc": [
+      68.97,
+      2.38
+     ],
+     "damage_acc": [
+      56.46,
+      1.4
+     ],
+     "f1_Wall": [
+      64.78,
+      4.08
+     ],
+     "f1_Beam": [
+      65.76,
+      2.56
+     ],
+     "f1_Slab": [
+      67.18,
+      4.72
+     ],
+     "f1_Column": [
+      77.79,
+      2.62
+     ],
+     "f1_Low": [
+      59.6,
+      4.67
+     ],
+     "f1_Medium": [
+      44.97,
+      3.11
+     ],
+     "f1_High": [
+      65.72,
+      1.52
+     ]
+    }
+   },
+   "s_joint": {
+    "val_score": 64.47,
+    "test": {
+     "element_f1": [
+      69.62,
+      2.8
+     ],
+     "damage_f1": [
+      56.38,
+      3.9
+     ],
+     "both_right": [
+      39.36,
+      3.6
+     ],
+     "high_recall": [
+      64.76,
+      6.42
+     ],
+     "element_acc": [
+      69.88,
+      2.91
+     ],
+     "damage_acc": [
+      56.51,
+      4.34
+     ],
+     "f1_Wall": [
+      65.56,
+      4.0
+     ],
+     "f1_Beam": [
+      68.41,
+      4.45
+     ],
+     "f1_Slab": [
+      67.01,
+      5.18
+     ],
+     "f1_Column": [
+      77.51,
+      2.41
+     ],
+     "f1_Low": [
+      60.61,
+      5.19
+     ],
+     "f1_Medium": [
+      42.53,
+      4.33
+     ],
+     "f1_High": [
+      66.01,
+      3.8
+     ]
+    }
+   },
+   "s_joint | offsets": {
+    "val_score": 62.54,
+    "test": {
+     "element_f1": [
+      68.81,
+      2.72
+     ],
+     "damage_f1": [
+      56.06,
+      2.76
+     ],
+     "both_right": [
+      38.57,
+      2.63
+     ],
+     "high_recall": [
+      58.43,
+      9.48
+     ],
+     "element_acc": [
+      69.26,
+      2.8
+     ],
+     "damage_acc": [
+      55.62,
+      2.87
+     ],
+     "f1_Wall": [
+      64.76,
+      3.99
+     ],
+     "f1_Beam": [
+      66.87,
+      4.03
+     ],
+     "f1_Slab": [
+      66.78,
+      6.97
+     ],
+     "f1_Column": [
+      76.83,
+      2.07
+     ],
+     "f1_Low": [
+      57.81,
+      3.69
+     ],
+     "f1_Medium": [
+      46.53,
+      6.12
+     ],
+     "f1_High": [
+      63.83,
+      3.38
+     ]
+    }
+   }
+  }
+ }
+}

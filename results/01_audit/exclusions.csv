@@ -1,0 +1,66 @@
+image_id,reason,evidence,confidence,label_id,source
+co_19cb41d89bd3,not a photograph,photo with red text labels and arrows drawn on it,high,8,wikimedia_commons
+da_00b05ff80121,duplicate (same photo),"same photo as da_7a2fadbff78a (768x768, kept: larger); this copy 768x768; copies carry different labels ['1', '5', '7']",high,1,Mendeley Data yfhwfcrfmk
+da_03daede4116d,duplicate (same photo),"same photo as da_2d852d932499 (666x1000, kept: larger); this copy 768x768; copies carry different labels ['5', '8']",high,5,Mendeley Data yfhwfcrfmk
+da_03ded33d91d5,duplicate (same photo),"same photo as da_8d9c4982062b (300x300, kept: larger); this copy 300x300",high,5,Mendeley Data yfhwfcrfmk
+da_0df0818a18e7,duplicate (same photo),"same photo as da_82f385bba65a (666x1000, kept: larger); this copy 666x1000; copies carry different labels ['10', '7', '9']",high,7,Mendeley Data yfhwfcrfmk
+da_112d36c5fdf1,duplicate (same photo),"same photo as da_2b363e6c67dd (1080x720, kept: larger); this copy 768x768; copies carry different labels ['10', '11']",high,11,Mendeley Data yfhwfcrfmk
+da_12aafdea00d0,duplicate (same photo),"same photo as da_c9f391437efc (1280x960, kept: larger); this copy 1080x720; copies carry different labels ['3', '6']",high,6,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)"
+da_13c23537c087,duplicate (same photo),"same photo as da_63f55a46ee2d (768x768, kept: larger); this copy 768x768",high,8,Mendeley Data yfhwfcrfmk
+da_13fdba44c5a9,duplicate (same photo),"same photo as da_2b363e6c67dd (1080x720, kept: larger); this copy 768x768; copies carry different labels ['10', '11']",high,10,Mendeley Data yfhwfcrfmk
+da_17ed9e6f5442,duplicate (same photo),"same photo as da_2d852d932499 (666x1000, kept: larger); this copy 448x336; copies carry different labels ['5', '8']",high,5,Mendeley Data yfhwfcrfmk
+da_25ca8c196315,duplicate (same photo),"same photo as da_6cdfdf25ce7c (1280x960, kept: larger); this copy 1080x720; copies carry different labels ['4', '5']",high,5,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)"
+da_358e4a4e8439,duplicate (same photo),"same photo as da_b1d34426307e (1080x720, kept: larger); this copy 300x300",high,5,Mendeley Data yfhwfcrfmk
+da_4315641b8937,duplicate (same photo),"same photo as da_f6f0d521b75c (768x768, kept: larger); this copy 768x768; copies carry different labels ['7', '8']",high,8,Mendeley Data yfhwfcrfmk
+da_4719d0a873b4,duplicate (same photo),"same photo as da_8d098da3e8e5 (1000x1000, kept: larger); this copy 666x1000; copies carry different labels ['5', '8']",high,5,Mendeley Data yfhwfcrfmk
+da_4adddef1d645,duplicate (same photo),"same photo as da_8d098da3e8e5 (1000x1000, kept: larger); this copy 1080x720; copies carry different labels ['5', '8']",high,8,"Mendeley Data 6x4dzzrs2h (MDMCS, formerly HRCDS)"
+da_6122ba4da861,duplicate (same photo),"same photo as da_4108cc2587c9 (1080x720, kept: larger); this copy 480x640; copies carry different labels ['10', '9']",high,10,dacl10k v2 via Hugging Face Voxel51/dacl10k
+da_643a088655be,duplicate (same photo),"same photo as da_7b10eb381dbc (300x300, kept: larger); this copy 300x300",high,4,Mendeley Data yfhwfcrfmk
+da_6b3e3686a4c8,duplicate (same photo),"same photo as da_8d098da3e8e5 (1000x1000, kept: larger); this copy 666x1000; copies carry different labels ['5', '8']",high,5,Mendeley Data yfhwfcrfmk
+da_9d0ccb427db5,duplicate (same photo),"same photo as da_c634ac6699de (768x768, kept: larger); this copy 768x768; copies carry different labels ['7', '8']",high,8,Mendeley Data yfhwfcrfmk
+da_a3bf195f2b58,duplicate (same photo),"same photo as da_0c3497a564fc (1080x720, kept: larger); this copy 600x800; copies carry different labels ['4', '8']",high,4,dacl10k v2 via Hugging Face Voxel51/dacl10k
+da_a800de16e2ec,duplicate (same photo),"same photo as da_b80367b14c06 (960x1280, kept: larger); this copy 1280x960; copies carry different labels ['3', '9']",high,3,IDEA (Eucentre) via Zenodo
+da_bb3508f44796,duplicate (same photo),"same photo as da_f9284b6187de (768x768, kept: larger); this copy 768x768",high,5,Mendeley Data yfhwfcrfmk
+da_c612d8631ceb,duplicate (same photo),"same photo as da_c86c54146b3d (1280x960, kept: larger); this copy 960x1280; copies carry different labels ['10', '11', '5']",high,10,IDEA (Eucentre) via Zenodo
+da_d00cca8a62d0,duplicate (same photo),"same photo as da_e6461f89a3e5 (768x768, kept: larger); this copy 768x768",high,8,Mendeley Data yfhwfcrfmk
+da_fa70484e557e,duplicate (same photo),"same photo as da_8d098da3e8e5 (1000x1000, kept: larger); this copy 640x360; copies carry different labels ['5', '8']",high,5,Mendeley Data yfhwfcrfmk
+re_dcba24ff530d,not a photograph,phone screenshot (black bars and system bar) rather than the photo itself,high,2,rdl_malatya2023
+re_e3df73aff186,duplicate (same photo),"same photo as re_f2df48324ab0 (851x1280, kept: larger); this copy 851x1280",high,11,dch_ecuador2016
+team_003,not a photograph + duplicate,"not a plain photo: DIC strain map in false colour over the beam | same photo as team_094 (322x165, kept: larger); this copy 321x158",high,4,team dataset
+team_005,duplicate (same photo),"same photo as da_dd0c91ea85bf (1280x960, kept: larger); this copy 597x448",high,10,team dataset
+team_013,not a photograph,"collage: photo with a zoomed inset box,  red arrows and labels (Dp3)",high,4,team dataset
+team_014,duplicate (same photo),"same photo as da_bda44f1baa33 (960x1280, kept: larger); this copy 448x597",high,9,team dataset
+team_018,"possibly AI-generated (detector flag, origin cannot vouch)","haywoodsloan/ai-image-detector-deploy score 0.968 >= cut-off 0.1861; source team dataset; no source page, no date, no camera data",low,10,team dataset
+team_020,not a photograph,"collage: photo with a zoomed inset box,  red arrows and labels (Dp5)",high,4,team dataset
+team_024,duplicate (same photo),"same photo as da_c86c54146b3d (1280x960, kept: larger); this copy 597x448; copies carry different labels ['10', '11', '5']",high,11,team dataset
+team_029,not a photograph,report figure: photo with printed caption text below (Photo E4-7),high,3,team dataset
+team_034,"possibly AI-generated (detector flag, origin cannot vouch)","haywoodsloan/ai-image-detector-deploy score 0.943 >= cut-off 0.1861; source team dataset; no source page, no date, no camera data",low,8,team dataset
+team_037,not a photograph + duplicate,"not a plain photo: DIC strain map in false colour over the beam | same photo as team_094 (322x165, kept: larger); this copy 323x164",high,4,team dataset
+team_038,not a photograph,collage: photos next to a line drawing with printed labels (R.C.C. Column),high,11,team dataset
+team_043,"possibly AI-generated (detector flag, origin cannot vouch)","haywoodsloan/ai-image-detector-deploy score 0.941 >= cut-off 0.1861; source team dataset; no source page, no date, no camera data",low,8,team dataset
+team_048,not a photograph,collage: photo next to a line drawing with printed labels (Diagonal Crack),high,9,team dataset
+team_051,duplicate (same photo),"same photo as da_02903fab36f4 (768x768, kept: larger); this copy 448x448; copies carry different labels ['10', '2']",high,10,team dataset
+team_062,duplicate (same photo),"same photo as da_761368f5891b (1000x750, kept: larger); this copy 448x448",high,1,team dataset
+team_071,duplicate (same photo),"same photo as da_40324829f472 (960x1280, kept: larger); this copy 597x448",high,11,team dataset
+team_073,duplicate (same photo),"same photo as da_898a11d8e4b2 (960x1280, kept: larger); this copy 597x448; copies carry different labels ['1', '9']",high,1,team dataset
+team_085,not a photograph,collage: photo next to a line drawing with printed labels (Horizontal Crack),high,10,team dataset
+team_088,"possibly AI-generated (detector flag, origin cannot vouch)","haywoodsloan/ai-image-detector-deploy score 0.989 >= cut-off 0.1861; source team dataset; no source page, no date, no camera data",low,1,team dataset
+team_094,not a photograph,not a plain photo: DIC strain map in false colour over the beam,high,4,team dataset
+team_106,not a photograph,report figure: test beam with drawn arrows and printed labels,high,3,team dataset
+team_110,not a photograph,collage: photo next to a line drawing with printed labels (Splitting Cracks),high,11,team dataset
+team_112,"possibly AI-generated (detector flag, origin cannot vouch)","haywoodsloan/ai-image-detector-deploy score 0.949 >= cut-off 0.1861; source team dataset; no source page, no date, no camera data",low,2,team dataset
+team_122,duplicate (same photo),"same photo as team_138 (448x597, kept: larger); this copy 597x448; copies carry different labels ['0', '10']",high,0,team dataset
+team_123,not a photograph,"collage: photo with a zoomed inset box,  red arrows and labels (Dp4)",high,4,team dataset
+team_125,not a photograph,report figure: photo with printed caption text below (Photo E4-5),high,3,team dataset
+team_128,duplicate (same photo),"same photo as da_02f0d4c02816 (960x1280, kept: larger); this copy 597x448; copies carry different labels ['0', '9']",high,0,team dataset
+team_132,duplicate (same photo),"same photo as da_82f385bba65a (666x1000, kept: larger); this copy 448x673; copies carry different labels ['10', '7', '9']",high,9,team dataset
+team_163,duplicate (same photo),"same photo as da_93c07a5b6084 (666x1000, kept: larger); this copy 448x673; copies carry different labels ['11', '2']",high,2,team dataset
+team_165,not a photograph,report figure: photo with printed caption text below (Photo E4-8),high,3,team dataset
+team_166,"possibly AI-generated (detector flag, origin cannot vouch)","haywoodsloan/ai-image-detector-deploy score 0.972 >= cut-off 0.1861; source team dataset; no source page, no date, no camera data",low,2,team dataset
+team_169,duplicate (same photo),"same photo as da_7a2fadbff78a (768x768, kept: larger); this copy 226x186; copies carry different labels ['1', '5', '7']",high,5,team dataset
+team_174,not a photograph + duplicate,"not a plain photo: DIC strain map in false colour over the beam | same photo as team_094 (322x165, kept: larger); this copy 322x158",high,4,team dataset
+team_175,not a photograph,report figure: photo with printed caption text below (Photo E4-3),high,3,team dataset
+we_186d708d0db1,not a photograph,collage: two photos side by side,high,11,inspectapedia
+we_5ad3a299cdae,not a photograph,collage: two photos side by side with drawn yellow ellipses (paper figure),high,11,paper_figures
+we_c6e8896f9650,"possibly AI-generated (detector flag, origin cannot vouch)",haywoodsloan/ai-image-detector-deploy score 0.929 >= cut-off 0.1861; source Pexels; Pexels page refused automated lookup (HTTP 403); full-size CDN copy has no camera data,low,8,Pexels
+we_d6ffb511390d,"possibly AI-generated (detector flag, origin cannot vouch)",haywoodsloan/ai-image-detector-deploy score 0.985 >= cut-off 0.1861; source Pexels; Pexels page refused automated lookup (HTTP 403); full-size CDN copy has no camera data,low,2,Pexels

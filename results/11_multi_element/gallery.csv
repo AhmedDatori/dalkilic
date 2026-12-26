@@ -1,0 +1,13 @@
+n,image_id,rotation,label_element,label_damage,first,p_first,second,p_second,label_rank,suggested,damage_pred
+1,da_cd82c88d44dd,0,Wall,Medium,Beam,0.62,Slab,0.16,3,Beam + Slab,Medium
+2,re_0f362130741a,0,Column,Low,Beam,0.84,Slab,0.09,3,Beam,Low
+3,we_f21cdd366b46,0,Column,High,Wall,0.91,Column,0.05,2,Wall,Low
+4,da_52f886667abc,1,Slab,High,Beam,0.50,Wall,0.18,3,Beam + Wall + Slab + Column,Medium
+5,re_4e523070086f,2,Slab,Medium,Beam,0.43,Column,0.41,4,Beam + Column,Medium
+6,da_0127548a012c,3,Beam,Low,Wall,0.57,Beam,0.30,2,Wall + Beam,Medium
+7,re_011efc0a7e97,3,Beam,Low,Column,0.56,Beam,0.37,2,Column + Beam,Low
+8,re_ed25148dda30,3,Beam,Low,Wall,0.47,Column,0.24,4,Wall + Column + Slab,High
+9,we_1eaef76952df,3,Column,Medium,Beam,0.86,Slab,0.08,3,Beam,Medium
+10,da_b621191331f8,4,Wall,Low,Column,0.51,Wall,0.28,2,Column + Wall + Beam,Low
+11,re_00dab74dc2ec,4,Beam,Low,Column,0.88,Wall,0.06,3,Column,Medium
+12,re_0fbce2bc3773,4,Beam,Medium,Column,0.57,Beam,0.29,2,Column + Beam,Low

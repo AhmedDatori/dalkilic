@@ -1,0 +1,121 @@
+{
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 2.2685,
+   "rv_element_f1": 0.7723,
+   "rv_damage_f1": 0.6646,
+   "rv_score": 0.7184450689394908,
+   "tta_rv_element_f1": 0.7618,
+   "tta_rv_damage_f1": 0.6988,
+   "tta_rv_score": 0.7303235123836769
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.8955,
+   "rv_element_f1": 0.7217,
+   "rv_damage_f1": 0.7097,
+   "rv_score": 0.7157031215331887,
+   "tta_rv_element_f1": 0.7219,
+   "tta_rv_damage_f1": 0.721,
+   "tta_rv_score": 0.7214576567597768
+  },
+  {
+   "epoch": 3,
+   "train_loss": 1.7489,
+   "rv_element_f1": 0.7501,
+   "rv_damage_f1": 0.7507,
+   "rv_score": 0.7504030763617602,
+   "tta_rv_element_f1": 0.7639,
+   "tta_rv_damage_f1": 0.7647,
+   "tta_rv_score": 0.7643140834876546
+  },
+  {
+   "epoch": 4,
+   "train_loss": 1.6324,
+   "rv_element_f1": 0.8101,
+   "rv_damage_f1": 0.7506,
+   "rv_score": 0.7803440628485901,
+   "tta_rv_element_f1": 0.7811,
+   "tta_rv_damage_f1": 0.7891,
+   "tta_rv_score": 0.7850847795802315
+  },
+  {
+   "epoch": 5,
+   "train_loss": 1.5533,
+   "rv_element_f1": 0.8137,
+   "rv_damage_f1": 0.7364,
+   "rv_score": 0.7750355315412412,
+   "tta_rv_element_f1": 0.786,
+   "tta_rv_damage_f1": 0.7244,
+   "tta_rv_score": 0.7552282007689006
+  },
+  {
+   "epoch": 6,
+   "train_loss": 1.5222,
+   "rv_element_f1": 0.8478,
+   "rv_damage_f1": 0.8487,
+   "rv_score": 0.848256729108629,
+   "tta_rv_element_f1": 0.8478,
+   "tta_rv_damage_f1": 0.8314,
+   "tta_rv_score": 0.8395987204506203
+  },
+  {
+   "epoch": 7,
+   "train_loss": 1.4516,
+   "rv_element_f1": 0.849,
+   "rv_damage_f1": 0.8487,
+   "rv_score": 0.8488676020545752,
+   "tta_rv_element_f1": 0.8284,
+   "tta_rv_damage_f1": 0.8666,
+   "tta_rv_score": 0.8474768860751806
+  },
+  {
+   "epoch": 8,
+   "train_loss": 1.4334,
+   "rv_element_f1": 0.8177,
+   "rv_damage_f1": 0.8666,
+   "rv_score": 0.8421572740866219,
+   "tta_rv_element_f1": 0.8284,
+   "tta_rv_damage_f1": 0.8808,
+   "tta_rv_score": 0.8545699925517464
+  },
+  {
+   "epoch": 9,
+   "train_loss": 1.4237,
+   "rv_element_f1": 0.839,
+   "rv_damage_f1": 0.8978,
+   "rv_score": 0.8684314187102347,
+   "tta_rv_element_f1": 0.8497,
+   "tta_rv_damage_f1": 0.9031,
+   "tta_rv_score": 0.876392784950478
+  },
+  {
+   "epoch": 10,
+   "train_loss": 1.4018,
+   "rv_element_f1": 0.8281,
+   "rv_damage_f1": 0.8978,
+   "rv_score": 0.8629514522891728,
+   "tta_rv_element_f1": 0.8281,
+   "tta_rv_damage_f1": 0.9031,
+   "tta_rv_score": 0.8655782428427927
+  }
+ ],
+ "train_seconds": 1988.8,
+ "total_seconds": 2050.1,
+ "train_per_class": [
+  219,
+  252,
+  287,
+  144,
+  162,
+  153,
+  149,
+  149,
+  142,
+  166,
+  216,
+  269
+ ],
+ "gpu": "NVIDIA L4"
+}

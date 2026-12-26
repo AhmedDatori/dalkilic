@@ -1,0 +1,33 @@
+{
+ "gpu": "NVIDIA L4",
+ "note": "batch 64, bfloat16, idle GPU, preprocessing from the 384 px cache",
+ "r4so_res": {
+  "photos_per_s": 183.1,
+  "peak_gb": 2.08,
+  "params": 412597879
+ },
+ "r4so_syn": {
+  "photos_per_s": 179.0,
+  "peak_gb": 2.08,
+  "params": 412597879
+ },
+ "pecl": {
+  "photos_per_s": 128.4,
+  "peak_gb": 1.73,
+  "params": 315782151
+ },
+ "s_kd2": {
+  "photos_per_s": 1275.3,
+  "peak_gb": 0.33,
+  "params": 21589639
+ },
+ "ensemble3": {
+  "photos_per_s": 51.2,
+  "peak_gb": 4.86,
+  "members": [
+   "r4so_res",
+   "r4so_syn",
+   "pecl"
+  ]
+ }
+}

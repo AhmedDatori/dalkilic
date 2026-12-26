@@ -1,0 +1,78 @@
+{
+ "note": "Reserve photos, final model 'real photos only (224 px final model)' against final model 'synthetic images only (final model)' (float32). Paired bootstrap over scene groups, 4000 resamples. Supplementary: the reserve classes are unequal, so this is a sanity check.",
+ "a": "real photos only (224 px final model)",
+ "b": "synthetic images only (final model)",
+ "n_groups": 481,
+ "all": {
+  "n": 604,
+  "element_acc": {
+   "acc_a": 75.0,
+   "acc_b": 69.7,
+   "diff_b_minus_a": -5.3,
+   "ci95": [
+    -8.7,
+    -1.7
+   ],
+   "only_a_right": 80,
+   "only_b_right": 48
+  },
+  "damage_acc": {
+   "acc_a": 57.5,
+   "acc_b": 60.6,
+   "diff_b_minus_a": 3.1,
+   "ci95": [
+    -2.0,
+    8.3
+   ],
+   "only_a_right": 112,
+   "only_b_right": 131
+  },
+  "both_right": {
+   "acc_a": 43.2,
+   "acc_b": 41.2,
+   "diff_b_minus_a": -2.0,
+   "ci95": [
+    -6.5,
+    2.6
+   ],
+   "only_a_right": 113,
+   "only_b_right": 101
+  }
+ },
+ "new_scenes": {
+  "n": 381,
+  "element_acc": {
+   "acc_a": 76.4,
+   "acc_b": 70.1,
+   "diff_b_minus_a": -6.3,
+   "ci95": [
+    -10.7,
+    -1.5
+   ],
+   "only_a_right": 53,
+   "only_b_right": 29
+  },
+  "damage_acc": {
+   "acc_a": 58.5,
+   "acc_b": 57.0,
+   "diff_b_minus_a": -1.6,
+   "ci95": [
+    -8.3,
+    5.1
+   ],
+   "only_a_right": 85,
+   "only_b_right": 79
+  },
+  "both_right": {
+   "acc_a": 44.6,
+   "acc_b": 39.1,
+   "diff_b_minus_a": -5.5,
+   "ci95": [
+    -11.6,
+    0.5
+   ],
+   "only_a_right": 82,
+   "only_b_right": 61
+  }
+ }
+}

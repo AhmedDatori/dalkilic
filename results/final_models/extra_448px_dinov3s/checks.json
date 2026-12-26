@@ -1,0 +1,209 @@
+{
+ "loss": {
+  "all_finite": true,
+  "falls_every_epoch": true
+ },
+ "round_trip": {
+  "tensors": 166,
+  "all_float32": true,
+  "weights_identical": true,
+  "float32_max_abs_prob_diff": {
+   "element": 2.384185791015625e-07,
+   "damage": 2.384185791015625e-07
+  },
+  "float32_argmax_agree": {
+   "element": 1704,
+   "damage": 1704
+  },
+  "bf16_max_abs_prob_diff": {
+   "element": 0.0,
+   "damage": 0.0
+  },
+  "bf16_argmax_agree": {
+   "element": 1704,
+   "damage": 1704
+  },
+  "float32_vs_bf16_argmax_agree": {
+   "element": 1704,
+   "damage": 1704
+  },
+  "n": 1704
+ },
+ "training_fit": {
+  "note": "fit check only: these photos were used for training; says nothing about new photos",
+  "float32": {
+   "element_acc": 0.9988262910798122,
+   "damage_acc": 0.9982394366197183,
+   "both_right": 0.9970657276995305
+  },
+  "bf16": {
+   "element_acc": 0.9988262910798122,
+   "damage_acc": 0.9982394366197183
+  }
+ },
+ "predict_py_files": {
+  "n_files": 24,
+  "per_class": 2,
+  "seconds_incl_model_load": 6.6,
+  "max_abs_prob_diff_vs_cached_float32": {
+   "element": 7.450580596923828e-07,
+   "damage": 1.0132789611816406e-06
+  },
+  "same_answers_as_cached_float32": {
+   "element": 24,
+   "damage": 24
+  },
+  "same_answers_as_study_bf16_path": {
+   "element": 24,
+   "damage": 24
+  },
+  "rows": [
+   {
+    "image_id": "da_7225eb73ca78",
+    "label": "Wall/Low",
+    "predict_py": "Wall/Low",
+    "cached": "Wall/Low"
+   },
+   {
+    "image_id": "re_9f41e4b99a2a",
+    "label": "Wall/Low",
+    "predict_py": "Wall/Low",
+    "cached": "Wall/Low"
+   },
+   {
+    "image_id": "re_881f78667667",
+    "label": "Wall/Medium",
+    "predict_py": "Wall/Medium",
+    "cached": "Wall/Medium"
+   },
+   {
+    "image_id": "re_c63612002b33",
+    "label": "Wall/Medium",
+    "predict_py": "Wall/Medium",
+    "cached": "Wall/Medium"
+   },
+   {
+    "image_id": "da_1c6a9f98eb36",
+    "label": "Wall/High",
+    "predict_py": "Wall/High",
+    "cached": "Wall/High"
+   },
+   {
+    "image_id": "re_4b9f1cc71af6",
+    "label": "Wall/High",
+    "predict_py": "Wall/High",
+    "cached": "Wall/High"
+   },
+   {
+    "image_id": "re_00dab74dc2ec",
+    "label": "Beam/Low",
+    "predict_py": "Beam/Low",
+    "cached": "Beam/Low"
+   },
+   {
+    "image_id": "re_2b6f3fc3e259",
+    "label": "Beam/Low",
+    "predict_py": "Beam/Low",
+    "cached": "Beam/Low"
+   },
+   {
+    "image_id": "da_94e3fd42b8bb",
+    "label": "Beam/Medium",
+    "predict_py": "Beam/Medium",
+    "cached": "Beam/Medium"
+   },
+   {
+    "image_id": "da_e73e7ca0b4a2",
+    "label": "Beam/Medium",
+    "predict_py": "Beam/Medium",
+    "cached": "Beam/Medium"
+   },
+   {
+    "image_id": "re_d4dfad4d7e2a",
+    "label": "Beam/High",
+    "predict_py": "Beam/High",
+    "cached": "Beam/High"
+   },
+   {
+    "image_id": "we_03274b11455d",
+    "label": "Beam/High",
+    "predict_py": "Beam/High",
+    "cached": "Beam/High"
+   },
+   {
+    "image_id": "da_6ba1a3231dd3",
+    "label": "Slab/Low",
+    "predict_py": "Slab/Low",
+    "cached": "Slab/Low"
+   },
+   {
+    "image_id": "we_b011db910af5",
+    "label": "Slab/Low",
+    "predict_py": "Slab/Low",
+    "cached": "Slab/Low"
+   },
+   {
+    "image_id": "da_ef621e109671",
+    "label": "Slab/Medium",
+    "predict_py": "Slab/Medium",
+    "cached": "Slab/Medium"
+   },
+   {
+    "image_id": "team_077",
+    "label": "Slab/Medium",
+    "predict_py": "Slab/Medium",
+    "cached": "Slab/Medium"
+   },
+   {
+    "image_id": "da_8157d01bf759",
+    "label": "Slab/High",
+    "predict_py": "Slab/High",
+    "cached": "Slab/High"
+   },
+   {
+    "image_id": "team_126",
+    "label": "Slab/High",
+    "predict_py": "Slab/High",
+    "cached": "Slab/High"
+   },
+   {
+    "image_id": "da_9caad4efe054",
+    "label": "Column/Low",
+    "predict_py": "Column/Low",
+    "cached": "Column/Low"
+   },
+   {
+    "image_id": "re_c3c403655160",
+    "label": "Column/Low",
+    "predict_py": "Column/Low",
+    "cached": "Column/Low"
+   },
+   {
+    "image_id": "da_032d16253656",
+    "label": "Column/Medium",
+    "predict_py": "Column/Medium",
+    "cached": "Column/Medium"
+   },
+   {
+    "image_id": "re_621193bdc2f1",
+    "label": "Column/Medium",
+    "predict_py": "Column/Medium",
+    "cached": "Column/Medium"
+   },
+   {
+    "image_id": "da_40324829f472",
+    "label": "Column/High",
+    "predict_py": "Column/High",
+    "cached": "Column/High"
+   },
+   {
+    "image_id": "re_cb164c87696e",
+    "label": "Column/High",
+    "predict_py": "Column/High",
+    "cached": "Column/High"
+   }
+  ],
+  "pixel_identical_to_training_cache": 24,
+  "max_abs_prob_diff_tf32_off": 0.0
+ }
+}

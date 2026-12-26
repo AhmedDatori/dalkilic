@@ -1,0 +1,38 @@
+{
+  "dataset_name": "clean_real_dataset_20261218_v1",
+  "created_utc": "2026-12-18",
+  "description": "Accepted real crack photos for the clean-start experiments.",
+  "label_elements": [
+    "Wall",
+    "Beam",
+    "Slab",
+    "Column"
+  ],
+  "label_damage_levels": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "num_images": 2373,
+  "num_classes": 12,
+  "counts_by_class": {
+    "Wall__Low": 221,
+    "Wall__Medium": 256,
+    "Wall__High": 292,
+    "Beam__Low": 150,
+    "Beam__Medium": 171,
+    "Beam__High": 163,
+    "Slab__Low": 150,
+    "Slab__Medium": 150,
+    "Slab__High": 151,
+    "Column__Low": 169,
+    "Column__Medium": 223,
+    "Column__High": 277
+  },
+  "accepted_by": {
+    "team": 183,
+    "human": 2190
+  },
+  "image_root": "images/",
+  "label_file": "metadata/labels.csv"
+}

@@ -1,0 +1,371 @@
+{
+ "note": "Sanity check, not the headline number. The 604 reserve photos are real photos left over after drawing 142 per class for the study; they were never used for training or for any choice, and no synthetic image was made from them. Their classes are unequal (Slab/High has none, Beam/Low has 2). 'new_scenes' keeps only reserve photos whose scene (group) has no photo in the study subset, i.e. no photo that served as a reference for a synthetic image (the same 381 photos as for the two real final models). Macro F1 is averaged over the classes present. Main numbers: float32 (as predict.py runs by default).",
+ "float32": {
+  "all": {
+   "n": 604,
+   "element": {
+    "acc": 0.6838,
+    "macro_f1_over_present_classes": 0.5425,
+    "recall": {
+     "Wall": 0.5783,
+     "Beam": 0.6667,
+     "Slab": 0.7857,
+     "Column": 0.8356
+    },
+    "n_per_class": {
+     "Wall": 332,
+     "Beam": 33,
+     "Slab": 14,
+     "Column": 225
+    },
+    "confusion_rows_true_cols_pred": [
+     [
+      192,
+      38,
+      55,
+      47
+     ],
+     [
+      4,
+      22,
+      5,
+      2
+     ],
+     [
+      2,
+      1,
+      11,
+      0
+     ],
+     [
+      18,
+      11,
+      8,
+      188
+     ]
+    ]
+   },
+   "damage": {
+    "acc": 0.6275,
+    "macro_f1_over_present_classes": 0.6008,
+    "recall": {
+     "Low": 0.6,
+     "Medium": 0.5071,
+     "High": 0.7279
+    },
+    "n_per_class": {
+     "Low": 110,
+     "Medium": 211,
+     "High": 283
+    },
+    "confusion_rows_true_cols_pred": [
+     [
+      66,
+      38,
+      6
+     ],
+     [
+      60,
+      107,
+      44
+     ],
+     [
+      15,
+      62,
+      206
+     ]
+    ]
+   },
+   "both_right": 0.4222,
+   "n_per_element_level": {
+    "Wall/Low": 77,
+    "Wall/Medium": 110,
+    "Wall/High": 145,
+    "Beam/Low": 2,
+    "Beam/Medium": 20,
+    "Beam/High": 11,
+    "Slab/Low": 7,
+    "Slab/Medium": 7,
+    "Slab/High": 0,
+    "Column/Low": 24,
+    "Column/Medium": 74,
+    "Column/High": 127
+   }
+  },
+  "new_scenes": {
+   "n": 381,
+   "element": {
+    "acc": 0.6745,
+    "macro_f1_over_present_classes": 0.5461,
+    "recall": {
+     "Wall": 0.5819,
+     "Beam": 0.619,
+     "Slab": 0.8,
+     "Column": 0.8559
+    },
+    "n_per_class": {
+     "Wall": 232,
+     "Beam": 21,
+     "Slab": 10,
+     "Column": 118
+    },
+    "confusion_rows_true_cols_pred": [
+     [
+      135,
+      20,
+      50,
+      27
+     ],
+     [
+      3,
+      13,
+      4,
+      1
+     ],
+     [
+      2,
+      0,
+      8,
+      0
+     ],
+     [
+      8,
+      4,
+      5,
+      101
+     ]
+    ]
+   },
+   "damage": {
+    "acc": 0.622,
+    "macro_f1_over_present_classes": 0.6139,
+    "recall": {
+     "Low": 0.6047,
+     "Medium": 0.554,
+     "High": 0.6923
+    },
+    "n_per_class": {
+     "Low": 86,
+     "Medium": 139,
+     "High": 156
+    },
+    "confusion_rows_true_cols_pred": [
+     [
+      52,
+      29,
+      5
+     ],
+     [
+      40,
+      77,
+      22
+     ],
+     [
+      8,
+      40,
+      108
+     ]
+    ]
+   },
+   "both_right": 0.4068,
+   "n_per_element_level": {
+    "Wall/Low": 63,
+    "Wall/Medium": 73,
+    "Wall/High": 96,
+    "Beam/Low": 1,
+    "Beam/Medium": 14,
+    "Beam/High": 6,
+    "Slab/Low": 3,
+    "Slab/Medium": 7,
+    "Slab/High": 0,
+    "Column/Low": 19,
+    "Column/Medium": 45,
+    "Column/High": 54
+   }
+  }
+ },
+ "bf16_study_path": {
+  "all": {
+   "n": 604,
+   "element": {
+    "acc": 0.6838,
+    "macro_f1_over_present_classes": 0.5423,
+    "recall": {
+     "Wall": 0.5783,
+     "Beam": 0.6667,
+     "Slab": 0.7857,
+     "Column": 0.8356
+    },
+    "n_per_class": {
+     "Wall": 332,
+     "Beam": 33,
+     "Slab": 14,
+     "Column": 225
+    },
+    "confusion_rows_true_cols_pred": [
+     [
+      192,
+      39,
+      54,
+      47
+     ],
+     [
+      5,
+      22,
+      5,
+      1
+     ],
+     [
+      2,
+      1,
+      11,
+      0
+     ],
+     [
+      18,
+      11,
+      8,
+      188
+     ]
+    ]
+   },
+   "damage": {
+    "acc": 0.6275,
+    "macro_f1_over_present_classes": 0.6008,
+    "recall": {
+     "Low": 0.6,
+     "Medium": 0.5071,
+     "High": 0.7279
+    },
+    "n_per_class": {
+     "Low": 110,
+     "Medium": 211,
+     "High": 283
+    },
+    "confusion_rows_true_cols_pred": [
+     [
+      66,
+      38,
+      6
+     ],
+     [
+      60,
+      107,
+      44
+     ],
+     [
+      15,
+      62,
+      206
+     ]
+    ]
+   },
+   "both_right": 0.4222,
+   "n_per_element_level": {
+    "Wall/Low": 77,
+    "Wall/Medium": 110,
+    "Wall/High": 145,
+    "Beam/Low": 2,
+    "Beam/Medium": 20,
+    "Beam/High": 11,
+    "Slab/Low": 7,
+    "Slab/Medium": 7,
+    "Slab/High": 0,
+    "Column/Low": 24,
+    "Column/Medium": 74,
+    "Column/High": 127
+   }
+  },
+  "new_scenes": {
+   "n": 381,
+   "element": {
+    "acc": 0.6745,
+    "macro_f1_over_present_classes": 0.5449,
+    "recall": {
+     "Wall": 0.5819,
+     "Beam": 0.619,
+     "Slab": 0.8,
+     "Column": 0.8559
+    },
+    "n_per_class": {
+     "Wall": 232,
+     "Beam": 21,
+     "Slab": 10,
+     "Column": 118
+    },
+    "confusion_rows_true_cols_pred": [
+     [
+      135,
+      21,
+      49,
+      27
+     ],
+     [
+      3,
+      13,
+      4,
+      1
+     ],
+     [
+      2,
+      0,
+      8,
+      0
+     ],
+     [
+      8,
+      4,
+      5,
+      101
+     ]
+    ]
+   },
+   "damage": {
+    "acc": 0.622,
+    "macro_f1_over_present_classes": 0.6139,
+    "recall": {
+     "Low": 0.6047,
+     "Medium": 0.554,
+     "High": 0.6923
+    },
+    "n_per_class": {
+     "Low": 86,
+     "Medium": 139,
+     "High": 156
+    },
+    "confusion_rows_true_cols_pred": [
+     [
+      52,
+      29,
+      5
+     ],
+     [
+      40,
+      77,
+      22
+     ],
+     [
+      8,
+      40,
+      108
+     ]
+    ]
+   },
+   "both_right": 0.4068,
+   "n_per_element_level": {
+    "Wall/Low": 63,
+    "Wall/Medium": 73,
+    "Wall/High": 96,
+    "Beam/Low": 1,
+    "Beam/Medium": 14,
+    "Beam/High": 6,
+    "Slab/Low": 3,
+    "Slab/Medium": 7,
+    "Slab/High": 0,
+    "Column/Low": 19,
+    "Column/Medium": 45,
+    "Column/High": 54
+   }
+  }
+ }
+}

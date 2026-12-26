@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "civil-damage-v1",
+  "crackType": {
+    "diagonal_shear": "Diagonal Crack (Shear)",
+    "flexural_moment": "Flexural Crack (Moment)",
+    "other_unknown": "Other / Unknown"
+  },
+  "structuralElement": {
+    "column": "Column",
+    "beam": "Beam",
+    "slab": "Slab",
+    "wall": "Wall",
+    "unknown": "Unknown"
+  },
+  "materialType": {
+    "concrete": "Concrete",
+    "masonry": "Masonry",
+    "steel": "Steel",
+    "unknown": "Unknown"
+  },
+  "damageRiskLevel": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "unknown": "Unknown"
+  }
+}

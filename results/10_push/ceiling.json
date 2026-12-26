@@ -1,0 +1,174 @@
+{
+ "A_copies": {
+  "n_photos": 30,
+  "n_copies": 70,
+  "n_pairs": 54,
+  "el": {
+   "pair_agreement": 0.6111,
+   "agreement_95": [
+    0.451,
+    0.7667
+   ],
+   "ceiling_q": 0.7704,
+   "ceiling_q_95": [
+    0.6382,
+    0.8725
+   ]
+  },
+  "dm": {
+   "pair_agreement": 0.7037,
+   "agreement_95": [
+    0.5,
+    0.8525
+   ],
+   "ceiling_q": 0.8302,
+   "ceiling_q_95": [
+    0.6667,
+    0.9216
+   ]
+  },
+  "both": {
+   "pair_agreement": 0.463,
+   "agreement_95": [
+    0.2727,
+    0.6333
+   ],
+   "ceiling_q": 0.6732,
+   "ceiling_q_95": [
+    0.5,
+    0.7934
+   ]
+  },
+  "photos_with_any_conflict": 18,
+  "photos_with_element_conflict": 13,
+  "photos_with_damage_conflict": 12,
+  "kept_copy_in_study": 23
+ },
+ "B_confident_learning": {
+  "element": {
+   "thresholds": [
+    0.5509,
+    0.5837,
+    0.5949,
+    0.699
+   ],
+   "confident_joint": [
+    [
+     228,
+     21,
+     31,
+     14
+    ],
+    [
+     25,
+     239,
+     28,
+     9
+    ],
+    [
+     28,
+     44,
+     238,
+     2
+    ],
+    [
+     12,
+     12,
+     3,
+     258
+    ]
+   ],
+   "calibrated_joint": [
+    [
+     330.4,
+     30.4,
+     44.9,
+     20.3
+    ],
+    [
+     35.4,
+     338.3,
+     39.6,
+     12.7
+    ],
+    [
+     38.2,
+     60.1,
+     325.0,
+     2.7
+    ],
+    [
+     17.9,
+     17.9,
+     4.5,
+     385.6
+    ]
+   ],
+   "est_label_error_share": 0.1906,
+   "ceiling_accuracy": 0.8094,
+   "ceiling_macro_f1": 0.8096,
+   "ceiling_f1_per_class": [
+    0.7792,
+    0.7752,
+    0.7737,
+    0.9102
+   ],
+   "oof_model_macro_f1": 0.7275
+  },
+  "damage": {
+   "thresholds": [
+    0.5476,
+    0.4093,
+    0.5872
+   ],
+   "confident_joint": [
+    [
+     297,
+     190,
+     14
+    ],
+    [
+     110,
+     264,
+     76
+    ],
+    [
+     23,
+     140,
+     316
+    ]
+   ],
+   "calibrated_joint": [
+    [
+     336.7,
+     215.4,
+     15.9
+    ],
+    [
+     138.8,
+     333.2,
+     95.9
+    ],
+    [
+     27.3,
+     166.0,
+     374.7
+    ]
+   ],
+   "est_label_error_share": 0.3869,
+   "ceiling_accuracy": 0.6131,
+   "ceiling_macro_f1": 0.6197,
+   "ceiling_f1_per_class": [
+    0.6289,
+    0.5196,
+    0.7107
+   ],
+   "oof_model_macro_f1": 0.5929
+  }
+ },
+ "C_shared_answer_upper_bound": {
+  "note": "from p9_diagnose.py (phase 9): accuracy if every shared wrong answer of the 4 best networks were a label error",
+  "element_accuracy": 0.819,
+  "damage_accuracy": 0.734
+ }
+}
