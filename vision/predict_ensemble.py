@@ -10,7 +10,7 @@ exactly how the ensemble was scored in cross-validation.
 
     python predict_ensemble.py photo1.jpg photo2.webp ...
     python predict_ensemble.py --json photo1.jpg
-    python predict_ensemble.py --device cpu photo1.jpg       # works, but slow: about 1.3 billion parameters in all
+    python predict_ensemble.py --device cpu photo1.jpg       # works, but slow: about 1.14 billion parameters in all
 
 Needs torch, timm (1.0.32 was used), safetensors, numpy and Pillow. No internet access is needed.
 """

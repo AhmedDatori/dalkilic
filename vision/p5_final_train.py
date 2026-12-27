@@ -317,7 +317,7 @@ def main():
     allm = np.ones(len(res_rows), bool)
     reserve = dict(
         note="Sanity check, not the headline number. The 604 reserve photos are what was left over after drawing 142 "
-             "per class; they were never used for training or for any choice. Their classes are unequal (Slab/High "
+             "per class; they were not used to train this model or to choose its settings. Their classes are unequal (Slab/High "
              "has none, Beam/Low has 2) and many share a scene (group) with training photos. 'new_scenes' keeps only "
              "reserve photos whose group has no photo in the training subset. Macro F1 is averaged over the classes "
              "present. Main numbers: float32 (as predict.py runs by default).",

@@ -331,7 +331,7 @@ def main():
     allm = np.ones(len(res_rows), bool)
     reserve = dict(
         note="Sanity check, not the headline number. The 604 reserve photos are real photos left over after drawing "
-             "142 per class for the study; they were never used for training or for any choice, and no synthetic image "
+             "142 per class for the study; they were not used to train this model or to choose its settings, and no synthetic image "
              "was made from them. Their classes are unequal (Slab/High has none, Beam/Low has 2). 'new_scenes' keeps "
              "only reserve photos whose scene (group) has no photo in the study subset, i.e. no photo that served as a "
              "reference for a synthetic image (the same 381 photos as for the two real final models). Macro F1 is "

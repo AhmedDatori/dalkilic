@@ -27,10 +27,13 @@ Working definitions of the damage level (the text the round used, from `vision/s
 
 What a reader should know about these labels:
 
+* **Some labels were given with an AI suggestion in view.** For 855 photos labelled on the project's website on
+  16–18 December 2026, the page showed an element and a damage level suggested by an AI model. The reviewer confirmed
+  or changed them. Its influence on the labels was not measured.
 * **Widths are judged by eye.** The photos carry no scale, and the model receives none.
 * **Two rules are mixed.** 2,190 photos were labelled with the bands above. The other 183 photos, the team's first
   collection (108 of them in the study set), were labelled earlier with narrower bands: Low below 0.3 mm, Medium
-  0.3–2 mm, High above 2 mm (final report, Table 5). A 0.5 mm crack is Medium under the earlier rule and Low under the
+  0.3–2 mm, High above 2 mm (final report, Section 3.4.2). A 0.5 mm crack is Medium under the earlier rule and Low under the
   later one. These labels were not redone for the final round.
 * **One person stands behind most labels.** Where the same photo had been labelled twice, the two labels agreed on the
   element in 61% and on the damage level in 70% of 54 pairs (notebook 05).
